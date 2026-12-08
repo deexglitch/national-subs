@@ -123,10 +123,11 @@ Coordinates used (converted from latitude and longitude in `DATA/STATIONS` and `
 ## Files
 
 - `README.md`: this file
-- `bin/`: `xmeshfem3D`, `xgenerate_databases`, `xspecfem3D`
 - `build/build.sh`: build script
 - `build/config.log`: `configure` log of the build
-- `baseline/`: `seismograms.h5`, `output_*.txt`, `Par_file`, `Mesh_Par_file`, `CMTSOLUTION`, `STATIONS`, `job.sbatch`, `slurm-21.out`, `stdout.txt`
-- `heavy/`: the same files for the heavy run (`slurm-22.out`)
+- `baseline-48-20261207T183603/`: submitted baseline run. `OUTPUT_FILES/` holds `seismograms.h5` and `output_*.txt`, `DATA/` holds the `Par_file` and `Mesh_Par_file` used, `bin/` holds the three executables, `job.sbatch` is the job script
+- `heavy-48-20261207T190259/`: submitted heavy run, same layout
+- `baseline-48-20261207T182634/`: earlier baseline run with a 6 x 8 decomposition (440.67 s), kept for comparison, not the submitted result
+- `smoke-20261207T182453/`: short test run on a coarse mesh, not a competition result
 - `visualisation/orkney_video.mp4`: animation
-- `visualisation/orkney.pvsm`: ParaView state file of the scene
+- `visualisation/orkney.pvsm`: ParaView state file of the scenee
