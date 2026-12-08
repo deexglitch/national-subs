@@ -120,14 +120,12 @@ Coordinates used (converted from latitude and longitude in `DATA/STATIONS` and `
 | VILJ | 495041 | 7008026 |
 | EPICENTRE (GCMT centroid) | 479134 | 7032376 |
 
-## Files
+## Par file parameters:
 
-- `README.md`: this file
-- `build/build.sh`: build script
-- `build/config.log`: `configure` log of the build
-- `baseline-48-20261207T183603/`: submitted baseline run. `OUTPUT_FILES/` holds `seismograms.h5` and `output_*.txt`, `DATA/` holds the `Par_file` and `Mesh_Par_file` used, `bin/` holds the three executables, `job.sbatch` is the job script
-- `heavy-48-20261207T190259/`: submitted heavy run, same layout
-- `baseline-48-20261207T182634/`: earlier baseline run with a 6 x 8 decomposition (440.67 s), kept for comparison, not the submitted result
-- `smoke-20261207T182453/`: short test run on a coarse mesh, not a competition result
-- `visualisation/orkney_video.mp4`: animation
-- `visualisation/orkney.pvsm`: ParaView state file of the scenee
+- The par files themselves are available under each run's `DATA/` folder
+
+|  |  |  |
+|---|---|---|
+| NPROC      |32  |  48|
+| NPROC_XI   |  4  |  8|
+| NPROC_ETA  |  8   | 6|
