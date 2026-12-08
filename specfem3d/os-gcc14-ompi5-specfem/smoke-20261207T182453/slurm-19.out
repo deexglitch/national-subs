@@ -1,1 +1,0 @@
-specfem3d os-gcc14-ompi5-specfem smoke: VALID validation=passed solver_s=13.28

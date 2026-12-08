@@ -1,12 +1,14 @@
 ## Versions
 
-- **OpenMPI**: 5.0.6
-- **GCC**: 14
-- **CMake**: 3.31.8
-- **HDF5**: 1.14.6
-- **H5hut**: 2.0.0rc7
-- **PETSc**: 3.22.2
-- **OpenBLAS**: 0.3.29-1.el9
+| Software | Verision | Flags |
+| :--- | :---: | ---: |
+| **OpenMPI**: | 5.0.6 | ./configure --prefix=$PREFIX --with-slurm CFLAGS/CXXFLAGS/FCFLAGS="$HPC_OPT_FLAGS" |
+| **GCC**: | 14. | none, rpm package |
+| **CMake**: | 3.31.8 | none |
+| **HDF5**: | 1.14.6 | --enable-shared --enable-hl --enable-fortran --disable-tests --with-zlib --enable-build-mode=production --enable-parallel CC=mpicc FC=mpifort |
+| **H5hut**: | 2.0.0rc7 | --with-hdf5=<hdf5 prefix> --enable-parallel --enable-large-indices --enable-shared --enable-static CC=mpicc CXX=mpicxx CFLAGS="$HPC_OPT_FLAGS -fPIC" |
+| **PETSc**: | 3.22.2 | --with-cc=mpicc --with-cxx=mpicxx --with-fc=0 --with-debugging=0 --with-shared-libraries=1 --with-x=0 --with-blaslapack-lib=$HPC_LAPACK_LIBS COPTFLAGS/CXXOPTFLAGS="$HPC_OPT_FLAGS", PETSC_ARCH=arch-hpc |
+| **OpenBLAS**: | 0.3.29-1.el9 | none, rpm package |
 
 ## Results
 

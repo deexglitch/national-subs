@@ -1,3 +1,0 @@
- Total elapsed time in seconds =    434.81759532000001     
- Total elapsed time in hh:mm:ss =      0 h 07 m 14 s
- End of the simulation
