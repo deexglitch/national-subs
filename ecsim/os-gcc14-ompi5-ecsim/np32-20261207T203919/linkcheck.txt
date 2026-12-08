@@ -1,0 +1,5 @@
+  /home/deploy/hpc-work/build/ecsim/os-gcc14-ompi5-ecsim/install/bin/ECsim: mpi    libmpi.so.40 -> /opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi.so.40
+  /home/deploy/hpc-work/build/ecsim/os-gcc14-ompi5-ecsim/install/bin/ECsim: mpi    libopen-pal.so.80 -> /opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libopen-pal.so.80
+  /home/deploy/hpc-work/build/ecsim/os-gcc14-ompi5-ecsim/install/bin/ECsim: blas   libopenblaso.so.0 -> /lib64/libopenblaso.so.0
+  /home/deploy/hpc-work/build/ecsim/os-gcc14-ompi5-ecsim/install/bin/ECsim: mpi    libpmix.so.2 -> /opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libpmix.so.2
+link check: OK

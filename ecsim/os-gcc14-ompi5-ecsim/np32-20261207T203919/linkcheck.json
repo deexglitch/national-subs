@@ -1,0 +1,32 @@
+{
+  "stack": "os-gcc14-ompi5-ecsim",
+  "binaries": {
+    "/home/deploy/hpc-work/build/ecsim/os-gcc14-ompi5-ecsim/install/bin/ECsim": {
+      "ok": true,
+      "tracked": [
+        {
+          "lib": "libmpi.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libopen-pal.so.80",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libopen-pal.so.80",
+          "family": "mpi"
+        },
+        {
+          "lib": "libopenblaso.so.0",
+          "path": "/lib64/libopenblaso.so.0",
+          "family": "blas"
+        },
+        {
+          "lib": "libpmix.so.2",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libpmix.so.2",
+          "family": "mpi"
+        }
+      ],
+      "problems": []
+    }
+  },
+  "ok": true
+}

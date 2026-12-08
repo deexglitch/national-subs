@@ -1,0 +1,15 @@
+{
+  "hostname": "compute1",
+  "time": "2026-12-08T07:10:53Z",
+  "loadavg": "2.00 2.00 2.57 1/456 159757",
+  "cpu_mhz_min": 3644.594,
+  "cpu_mhz_mean": 3739.3,
+  "cpu_mhz_max": 4355.695,
+  "governor": "",
+  "smt": "on",
+  "thp": "[always] madvise never",
+  "mem_available_kb": "129091140",
+  "temps_c": {
+    "k10temp/temp1": 80.875
+  }
+}
