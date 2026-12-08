@@ -1,2 +1,0 @@
----
-chrony_upstream: [pool.ntp.org]         # used by the head node; compute nodes follow the head

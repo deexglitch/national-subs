@@ -1,8 +1,0 @@
----
-# Head node: WAN uplink + NAT for the compute nodes, NFS/Slurm controller, monitoring.
-# The WAN interface name is not known until the hardware arrives: `python3 scripts/discover-links.py auto` prints it.
-network_nat_enabled: true
-
-nfs_exports:
-  - {path: /home}
-  - {path: "{{ hpc_root }}"}

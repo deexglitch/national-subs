@@ -1,4 +1,0 @@
----
-# Experiment: one thread per core, THP always. Compare against the default with the same benchmark preset.
-tuning_smt: "off"
-tuning_thp: always

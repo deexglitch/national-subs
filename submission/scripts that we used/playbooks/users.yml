@@ -1,8 +1,0 @@
----
-# Users, groups, sudo and SSH trust only.
-- name: Users and SSH
-  hosts: hpc_nodes
-  become: true
-  roles:
-    - {role: users, tags: [users]}
-    - {role: ssh, tags: [ssh]}
