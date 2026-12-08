@@ -1,0 +1,51 @@
+--- changes against the organisers' DATA ---
+diff -r DATA_baseline/meshfem3D_files/Mesh_Par_file DATA/meshfem3D_files/Mesh_Par_file
+25,26c25,26
+< NEX_XI                          = 144
+< NEX_ETA                         = 96
+---
+> NEX_XI                          = 288
+> NEX_ETA                         = 192
+29,30c29,30
+< NPROC_XI                        = 4
+< NPROC_ETA                       = 8
+---
+> NPROC_XI                        = 8
+> NPROC_ETA                       = 6
+105,109c105,109
+< 1  144  1  96   1   5  5
+< 1  144  1  96   6  11  4
+< 1  144  1  96  12  19  3
+< 1  144  1  96  20  33  2
+< 1  144  1  96  34  38  1
+---
+> 1  288  1  192   1   5  5
+> 1  288  1  192   6  11  4
+> 1  288  1  192  12  19  3
+> 1  288  1  192  20  33  2
+> 1  288  1  192  34  38  1
+diff -r DATA_baseline/Par_file DATA/Par_file
+26c26
+< NPROC                           = 32
+---
+> NPROC                           = 48
+29,30c29,30
+< NSTEP                           = 7700
+< DT                              = 0.0055
+---
+> NSTEP                           = 6000
+> DT                              = 0.00275
+152,153c152,153
+< CREATE_SHAKEMAP                 = .true.
+< MOVIE_SURFACE                   = .true.
+---
+> CREATE_SHAKEMAP                 = .false.
+> MOVIE_SURFACE                   = .false.
+SPECFEM mode=heavy ranks=48 decomposition=8x6
+MESHER_S=189.494
+DATABASES_S=177.821
+ *** Maximum suggested time step =    3.59999994E-03
+ *** Maximum suggested time step for simulation =    0.00341181
+SOLVER_S=1298.263
+TOTAL_S=1665.588
+-rw-r--r--. 1 teamlead teamlead 388912 Dec  7  2026 OUTPUT_FILES/seismograms.h5

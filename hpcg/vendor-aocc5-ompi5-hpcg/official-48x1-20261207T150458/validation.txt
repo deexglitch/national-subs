@@ -1,0 +1,10 @@
+Memory Use Information::Total memory used for data (Gbytes)=102.499
+Benchmark Time Summary::Total=1854.42
+Final Summary=
+Final Summary::HPCG result is VALID with a GFLOP/s rating of=35.8958
+Final Summary::HPCG 2.4 rating for historical reasons is=36.1092
+Final Summary::Reference version of ComputeDotProduct used=Performance results are most likely suboptimal
+Final Summary::Reference version of ComputeSPMV used=Performance results are most likely suboptimal
+Final Summary::Reference version of ComputeMG used=Performance results are most likely suboptimal
+Final Summary::Reference version of ComputeWAXPBY used=Performance results are most likely suboptimal
+Final Summary::Please upload results from the YAML file contents to=http://hpcg-benchmark.org

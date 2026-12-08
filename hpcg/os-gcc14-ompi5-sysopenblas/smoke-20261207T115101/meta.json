@@ -1,0 +1,46 @@
+{
+  "benchmark": "hpcg",
+  "stack": "os-gcc14-ompi5-sysopenblas",
+  "stack_class": "open",
+  "preset": "smoke",
+  "tag": "",
+  "run_id": "20261207T115101",
+  "args": {
+    "NX": "32",
+    "NY": "32",
+    "NZ": "32",
+    "TIME": "30",
+    "VARIANT": "mpi"
+  },
+  "bench_dir": "/opt/hpc/repo/benchmarks/hpcg",
+  "components": [
+    "gcc@14:default",
+    "openmpi@5.0.6:gcc14-znver5",
+    "openblas-system@system:gcc14",
+    "fftw@3.3.10:gcc14-openmpi5.0.6-znver5"
+  ],
+  "profile": "znver5",
+  "opt_flags": "-O3 -march=znver5 -mtune=znver5",
+  "git_commit": "",
+  "git_dirty": false,
+  "user": "teamlead",
+  "submitted_at": "2026-12-07T11:51:01Z",
+  "submit_host": {
+    "hostname": "headnode",
+    "cpu_model": "AMD EPYC 9135 16-Core Processor",
+    "sockets": "1",
+    "cores_per_socket": "16",
+    "threads_per_core": "2",
+    "numa_nodes": "4",
+    "mem_total_gib": 62.3,
+    "kernel": "5.14.0-741.22.1.el9_9.x86_64",
+    "smt": "on",
+    "governor": "",
+    "thp": "[always] madvise never"
+  },
+  "resources": {
+    "nodes": 1,
+    "ntasks_per_node": 4,
+    "cpus_per_task": 1
+  }
+}

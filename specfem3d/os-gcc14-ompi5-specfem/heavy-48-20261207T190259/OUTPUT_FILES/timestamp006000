@@ -1,0 +1,13 @@
+ Time step #         6000
+ Time:    13.8972502      seconds
+ Elapsed time in seconds =    1269.1798827450000     
+ Elapsed time in hh:mm:ss =      0 h 21 m 09 s
+ Mean elapsed time per time step in seconds =   0.21152998045749999     
+ Max norm displacement vector U in all slices (m) =    14.3379202    
+ Time steps done =         6000  out of         6000
+ Time steps remaining =            0
+ Estimated remaining time in seconds =    0.0000000000000000     
+ Estimated remaining time in hh:mm:ss =      0 h 00 m 00 s
+ Estimated total run time in seconds =    1269.1798827450000     
+ Estimated total run time in hh:mm:ss =      0 h 21 m 09 s
+ We have done    100.000000     % of that

@@ -1,0 +1,6 @@
+  /home/teamlead/hpc-work/build/hpl/os-gcc14-ompi5-sysopenblas/install/bin/xhpl: mpi    libmpi.so.40 -> /opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi.so.40
+  /home/teamlead/hpc-work/build/hpl/os-gcc14-ompi5-sysopenblas/install/bin/xhpl: mpi    libopen-pal.so.80 -> /opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libopen-pal.so.80
+  /home/teamlead/hpc-work/build/hpl/os-gcc14-ompi5-sysopenblas/install/bin/xhpl: blas   libopenblas.so.0 -> /lib64/libopenblas.so.0
+  /home/teamlead/hpc-work/build/hpl/os-gcc14-ompi5-sysopenblas/install/bin/xhpl: blas   libopenblaso.so.0 -> /lib64/libopenblaso.so.0
+  /home/teamlead/hpc-work/build/hpl/os-gcc14-ompi5-sysopenblas/install/bin/xhpl: mpi    libpmix.so.2 -> /opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libpmix.so.2
+link check: OK

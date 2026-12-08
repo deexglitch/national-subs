@@ -1,0 +1,60 @@
+<?xml version="1.0" ?>
+ <!DOCTYPE Xdmf SYSTEM "Xdmf.dtd" []>
+ <Xdmf Version="3.0">
+ <Domain Name="mesh">
+ <Topology Name="topo" TopologyType="Quadrilateral" NumberOfElements="1536"/>
+ <Geometry GeometryType="X_Y_Z">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+         ./movie_surface.h5:/surf_coord/x
+ </DataItem>
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+         ./movie_surface.h5:/surf_coord/y
+ </DataItem>
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+         ./movie_surface.h5:/surf_coord/z
+ </DataItem>
+ </Geometry>
+ <Grid Name="fensap" GridType="Collection" CollectionType="Temporal">
+ <Grid Name="surf_mov" GridType="Uniform">
+ <Time Value="-2.05550003" />
+ <Topology Reference="/Xdmf/Domain/Topology" />
+ <Geometry Reference="/Xdmf/Domain/Geometry" />
+ <Attribute Name="ux" AttributeType="Scalar" Center="Node">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+       ./movie_surface.h5:/it_000100/ux
+ </DataItem>
+ </Attribute>
+ <Attribute Name="uy" AttributeType="Scalar" Center="Node">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+       ./movie_surface.h5:/it_000100/uy
+ </DataItem>
+ </Attribute>
+ <Attribute Name="uz" AttributeType="Scalar" Center="Node">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+       ./movie_surface.h5:/it_000100/uz
+ </DataItem>
+ </Attribute>
+ </Grid>
+ <Grid Name="surf_mov" GridType="Uniform">
+ <Time Value="-1.50549996" />
+ <Topology Reference="/Xdmf/Domain/Topology" />
+ <Geometry Reference="/Xdmf/Domain/Geometry" />
+ <Attribute Name="ux" AttributeType="Scalar" Center="Node">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+       ./movie_surface.h5:/it_000200/ux
+ </DataItem>
+ </Attribute>
+ <Attribute Name="uy" AttributeType="Scalar" Center="Node">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+       ./movie_surface.h5:/it_000200/uy
+ </DataItem>
+ </Attribute>
+ <Attribute Name="uz" AttributeType="Scalar" Center="Node">
+ <DataItem ItemType="Uniform" Format="HDF" NumberType="Float" Precision="4" Dimensions="6144">
+       ./movie_surface.h5:/it_000200/uz
+ </DataItem>
+ </Attribute>
+ </Grid>
+ </Grid>
+ </Domain>
+ </Xdmf>

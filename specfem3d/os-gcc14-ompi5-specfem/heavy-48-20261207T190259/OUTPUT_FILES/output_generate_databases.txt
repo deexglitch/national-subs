@@ -1,0 +1,336 @@
+
+ *****************************************
+ *** Specfem3D MPI database generation ***
+ *****************************************
+
+ Running Git package version of the code: v4.1.1
+ which is Git c67d3ae7d4bfc5ac75cb9e5601d93afa262d3d8d
+ dating 2024-03-15 21:43:29 +0100
+
+ This is process            0
+ There are           48  MPI processes
+ Processes are numbered from 0 to           47
+
+ There is a total of           48  slices
+
+ NGLLX =            5
+ NGLLY =            5
+ NGLLZ =            5
+
+ Shape functions defined by NGNOD =            8  control nodes
+ Surface shape functions defined by NGNOD2D =            4  control nodes
+ Beware! Curvature (i.e. HEX27 elements) is not handled by our internal mesher
+
+ velocity model:   default 
+
+
+ using UTM projection in region          -35
+
+ no attenuation
+
+ no anisotropy
+
+ no oceans
+
+ incorporating Stacey absorbing conditions
+
+ using a CMTSOLUTION source
+   with a Gaussian source time function
+
+
+ ************************************
+ reading partition files in the model
+ ************************************
+
+   reading database file: ./DATABASES_MPI/Database.h5
+   using HDF5 file format
+
+ defined materials    :            5
+ undefined materials  :            0
+ external mesh points :     17537520
+ total number of spectral elements:      2101248
+ absorbing boundaries: 
+   xmin,xmax :         7296        7296
+   ymin,ymax :        10944       10944
+   bottom,top:        55296       55296
+
+   total number of C-PML elements in the global mesh:            0
+
+ number of MPI partition interfaces:          304
+
+   minimum memory used so far     :    156.729385     MB per process
+   minimum total memory requested :    706.827698     MB per process
+
+ create regions:
+
+   ...allocating arrays 
+     NGLLX   =            5
+     NGLLY   =            5
+     NGLLZ   =            5
+     NGNOD   =            8
+     NGNOD2D =            4
+
+     main process setup: 
+     nspec           =        43776
+
+     separating regular/irregular element shapes
+     nspec regular   =            0
+     nspec irregular =        43776
+
+     absorbing boundary faces:
+       num_abs_boundary_faces =         3736
+
+     free surface faces:
+       num_free_surface_faces =         1152
+
+
+ File DATA/Par_file_faults not found: assuming that there are no faults
+
+
+   ...setting up jacobian 
+
+   ...indexing global points
+      creating ibool indexing     : x min/max =    429731.469     /   528928.562    
+      creating indirect addressing: nglob =      2861865
+      creating unique point locations
+
+   ...preparing MPI interfaces 
+      number of interfaces        :            3
+      creating MPI indexing       : x min/max =    429731.469     /   528928.562    
+                                    tolerance =    9.9197114260947227E-006
+
+      total MPI interface points:      3454128
+      total assembled MPI interface points:     3411288
+
+   ...setting up absorbing boundaries
+      boundary xmin   :        7296
+      boundary xmax   :        7296
+      boundary ymin   :       10944
+      boundary ymax   :       10944
+      boundary bottom :       55296
+      boundary top    :       55296
+      absorbing boundary:
+      total number of free faces =        55296
+      total number of faces      =        91776
+
+   ...setting up mesh surface
+
+   ...determining velocity model
+               10  % time remaining:   1.2655820531807895E-008 s
+               20  % time remaining:   1.0748920852546445E-008 s
+               30  % time remaining:   9.2402019942081147E-009 s
+               40  % time remaining:   7.8360745874043707E-009 s
+               50  % time remaining:   6.4877508809826230E-009 s
+               60  % time remaining:   5.1690691174938661E-009 s
+               70  % time remaining:   3.8660567137917109E-009 s
+               80  % time remaining:   2.5724280162781387E-009 s
+               90  % time remaining:   1.2857697352771735E-009 s
+              100  % time remaining:   1.7742908609183216E-012 s
+
+   ...detecting acoustic-elastic-poroelastic surfaces 
+      total acoustic elements   :           0
+      total elastic elements    :     2101248
+      total poroelastic elements:           0
+
+      acoustic - elastic     coupling : total number of faces =            0
+      acoustic - poroelastic coupling : total number of faces =            0
+       elastic - poroelastic coupling : total number of faces =            0
+
+
+   ...element inner/outer separation 
+      for overlapping of communications with calculations:
+      percentage of   edge elements    5.81597137     %
+      percentage of volume elements    94.1840286     %
+
+
+   ...element mesh coloring 
+      use coloring =  F
+
+   ...external binary models 
+      no external binary model used 
+
+   ...creating mass matrix 
+
+   ...setting up mesh adjacency 
+
+      mesh adjacency:
+      total number of elements in this slice  =        43776
+
+      maximum number of neighbors allowed     =          300
+      minimum array memory required per slice =    50.2646484     (MB)
+
+      using kd-tree search radius             =    4900.00000    
+               10  % - elapsed time:   6.22258615     s
+               20  % - elapsed time:   13.3580656     s
+               30  % - elapsed time:   19.9773483     s
+               40  % - elapsed time:   26.9678574     s
+               50  % - elapsed time:   34.2691574     s
+               60  % - elapsed time:   41.5674858     s
+               70  % - elapsed time:   48.8709488     s
+               80  % - elapsed time:   56.1461182     s
+               90  % - elapsed time:   63.4401665     s
+              100  % - elapsed time:   70.7869034     s
+
+      maximum search elements                                      =         2996
+      maximum of actual search elements (after distance criterion) =         2995
+
+      estimated maximum element size            =    1400.00000    
+      maximum distance between neighbor centers =    3065.48340    
+
+      maximum neighbors found per element =          124
+          (maximum neighbor of neighbors) =           98
+      total number of neighbors           =      4886688
+
+      Elapsed time for detection of neighbors in seconds =    70.8878479    
+
+
+   ...saving mesh databases
+      database file: ./DATABASES_MPI/external_mesh.h5
+      using HDF5 file format
+
+      start dataset preparation and write in h5 format
+      write mesh dataset in h5 format finished
+      all h5 objects closed
+
+   ...checking mesh resolution
+ Mesh resolution:
+
+ ********
+ minimum and maximum number of elements
+ and points in the CUBIT + SCOTCH mesh:
+
+ NSPEC_global_min =        43776
+ NSPEC_global_max =        43776
+ NSPEC_global_max / NSPEC_global_min imbalance =    1.00000000      =    0.00000000      %
+ NSPEC_global_sum =      2101248
+
+ NGLOB_global_min =      2861865
+ NGLOB_global_max =      2861865
+ NGLOB_global_max / NGLOB_global_min imbalance =    1.00000000      =    0.00000000      %
+ NGLOB_global_sum =    137369520
+
+ If you have elements of a single type (all acoustic, all elastic, all poroelastic, and without CPML)
+ in the whole mesh, then there should be no significant imbalance in the above numbers.
+ Otherwise, it is normal to have imbalance in elements and points because the domain decomposer
+ compensates for the different cost of different elements by partitioning them unevenly among processes.
+ ********
+
+
+ ********
+ Model: P   velocity min,max =    5600.00000       8200.00000    
+ Model: S   velocity min,max =    3200.00000       4700.00000    
+
+ Model: Poisson's ratio min,max =   0.254510880      0.257575750    
+ ********
+
+ *********************************************
+ *** Verification of simulation parameters ***
+ *********************************************
+
+ *** Xmin and Xmax of the model =    429731.469       528928.562    
+ *** Ymin and Ymax of the model =    6982352.00       7082200.00    
+ *** Zmin and Zmax of the model =   -45000.0000       0.00000000    
+
+ *** Max GLL point distance =    458.257812    
+ *** Min GLL point distance =    59.4375000    
+ *** Max/min ratio =    7.70991039    
+
+ *** Max element size =    1400.00000    
+ *** Min element size =    344.375000    
+ *** Max/min ratio =    4.06533575    
+
+ *** Minimum period resolved =   0.433673978    
+ *** Maximum suggested time step =    3.59999994E-03
+
+ Elapsed time for checking mesh resolution in seconds =    3.8395573000002514E-002
+
+ mesh regions done
+
+ min and max of elevation (i.e. height of the upper surface of the mesh) included in mesh in m is    0.0000000000000000          0.0000000000000000     
+
+
+ done mesh setup
+
+
+ Repartition of elements:
+ -----------------------
+
+ load distribution:
+   element loads: min/max =      1794816     1794816
+
+   partition            0        has      1794816  load units
+   partition            1        has      1794816  load units
+   partition            2        has      1794816  load units
+   partition            3        has      1794816  load units
+   partition            4        has      1794816  load units
+   partition            5        has      1794816  load units
+   partition            6        has      1794816  load units
+   partition            7        has      1794816  load units
+   partition            8        has      1794816  load units
+   partition            9        has      1794816  load units
+   partition           10        has      1794816  load units
+   partition           11        has      1794816  load units
+   partition           12        has      1794816  load units
+   partition           13        has      1794816  load units
+   partition           14        has      1794816  load units
+   partition           15        has      1794816  load units
+   partition           16        has      1794816  load units
+   partition           17        has      1794816  load units
+   partition           18        has      1794816  load units
+   partition           19        has      1794816  load units
+   partition           20        has      1794816  load units
+   partition           21        has      1794816  load units
+   partition           22        has      1794816  load units
+   partition           23        has      1794816  load units
+   partition           24        has      1794816  load units
+   partition           25        has      1794816  load units
+   partition           26        has      1794816  load units
+   partition           27        has      1794816  load units
+   partition           28        has      1794816  load units
+   partition           29        has      1794816  load units
+   partition           30        has      1794816  load units
+   partition           31        has      1794816  load units
+   partition           32        has      1794816  load units
+   partition           33        has      1794816  load units
+   partition           34        has      1794816  load units
+   partition           35        has      1794816  load units
+   partition           36        has      1794816  load units
+   partition           37        has      1794816  load units
+   partition           38        has      1794816  load units
+   partition           39        has      1794816  load units
+   partition           40        has      1794816  load units
+   partition           41        has      1794816  load units
+   partition           42        has      1794816  load units
+   partition           43        has      1794816  load units
+   partition           44        has      1794816  load units
+   partition           45        has      1794816  load units
+   partition           46        has      1794816  load units
+   partition           47        has      1794816  load units
+
+   load per partition: min/max   =      1794816     1794816
+   load per partition: imbalance =    0.00000000     %
+                       (0% being totally balanced, 100% being unbalanced)
+
+ total number of elements in mesh slice 0:        43776
+ total number of   regular elements in mesh slice 0:            0
+ total number of irregular elements in mesh slice 0:        43776
+ total number of points in mesh slice 0:      2861865
+
+ total number of elements in entire mesh:      2101248
+ approximate total number of points in entire mesh (with duplicates on MPI edges):             137369520
+ approximate total number of DOFs   in entire mesh (with duplicates on MPI edges):             412108560
+
+ total number of time steps in the solver will be:         6000
+
+ using single precision for the calculations
+
+ smallest and largest possible floating-point numbers are:    1.17549435E-38   3.40282347E+38
+
+
+ Elapsed time for mesh generation and buffer creation in seconds =    177.494186    
+ Elapsed time for mesh generation and buffer creation in hh:mm:ss =    0 h 02 m 57 s
+
+ End of mesh generation
+
+ done
+

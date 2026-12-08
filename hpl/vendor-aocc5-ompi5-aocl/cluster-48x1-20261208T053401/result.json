@@ -1,0 +1,90 @@
+{
+  "benchmark": "hpl",
+  "stack": "vendor-aocc5-ompi5-aocl",
+  "stack_class": "vendor",
+  "preset": "cluster-48x1",
+  "tag": "",
+  "run_id": "20261208T053401",
+  "args": {
+    "N": "0",
+    "NB": "192",
+    "MEM_FRACTION": "0.8"
+  },
+  "bench_dir": "/opt/hpc/repo/benchmarks/hpl",
+  "components": [
+    "aocc@5.0.0:default",
+    "openmpi@5.0.6:aocc5-znver5",
+    "aocl@5.0.0:aocc5"
+  ],
+  "profile": "znver5",
+  "opt_flags": "-O3 -march=znver5",
+  "git_commit": "",
+  "git_dirty": false,
+  "user": "teamlead",
+  "submitted_at": "2026-12-08T05:34:01Z",
+  "submit_host": {
+    "hostname": "headnode",
+    "cpu_model": "AMD EPYC 9135 16-Core Processor",
+    "sockets": "1",
+    "cores_per_socket": "16",
+    "threads_per_core": "2",
+    "numa_nodes": "4",
+    "mem_total_gib": 62.3,
+    "kernel": "5.14.0-741.22.1.el9_9.x86_64",
+    "smt": "on",
+    "governor": "",
+    "thp": "[always] madvise never"
+  },
+  "resources": {
+    "nodes": 3,
+    "ntasks_per_node": 16,
+    "cpus_per_task": 1
+  },
+  "run_exit_code": 0,
+  "validation": "passed",
+  "linkcheck": "failed",
+  "metrics": {
+    "gflops": 3158.6,
+    "time_s": 600.48,
+    "n": 141696.0
+  },
+  "primary_metric": "gflops",
+  "valid": false,
+  "wall_seconds": 608.831,
+  "system": {
+    "before": {
+      "hostname": "compute1",
+      "time": "2026-12-08T05:33:16Z",
+      "loadavg": "14.72 15.64 15.76 1/461 158603",
+      "cpu_mhz_min": 3644.594,
+      "cpu_mhz_mean": 3751.8,
+      "cpu_mhz_max": 4347.952,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "127664564",
+      "temps_c": {
+        "k10temp/temp1": 65.25
+      }
+    },
+    "after": {
+      "hostname": "compute1",
+      "time": "2026-12-08T05:43:24Z",
+      "loadavg": "16.00 15.97 15.90 1/456 158710",
+      "cpu_mhz_min": 3644.594,
+      "cpu_mhz_mean": 3796.9,
+      "cpu_mhz_max": 4355.496,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "127808876",
+      "temps_c": {
+        "k10temp/temp1": 78.375
+      }
+    }
+  },
+  "slurm": {
+    "job_id": "52",
+    "nodelist": "compute[1-2],headnode"
+  }
+}

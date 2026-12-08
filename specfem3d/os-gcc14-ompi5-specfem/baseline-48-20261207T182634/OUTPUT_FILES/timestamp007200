@@ -1,0 +1,14 @@
+ Time step #         7200
+ Time:    36.9944992      seconds
+ Elapsed time in seconds =    406.28513322900000     
+ Elapsed time in hh:mm:ss =      0 h 06 m 46 s
+ Mean elapsed time per time step in seconds =    5.6428490726250002E-002
+ Max norm displacement vector U in all slices (m) =    9.37318802    
+ Time steps done =         7200  out of         7700
+ Time steps remaining =          500
+ Estimated remaining time in seconds =    28.214245363125002     
+ Estimated remaining time in hh:mm:ss =      0 h 00 m 28 s
+ Estimated total run time in seconds =    434.49937859212503     
+ Estimated total run time in hh:mm:ss =      0 h 07 m 14 s
+ We have done    93.5064926     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 20:32

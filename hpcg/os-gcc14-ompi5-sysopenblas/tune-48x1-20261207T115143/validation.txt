@@ -1,0 +1,12 @@
+Memory Use Information::Total memory used for data (Gbytes)=102.499
+Benchmark Time Summary::Total=370.218
+Final Summary=
+Final Summary::HPCG result is VALID with a GFLOP/s rating of=35.9592
+Final Summary::HPCG 2.4 rating for historical reasons is=36.1743
+Final Summary::Reference version of ComputeDotProduct used=Performance results are most likely suboptimal
+Final Summary::Reference version of ComputeSPMV used=Performance results are most likely suboptimal
+Final Summary::Reference version of ComputeMG used=Performance results are most likely suboptimal
+Final Summary::Reference version of ComputeWAXPBY used=Performance results are most likely suboptimal
+Final Summary::Results are valid but execution time (sec) is=370.218
+Final Summary::Official results execution time (sec) must be at least=1800
+NOTE: 300 s run: valid for tuning, NOT submittable (minimum 1800 s)

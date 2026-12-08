@@ -1,0 +1,114 @@
+{
+  "stack": "os-gcc14-ompi5-specfem",
+  "binaries": {
+    "/home/teamlead/hpc-work/build/specfem3d/os-gcc14-ompi5-specfem/install/bin/xgenerate_databases": {
+      "ok": true,
+      "tracked": [
+        {
+          "lib": "libmpi.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_mpifh.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_mpifh.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_usempi_ignore_tkr.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_usempi_ignore_tkr.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_usempif08.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_usempif08.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libopen-pal.so.80",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libopen-pal.so.80",
+          "family": "mpi"
+        },
+        {
+          "lib": "libpmix.so.2",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libpmix.so.2",
+          "family": "mpi"
+        }
+      ],
+      "problems": []
+    },
+    "/home/teamlead/hpc-work/build/specfem3d/os-gcc14-ompi5-specfem/install/bin/xmeshfem3D": {
+      "ok": true,
+      "tracked": [
+        {
+          "lib": "libmpi.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_mpifh.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_mpifh.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_usempi_ignore_tkr.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_usempi_ignore_tkr.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_usempif08.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_usempif08.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libopen-pal.so.80",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libopen-pal.so.80",
+          "family": "mpi"
+        },
+        {
+          "lib": "libpmix.so.2",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libpmix.so.2",
+          "family": "mpi"
+        }
+      ],
+      "problems": []
+    },
+    "/home/teamlead/hpc-work/build/specfem3d/os-gcc14-ompi5-specfem/install/bin/xspecfem3D": {
+      "ok": true,
+      "tracked": [
+        {
+          "lib": "libmpi.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_mpifh.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_mpifh.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_usempi_ignore_tkr.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_usempi_ignore_tkr.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libmpi_usempif08.so.40",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libmpi_usempif08.so.40",
+          "family": "mpi"
+        },
+        {
+          "lib": "libopen-pal.so.80",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libopen-pal.so.80",
+          "family": "mpi"
+        },
+        {
+          "lib": "libpmix.so.2",
+          "path": "/opt/hpc/sw/openmpi/5.0.6/gcc14-znver5/lib/libpmix.so.2",
+          "family": "mpi"
+        }
+      ],
+      "problems": []
+    }
+  },
+  "ok": true
+}

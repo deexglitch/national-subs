@@ -1,0 +1,1351 @@
+ **********************************************
+ **** Specfem 3-D Solver - MPI version f90 ****
+ **********************************************
+
+ Running Git package version of the code: v4.1.1
+ which is Git c67d3ae7d4bfc5ac75cb9e5601d93afa262d3d8d
+ dating 2024-03-15 21:43:29 +0100
+
+
+
+
+ There are           48  MPI processes
+ Processes are numbered from 0 to           47
+
+ There is a total of           48  slices
+
+  NDIM =            3
+
+  NGLLX =            5
+  NGLLY =            5
+  NGLLZ =            5
+
+ using single precision for the calculations
+
+ smallest and largest possible floating-point numbers are:    1.17549435E-38   3.40282347E+38
+
+ velocity model:   default 
+
+ Reading mesh databases...
+   database file          : external_mesh.h5
+   from directory         : ./DATABASES_MPI
+   using HDF5 file format
+
+   simulation w/ acoustic    domain:  F
+   simulation w/ elastic     domain:  T
+   simulation w/ poroelastic domain:  F
+
+   slice 0 has:
+   number of elements acoustic   :           0
+   number of elements elastic    :       43776
+   number of elements poroelastic:           0
+   done
+
+   total acoustic elements    :           0
+   total elastic elements     :     2101248
+   total poroelastic elements :           0
+
+ Mesh resolution:
+
+ ********
+ minimum and maximum number of elements
+ and points in the CUBIT + SCOTCH mesh:
+
+ NSPEC_global_min =        43776
+ NSPEC_global_max =        43776
+ NSPEC_global_max / NSPEC_global_min imbalance =    1.00000000      =    0.00000000      %
+ NSPEC_global_sum =      2101248
+
+ NGLOB_global_min =      2861865
+ NGLOB_global_max =      2861865
+ NGLOB_global_max / NGLOB_global_min imbalance =    1.00000000      =    0.00000000      %
+ NGLOB_global_sum =    137369520
+
+ If you have elements of a single type (all acoustic, all elastic, all poroelastic, and without CPML)
+ in the whole mesh, then there should be no significant imbalance in the above numbers.
+ Otherwise, it is normal to have imbalance in elements and points because the domain decomposer
+ compensates for the different cost of different elements by partitioning them unevenly among processes.
+ ********
+
+
+ ********
+ Model: P   velocity min,max =    5600.00000       8200.00000    
+ Model: S   velocity min,max =    3200.00000       4700.00000    
+
+ Model: Poisson's ratio min,max =   0.254510880      0.257575750    
+ ********
+
+ *********************************************
+ *** Verification of simulation parameters ***
+ *********************************************
+
+ *** Xmin and Xmax of the model =    429731.469       528928.562    
+ *** Ymin and Ymax of the model =    6982352.00       7082200.00    
+ *** Zmin and Zmax of the model =   -45000.0000       0.00000000    
+
+ *** Max GLL point distance =    458.257812    
+ *** Min GLL point distance =    59.4375000    
+ *** Max/min ratio =    7.70991039    
+
+ *** Max element size =    1400.00000    
+ *** Min element size =    344.375000    
+ *** Max/min ratio =    4.06533575    
+
+ *** Minimum period resolved =   0.433673978    
+ *** Maximum suggested time step =    3.59999994E-03
+
+ *** for DT :    2.7499999999999998E-003
+ *** Max stability for wave velocities =   0.379390121    
+
+ Elapsed time for checking mesh resolution in seconds =    3.8409754999999997E-002
+
+ ******************************************
+ There is a total of           48  slices
+ ******************************************
+
+
+ kd-tree:
+   total data points:      1181952
+   theoretical   number of nodes:      2363900
+                tree memory size:    72.1405029     MB
+   actual        number of nodes:      2363903
+                tree memory size:    72.1405945     MB
+   maximum depth   :           22
+   creation timing :   0.229342461     (s)
+
+
+ sources:            1
+
+ ********************
+  locating sources
+ ********************
+
+ reading source information from ./DATA/CMTSOLUTION file
+
+ UTM projection:
+   UTM zone:          -35
+
+
+ source #            1
+   source located in slice           27
+                  in element        28836
+                  in elastic domain
+
+   using moment tensor source: 
+     xi coordinate of source in that element:  -0.14092032911606053     
+     eta coordinate of source in that element:  -0.61409634740100549     
+     gamma coordinate of source in that element:   0.17647087208035175     
+
+   source time function:
+     using (quasi) Heaviside source time function
+              half duration:    1.3000000000000000       seconds
+
+     time shift:    0.0000000000000000       seconds
+
+   magnitude of the source:
+        scalar moment M0 =    2.0445314915769824E+024  dyne-cm
+     moment magnitude Mw =    5.5070627269396759     
+
+   original (requested) position of the source:
+
+             latitude:   -26.829999999999998     
+            longitude:    26.789999999999999     
+
+            UTM x:    479133.54337707011     
+            UTM y:    7032376.3349496769     
+            depth:    12.000000000000000       km
+   topo elevation:    0.0000000000000000     
+
+   position of the source that will be used:
+
+            UTM x:    479133.54337707011     
+            UTM y:    7032376.3349496769     
+            depth:    12.000000000000002       km
+                z:   -12000.000000000002     
+
+   error in location of the source:    9.33141564E-10  m
+
+
+
+ maximum error in location of the sources:    9.33141564E-10  m
+
+
+ Elapsed time for detection of sources in seconds =    1.20763732E-02
+
+ End of source detection - done
+
+
+ printing the source-time function
+
+ receivers:
+
+   there are            5  stations in file ./DATA/STATIONS
+   saving            5  stations inside the model in file ./DATA/STATIONS_FILTERED
+   excluding            0  stations located outside the model
+
+   Total number of receivers =            5
+
+
+ ********************
+  locating receivers
+ ********************
+
+ reading receiver information from ./DATA/STATIONS_FILTERED file
+
+
+ station #            1     AF    ORKN
+      original latitude:   -26.9799995    
+      original longitude:    26.7199993    
+      original UTM x:    472214.781    
+      original UTM y:    7015749.00    
+      original depth:    0.00000000      m
+      horizontal distance:    18.0092525    
+      target x, y, z:    472214.781       7015749.00       0.00000000    
+      closest estimate found:    5.82076609E-11  m away
+
+      receiver located in slice           19
+                       in element        42640
+                       in elastic domain
+      at coordinates: 
+      xi    =  -0.31562303315128221     
+      eta   =  -0.55908908796823542     
+      gamma =    1.0000000000000000     
+      rotation matrix: 
+      nu1 =    1.00000000       0.00000000       0.00000000    
+      nu2 =    0.00000000       1.00000000       0.00000000    
+      nu3 =    0.00000000       0.00000000       1.00000000    
+      UTM x:    472214.76879575953     
+      UTM y:    7015749.1368371285     
+      depth:    0.0000000000000000       m
+      z:    0.0000000000000000     
+
+
+
+ station #            2     AF    KLER
+      original latitude:   -26.8500004    
+      original longitude:    26.6599998    
+      original UTM x:    466222.062    
+      original UTM y:    7030133.00    
+      original depth:    0.00000000      m
+      horizontal distance:    13.1048727    
+      target x, y, z:    466222.062       7030133.00       0.00000000    
+      closest estimate found:    0.00000000      m away
+
+      receiver located in slice           18
+                       in element        43630
+                       in elastic domain
+      at coordinates: 
+      xi    =   0.88702559969762274     
+      eta   =   0.75844123236803651     
+      gamma =    1.0000000000000000     
+      rotation matrix: 
+      nu1 =    1.00000000       0.00000000       0.00000000    
+      nu2 =    0.00000000       1.00000000       0.00000000    
+      nu3 =    0.00000000       0.00000000       1.00000000    
+      UTM x:    466222.07493999792     
+      UTM y:    7030133.1947204154     
+      depth:    0.0000000000000000       m
+      z:    0.0000000000000000     
+
+
+
+ station #            3     AF    STIL
+      original latitude:   -26.8400002    
+      original longitude:    26.8500004    
+      original UTM x:    485096.719    
+      original UTM y:    7031277.00    
+      original depth:    0.00000000      m
+      horizontal distance:    6.06361055    
+      target x, y, z:    485096.719       7031277.00       0.00000000    
+      closest estimate found:    0.00000000      m away
+
+      receiver located in slice           20
+                       in element        43721
+                       in elastic domain
+      at coordinates: 
+      xi    =   0.48496074533731648     
+      eta   =  -0.84146084628569395     
+      gamma =    1.0000000000000000     
+      rotation matrix: 
+      nu1 =    1.00000000       0.00000000       0.00000000    
+      nu2 =    0.00000000       1.00000000       0.00000000    
+      nu3 =    0.00000000       0.00000000       1.00000000    
+      UTM x:    485096.70683336107     
+      UTM y:    7031277.2201799657     
+      depth:    0.0000000000000000       m
+      z:    0.0000000000000000     
+
+
+
+ station #            4     AF    POTC
+      original latitude:   -26.7099991    
+      original longitude:    27.0900002    
+      original UTM x:    508952.156    
+      original UTM y:    7045681.00    
+      original depth:    0.00000000      m
+      horizontal distance:    32.6522102    
+      target x, y, z:    508952.156       7045681.00       0.00000000    
+      closest estimate found:    0.00000000      m away
+
+      receiver located in slice           30
+                       in element        43539
+                       in elastic domain
+      at coordinates: 
+      xi    =  -0.99561961594874049     
+      eta   =   0.55425078252155791     
+      gamma =    1.0000000000000000     
+      rotation matrix: 
+      nu1 =    1.00000000       0.00000000       0.00000000    
+      nu2 =    0.00000000       1.00000000       0.00000000    
+      nu3 =    0.00000000       0.00000000       1.00000000    
+      UTM x:    508952.16056582233     
+      UTM y:    7045681.1052034553     
+      depth:    0.0000000000000000       m
+      z:    0.0000000000000000     
+
+
+
+ station #            5     AF    VILJ
+      original latitude:   -27.0499992    
+      original longitude:    26.9500008    
+      original UTM x:    495041.438    
+      original UTM y:    7008026.00    
+      original depth:    0.00000000      m
+      horizontal distance:    29.0862503    
+      target x, y, z:    495041.438       7008026.00       0.00000000    
+      closest estimate found:    9.33139788E-10  m away
+
+      receiver located in slice           13
+                       in element        43246
+                       in elastic domain
+      at coordinates: 
+      xi    =   0.23007737847852514     
+      eta   =  -0.26233118838773894     
+      gamma =    1.0000000000000000     
+      rotation matrix: 
+      nu1 =    1.00000000       0.00000000       0.00000000    
+      nu2 =    0.00000000       1.00000000       0.00000000    
+      nu3 =    0.00000000       0.00000000       1.00000000    
+      UTM x:    495041.43613852479     
+      UTM y:    7008025.7938910192     
+      depth:    0.0000000000000000       m
+      z:    0.0000000000000000     
+
+
+
+ maximum error in location of all the receivers:    9.33139788E-10  m
+
+ Elapsed time for receiver detection in seconds =    2.32609212E-02
+
+ End of receiver detection - done
+
+ found a total of            5  receivers in all the slices
+
+ source arrays:
+   number of sources is            1
+   size of source array                 =    1.43051147E-03 MB
+                                        =    1.39698386E-06 GB
+
+ seismograms:
+   seismograms written by main process only
+
+   Total number of simulation steps (NSTEP)                       =         6000
+   writing out seismograms at every NTSTEP_BETWEEN_OUTPUT_SEISMOS =         6000
+   number of subsampling steps for seismograms                    =            1
+   Total number of samples for seismograms                        =         6000
+
+
+   maximum number of local receivers is            1  in slice           13
+   size of maximum seismogram array       =    6.86645508E-02 MB
+                                          =    6.70552254E-05 GB
+
+
+ Total number of samples for seismograms =         6000
+
+
+ Simulation setup:
+
+   no acoustic simulation
+ incorporating elastic simulation
+   no poroelastic simulation
+
+   no attenuation
+   no anisotropy
+   no oceans
+   no gravity
+   no movie simulation
+
+
+ preparing mass matrices
+ preparing constants
+ preparing wavefields
+ preparing fault simulation
+   no dynamic faults
+   no kinematic faults
+   no fault simulation
+ preparing gravity
+   no gravity simulation
+ preparing Stacey absorbing boundaries
+ preparing optimized arrays
+   number of regular shaped elements  :            0
+   number of irregular shaped elements:        43776
+   fused array done
+   bandwidth test (STREAM TRIAD): 
+      memory accesses =    98.2543335     MB
+      timing  min/max =    2.57917866E-02 s /    2.59779077E-02 s
+      timing      avg =    2.58634258E-02 s
+      bandwidth       =    3.70993018     GB/s
+
+
+ Elapsed time for preparing timerun in seconds =   0.56473998300000006     
+
+ ************
+  time loop
+ ************
+               scheme:         Newmark
+
+            time step:    2.74999999E-03  s
+ number of time steps:         6000
+ total simulated time:    16.5000000      seconds
+ start time:  -2.59999990      seconds
+
+ All processes are synchronized before the time loop
+
+ Starting time iteration loop...
+
+ Time step #            5
+ Time:   -2.58899999      seconds
+ Elapsed time in seconds =   0.89483090599999993     
+ Elapsed time in hh:mm:ss =      0 h 00 m 00 s
+ Mean elapsed time per time step in seconds =   0.178966179    
+ Max norm displacement vector U in all slices (m) =    1.00968900E-05
+ Time steps done =            5  out of         6000
+ Time steps remaining =         5995
+ Estimated remaining time in seconds =    1072.90222    
+ Estimated remaining time in hh:mm:ss =      0 h 17 m 52 s
+ Estimated total run time in seconds =    1073.79712    
+ Estimated total run time in hh:mm:ss =      0 h 17 m 53 s
+ We have done    8.33333358E-02 % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:26
+ ************************************************************
+ **** BEWARE: the above time estimates are not very reliable
+ **** because fewer than 100 iterations have been performed
+ ************************************************************
+
+ Time step #          100
+ Time:   -2.32774997      seconds
+ Elapsed time in seconds =    21.288377204000000     
+ Elapsed time in hh:mm:ss =      0 h 00 m 21 s
+ Mean elapsed time per time step in seconds =   0.212883770    
+ Max norm displacement vector U in all slices (m) =    2.58066808E-04
+ Time steps done =          100  out of         6000
+ Time steps remaining =         5900
+ Estimated remaining time in seconds =    1256.01428    
+ Estimated remaining time in hh:mm:ss =      0 h 20 m 56 s
+ Estimated total run time in seconds =    1277.30261    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 17 s
+ We have done    1.66666663     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #          200
+ Time:   -2.05275011      seconds
+ Elapsed time in seconds =    42.734808418999997     
+ Elapsed time in hh:mm:ss =      0 h 00 m 42 s
+ Mean elapsed time per time step in seconds =   0.213674039    
+ Max norm displacement vector U in all slices (m) =    1.92087214E-03
+ Time steps done =          200  out of         6000
+ Time steps remaining =         5800
+ Estimated remaining time in seconds =    1239.30945    
+ Estimated remaining time in hh:mm:ss =      0 h 20 m 39 s
+ Estimated total run time in seconds =    1282.04431    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 22 s
+ We have done    3.33333325     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #          300
+ Time:   -1.77775002      seconds
+ Elapsed time in seconds =    64.139104426999992     
+ Elapsed time in hh:mm:ss =      0 h 01 m 04 s
+ Mean elapsed time per time step in seconds =   0.213797018    
+ Max norm displacement vector U in all slices (m) =    1.14267208E-02
+ Time steps done =          300  out of         6000
+ Time steps remaining =         5700
+ Estimated remaining time in seconds =    1218.64294    
+ Estimated remaining time in hh:mm:ss =      0 h 20 m 18 s
+ Estimated total run time in seconds =    1282.78210    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 22 s
+ We have done    5.00000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #          400
+ Time:   -1.50275004      seconds
+ Elapsed time in seconds =    85.587128992000004     
+ Elapsed time in hh:mm:ss =      0 h 01 m 25 s
+ Mean elapsed time per time step in seconds =   0.213967815    
+ Max norm displacement vector U in all slices (m) =    5.44623584E-02
+ Time steps done =          400  out of         6000
+ Time steps remaining =         5600
+ Estimated remaining time in seconds =    1198.21985    
+ Estimated remaining time in hh:mm:ss =      0 h 19 m 58 s
+ Estimated total run time in seconds =    1283.80688    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 23 s
+ We have done    6.66666651     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #          500
+ Time:   -1.22774994      seconds
+ Elapsed time in seconds =    107.03628299200000     
+ Elapsed time in hh:mm:ss =      0 h 01 m 47 s
+ Mean elapsed time per time step in seconds =   0.214072570    
+ Max norm displacement vector U in all slices (m) =   0.208725572    
+ Time steps done =          500  out of         6000
+ Time steps remaining =         5500
+ Estimated remaining time in seconds =    1177.39917    
+ Estimated remaining time in hh:mm:ss =      0 h 19 m 37 s
+ Estimated total run time in seconds =    1284.43542    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 24 s
+ We have done    8.33333302     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #          600
+ Time:  -0.952750027      seconds
+ Elapsed time in seconds =    128.48619682000000     
+ Elapsed time in hh:mm:ss =      0 h 02 m 08 s
+ Mean elapsed time per time step in seconds =   0.214143664    
+ Max norm displacement vector U in all slices (m) =   0.646630764    
+ Time steps done =          600  out of         6000
+ Time steps remaining =         5400
+ Estimated remaining time in seconds =    1156.37573    
+ Estimated remaining time in hh:mm:ss =      0 h 19 m 16 s
+ Estimated total run time in seconds =    1284.86194    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 24 s
+ We have done    10.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #          700
+ Time:  -0.677749991      seconds
+ Elapsed time in seconds =    149.95481911400000     
+ Elapsed time in hh:mm:ss =      0 h 02 m 29 s
+ Mean elapsed time per time step in seconds =   0.214221165    
+ Max norm displacement vector U in all slices (m) =    1.63112688    
+ Time steps done =          700  out of         6000
+ Time steps remaining =         5300
+ Estimated remaining time in seconds =    1135.37219    
+ Estimated remaining time in hh:mm:ss =      0 h 18 m 55 s
+ Estimated total run time in seconds =    1285.32703    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 25 s
+ We have done    11.6666670     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #          800
+ Time:  -0.402749985      seconds
+ Elapsed time in seconds =    171.39269034200001     
+ Elapsed time in hh:mm:ss =      0 h 02 m 51 s
+ Mean elapsed time per time step in seconds =   0.214240864    
+ Max norm displacement vector U in all slices (m) =    3.38415146    
+ Time steps done =          800  out of         6000
+ Time steps remaining =         5200
+ Estimated remaining time in seconds =    1114.05249    
+ Estimated remaining time in hh:mm:ss =      0 h 18 m 34 s
+ Estimated total run time in seconds =    1285.44519    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 25 s
+ We have done    13.3333330     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #          900
+ Time:  -0.127749994      seconds
+ Elapsed time in seconds =    192.89464091100001     
+ Elapsed time in hh:mm:ss =      0 h 03 m 12 s
+ Mean elapsed time per time step in seconds =   0.214327380    
+ Max norm displacement vector U in all slices (m) =    5.85653496    
+ Time steps done =          900  out of         6000
+ Time steps remaining =         5100
+ Estimated remaining time in seconds =    1093.06958    
+ Estimated remaining time in hh:mm:ss =      0 h 18 m 13 s
+ Estimated total run time in seconds =    1285.96423    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 25 s
+ We have done    15.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1000
+ Time:   0.147249997      seconds
+ Elapsed time in seconds =    213.83819839500001     
+ Elapsed time in hh:mm:ss =      0 h 03 m 33 s
+ Mean elapsed time per time step in seconds =   0.213838205    
+ Max norm displacement vector U in all slices (m) =    8.61837482    
+ Time steps done =         1000  out of         6000
+ Time steps remaining =         5000
+ Estimated remaining time in seconds =    1069.19104    
+ Estimated remaining time in hh:mm:ss =      0 h 17 m 49 s
+ Estimated total run time in seconds =    1283.02917    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 23 s
+ We have done    16.6666660     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1100
+ Time:   0.422250003      seconds
+ Elapsed time in seconds =    234.74836748100000     
+ Elapsed time in hh:mm:ss =      0 h 03 m 54 s
+ Mean elapsed time per time step in seconds =   0.213407606    
+ Max norm displacement vector U in all slices (m) =    11.0619545    
+ Time steps done =         1100  out of         6000
+ Time steps remaining =         4900
+ Estimated remaining time in seconds =    1045.69727    
+ Estimated remaining time in hh:mm:ss =      0 h 17 m 25 s
+ Estimated total run time in seconds =    1280.44568    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 20 s
+ We have done    18.3333340     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         1200
+ Time:   0.697250009      seconds
+ Elapsed time in seconds =    255.80528568000003     
+ Elapsed time in hh:mm:ss =      0 h 04 m 15 s
+ Mean elapsed time per time step in seconds =   0.213171065    
+ Max norm displacement vector U in all slices (m) =    12.7742405    
+ Time steps done =         1200  out of         6000
+ Time steps remaining =         4800
+ Estimated remaining time in seconds =    1023.22113    
+ Estimated remaining time in hh:mm:ss =      0 h 17 m 03 s
+ Estimated total run time in seconds =    1279.02649    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 19 s
+ We have done    20.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1300
+ Time:   0.972249985      seconds
+ Elapsed time in seconds =    276.92299349000001     
+ Elapsed time in hh:mm:ss =      0 h 04 m 36 s
+ Mean elapsed time per time step in seconds =   0.213017687    
+ Max norm displacement vector U in all slices (m) =    13.7244320    
+ Time steps done =         1300  out of         6000
+ Time steps remaining =         4700
+ Estimated remaining time in seconds =    1001.18311    
+ Estimated remaining time in hh:mm:ss =      0 h 16 m 41 s
+ Estimated total run time in seconds =    1278.10608    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 18 s
+ We have done    21.6666660     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1400
+ Time:    1.24724996      seconds
+ Elapsed time in seconds =    297.56243157799997     
+ Elapsed time in hh:mm:ss =      0 h 04 m 57 s
+ Mean elapsed time per time step in seconds =   0.212544590    
+ Max norm displacement vector U in all slices (m) =    14.1419601    
+ Time steps done =         1400  out of         6000
+ Time steps remaining =         4600
+ Estimated remaining time in seconds =    977.705139    
+ Estimated remaining time in hh:mm:ss =      0 h 16 m 17 s
+ Estimated total run time in seconds =    1275.26758    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 15 s
+ We have done    23.3333340     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         1500
+ Time:    1.52225006      seconds
+ Elapsed time in seconds =    318.18067906099998     
+ Elapsed time in hh:mm:ss =      0 h 05 m 18 s
+ Mean elapsed time per time step in seconds =   0.212120458    
+ Max norm displacement vector U in all slices (m) =    14.2872152    
+ Time steps done =         1500  out of         6000
+ Time steps remaining =         4500
+ Estimated remaining time in seconds =    954.542053    
+ Estimated remaining time in hh:mm:ss =      0 h 15 m 54 s
+ Estimated total run time in seconds =    1272.72266    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 12 s
+ We have done    25.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1600
+ Time:    1.79725003      seconds
+ Elapsed time in seconds =    339.29795864099998     
+ Elapsed time in hh:mm:ss =      0 h 05 m 39 s
+ Mean elapsed time per time step in seconds =   0.212061226    
+ Max norm displacement vector U in all slices (m) =    14.3272238    
+ Time steps done =         1600  out of         6000
+ Time steps remaining =         4400
+ Estimated remaining time in seconds =    933.069397    
+ Estimated remaining time in hh:mm:ss =      0 h 15 m 33 s
+ Estimated total run time in seconds =    1272.36731    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 12 s
+ We have done    26.6666660     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1700
+ Time:    2.07224989      seconds
+ Elapsed time in seconds =    360.35771913200000     
+ Elapsed time in hh:mm:ss =      0 h 06 m 00 s
+ Mean elapsed time per time step in seconds =   0.211975127    
+ Max norm displacement vector U in all slices (m) =    14.3359461    
+ Time steps done =         1700  out of         6000
+ Time steps remaining =         4300
+ Estimated remaining time in seconds =    911.493042    
+ Estimated remaining time in hh:mm:ss =      0 h 15 m 11 s
+ Estimated total run time in seconds =    1271.85083    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 11 s
+ We have done    28.3333340     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         1800
+ Time:    2.34724998      seconds
+ Elapsed time in seconds =    381.46983747600001     
+ Elapsed time in hh:mm:ss =      0 h 06 m 21 s
+ Mean elapsed time per time step in seconds =   0.211927682    
+ Max norm displacement vector U in all slices (m) =    14.3374596    
+ Time steps done =         1800  out of         6000
+ Time steps remaining =         4200
+ Estimated remaining time in seconds =    890.096313    
+ Estimated remaining time in hh:mm:ss =      0 h 14 m 50 s
+ Estimated total run time in seconds =    1271.56616    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 11 s
+ We have done    30.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         1900
+ Time:    2.62225008      seconds
+ Elapsed time in seconds =    402.61932240599998     
+ Elapsed time in hh:mm:ss =      0 h 06 m 42 s
+ Mean elapsed time per time step in seconds =   0.211904913    
+ Max norm displacement vector U in all slices (m) =    14.3376818    
+ Time steps done =         1900  out of         6000
+ Time steps remaining =         4100
+ Estimated remaining time in seconds =    868.810120    
+ Estimated remaining time in hh:mm:ss =      0 h 14 m 28 s
+ Estimated total run time in seconds =    1271.42944    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 11 s
+ We have done    31.6666660     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2000
+ Time:    2.89724994      seconds
+ Elapsed time in seconds =    423.68316413499997     
+ Elapsed time in hh:mm:ss =      0 h 07 m 03 s
+ Mean elapsed time per time step in seconds =   0.211841583    
+ Max norm displacement vector U in all slices (m) =    14.3377190    
+ Time steps done =         2000  out of         6000
+ Time steps remaining =         4000
+ Estimated remaining time in seconds =    847.366333    
+ Estimated remaining time in hh:mm:ss =      0 h 14 m 07 s
+ Estimated total run time in seconds =    1271.04944    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 11 s
+ We have done    33.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2100
+ Time:    3.17225003      seconds
+ Elapsed time in seconds =    444.78462026699998     
+ Elapsed time in hh:mm:ss =      0 h 07 m 24 s
+ Mean elapsed time per time step in seconds =   0.211802199    
+ Max norm displacement vector U in all slices (m) =    14.3377476    
+ Time steps done =         2100  out of         6000
+ Time steps remaining =         3900
+ Estimated remaining time in seconds =    826.028564    
+ Estimated remaining time in hh:mm:ss =      0 h 13 m 46 s
+ Estimated total run time in seconds =    1270.81323    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 10 s
+ We have done    35.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         2200
+ Time:    3.44724989      seconds
+ Elapsed time in seconds =    465.56422880800000     
+ Elapsed time in hh:mm:ss =      0 h 07 m 45 s
+ Mean elapsed time per time step in seconds =   0.211620107    
+ Max norm displacement vector U in all slices (m) =    14.3377790    
+ Time steps done =         2200  out of         6000
+ Time steps remaining =         3800
+ Estimated remaining time in seconds =    804.156372    
+ Estimated remaining time in hh:mm:ss =      0 h 13 m 24 s
+ Estimated total run time in seconds =    1269.72058    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 09 s
+ We have done    36.6666679     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2300
+ Time:    3.72224998      seconds
+ Elapsed time in seconds =    485.63014927600000     
+ Elapsed time in hh:mm:ss =      0 h 08 m 05 s
+ Mean elapsed time per time step in seconds =   0.211143538    
+ Max norm displacement vector U in all slices (m) =    14.3378248    
+ Time steps done =         2300  out of         6000
+ Time steps remaining =         3700
+ Estimated remaining time in seconds =    781.231140    
+ Estimated remaining time in hh:mm:ss =      0 h 13 m 01 s
+ Estimated total run time in seconds =    1266.86121    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 06 s
+ We have done    38.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2400
+ Time:    3.99725008      seconds
+ Elapsed time in seconds =    505.79298240599996     
+ Elapsed time in hh:mm:ss =      0 h 08 m 25 s
+ Mean elapsed time per time step in seconds =   0.210747078    
+ Max norm displacement vector U in all slices (m) =    14.3378897    
+ Time steps done =         2400  out of         6000
+ Time steps remaining =         3600
+ Estimated remaining time in seconds =    758.689453    
+ Estimated remaining time in hh:mm:ss =      0 h 12 m 38 s
+ Estimated total run time in seconds =    1264.48242    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 04 s
+ We have done    40.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         2500
+ Time:    4.27225018      seconds
+ Elapsed time in seconds =    525.92711688600002     
+ Elapsed time in hh:mm:ss =      0 h 08 m 45 s
+ Mean elapsed time per time step in seconds =   0.210370854    
+ Max norm displacement vector U in all slices (m) =    14.3379745    
+ Time steps done =         2500  out of         6000
+ Time steps remaining =         3500
+ Estimated remaining time in seconds =    736.297974    
+ Estimated remaining time in hh:mm:ss =      0 h 12 m 16 s
+ Estimated total run time in seconds =    1262.22510    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    41.6666679     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2600
+ Time:    4.54724979      seconds
+ Elapsed time in seconds =    546.85169747399993     
+ Elapsed time in hh:mm:ss =      0 h 09 m 06 s
+ Mean elapsed time per time step in seconds =   0.210327581    
+ Max norm displacement vector U in all slices (m) =    14.3380795    
+ Time steps done =         2600  out of         6000
+ Time steps remaining =         3400
+ Estimated remaining time in seconds =    715.113770    
+ Estimated remaining time in hh:mm:ss =      0 h 11 m 55 s
+ Estimated total run time in seconds =    1261.96545    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 01 s
+ We have done    43.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2700
+ Time:    4.82224989      seconds
+ Elapsed time in seconds =    567.82776770700002     
+ Elapsed time in hh:mm:ss =      0 h 09 m 27 s
+ Mean elapsed time per time step in seconds =   0.210306585    
+ Max norm displacement vector U in all slices (m) =    14.3381653    
+ Time steps done =         2700  out of         6000
+ Time steps remaining =         3300
+ Estimated remaining time in seconds =    694.011719    
+ Estimated remaining time in hh:mm:ss =      0 h 11 m 34 s
+ Estimated total run time in seconds =    1261.83948    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 01 s
+ We have done    45.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         2800
+ Time:    5.09724998      seconds
+ Elapsed time in seconds =    588.91319264599997     
+ Elapsed time in hh:mm:ss =      0 h 09 m 48 s
+ Mean elapsed time per time step in seconds =   0.210326135    
+ Max norm displacement vector U in all slices (m) =    14.3381939    
+ Time steps done =         2800  out of         6000
+ Time steps remaining =         3200
+ Estimated remaining time in seconds =    673.043640    
+ Estimated remaining time in hh:mm:ss =      0 h 11 m 13 s
+ Estimated total run time in seconds =    1261.95679    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 01 s
+ We have done    46.6666679     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         2900
+ Time:    5.37225008      seconds
+ Elapsed time in seconds =    609.98133313400001     
+ Elapsed time in hh:mm:ss =      0 h 10 m 09 s
+ Mean elapsed time per time step in seconds =   0.210338384    
+ Max norm displacement vector U in all slices (m) =    14.3381395    
+ Time steps done =         2900  out of         6000
+ Time steps remaining =         3100
+ Estimated remaining time in seconds =    652.049011    
+ Estimated remaining time in hh:mm:ss =      0 h 10 m 52 s
+ Estimated total run time in seconds =    1262.03040    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    48.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         3000
+ Time:    5.64725018      seconds
+ Elapsed time in seconds =    631.08381769300001     
+ Elapsed time in hh:mm:ss =      0 h 10 m 31 s
+ Mean elapsed time per time step in seconds =   0.210361272    
+ Max norm displacement vector U in all slices (m) =    14.3380194    
+ Time steps done =         3000  out of         6000
+ Time steps remaining =         3000
+ Estimated remaining time in seconds =    631.083801    
+ Estimated remaining time in hh:mm:ss =      0 h 10 m 31 s
+ Estimated total run time in seconds =    1262.16760    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    50.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         3100
+ Time:    5.92224979      seconds
+ Elapsed time in seconds =    652.18537213799993     
+ Elapsed time in hh:mm:ss =      0 h 10 m 52 s
+ Mean elapsed time per time step in seconds =   0.210382372    
+ Max norm displacement vector U in all slices (m) =    14.3378983    
+ Time steps done =         3100  out of         6000
+ Time steps remaining =         2900
+ Estimated remaining time in seconds =    610.108887    
+ Estimated remaining time in hh:mm:ss =      0 h 10 m 10 s
+ Estimated total run time in seconds =    1262.29431    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    51.6666679     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         3200
+ Time:    6.19724989      seconds
+ Elapsed time in seconds =    673.25686443300003     
+ Elapsed time in hh:mm:ss =      0 h 11 m 13 s
+ Mean elapsed time per time step in seconds =   0.210392773    
+ Max norm displacement vector U in all slices (m) =    14.3378706    
+ Time steps done =         3200  out of         6000
+ Time steps remaining =         2800
+ Estimated remaining time in seconds =    589.099731    
+ Estimated remaining time in hh:mm:ss =      0 h 09 m 49 s
+ Estimated total run time in seconds =    1262.35657    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    53.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         3300
+ Time:    6.47224998      seconds
+ Elapsed time in seconds =    694.35245757300004     
+ Elapsed time in hh:mm:ss =      0 h 11 m 34 s
+ Mean elapsed time per time step in seconds =   0.210409835    
+ Max norm displacement vector U in all slices (m) =    14.3379850    
+ Time steps done =         3300  out of         6000
+ Time steps remaining =         2700
+ Estimated remaining time in seconds =    568.106567    
+ Estimated remaining time in hh:mm:ss =      0 h 09 m 28 s
+ Estimated total run time in seconds =    1262.45898    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    55.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         3400
+ Time:    6.74725008      seconds
+ Elapsed time in seconds =    715.31074456600004     
+ Elapsed time in hh:mm:ss =      0 h 11 m 55 s
+ Mean elapsed time per time step in seconds =   0.210385516    
+ Max norm displacement vector U in all slices (m) =    14.3381987    
+ Time steps done =         3400  out of         6000
+ Time steps remaining =         2600
+ Estimated remaining time in seconds =    547.002319    
+ Estimated remaining time in hh:mm:ss =      0 h 09 m 07 s
+ Estimated total run time in seconds =    1262.31311    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    56.6666679     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         3500
+ Time:    7.02225018      seconds
+ Elapsed time in seconds =    735.36489272599999     
+ Elapsed time in hh:mm:ss =      0 h 12 m 15 s
+ Mean elapsed time per time step in seconds =   0.210104257    
+ Max norm displacement vector U in all slices (m) =    14.3383846    
+ Time steps done =         3500  out of         6000
+ Time steps remaining =         2500
+ Estimated remaining time in seconds =    525.260620    
+ Estimated remaining time in hh:mm:ss =      0 h 08 m 45 s
+ Estimated total run time in seconds =    1260.62549    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 00 s
+ We have done    58.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         3600
+ Time:    7.29724979      seconds
+ Elapsed time in seconds =    756.26609016199995     
+ Elapsed time in hh:mm:ss =      0 h 12 m 36 s
+ Mean elapsed time per time step in seconds =   0.210073918    
+ Max norm displacement vector U in all slices (m) =    14.3384314    
+ Time steps done =         3600  out of         6000
+ Time steps remaining =         2400
+ Estimated remaining time in seconds =    504.177399    
+ Estimated remaining time in hh:mm:ss =      0 h 08 m 24 s
+ Estimated total run time in seconds =    1260.44348    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 00 s
+ We have done    60.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         3700
+ Time:    7.57224989      seconds
+ Elapsed time in seconds =    777.40666437599998     
+ Elapsed time in hh:mm:ss =      0 h 12 m 57 s
+ Mean elapsed time per time step in seconds =   0.210109904    
+ Max norm displacement vector U in all slices (m) =    14.3383274    
+ Time steps done =         3700  out of         6000
+ Time steps remaining =         2300
+ Estimated remaining time in seconds =    483.252777    
+ Estimated remaining time in hh:mm:ss =      0 h 08 m 03 s
+ Estimated total run time in seconds =    1260.65942    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 00 s
+ We have done    61.6666679     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         3800
+ Time:    7.84724998      seconds
+ Elapsed time in seconds =    798.56920664099994     
+ Elapsed time in hh:mm:ss =      0 h 13 m 18 s
+ Mean elapsed time per time step in seconds =   0.210149795    
+ Max norm displacement vector U in all slices (m) =    14.3381586    
+ Time steps done =         3800  out of         6000
+ Time steps remaining =         2200
+ Estimated remaining time in seconds =    462.329529    
+ Estimated remaining time in hh:mm:ss =      0 h 07 m 42 s
+ Estimated total run time in seconds =    1260.89880    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 00 s
+ We have done    63.3333321     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         3900
+ Time:    8.12224960      seconds
+ Elapsed time in seconds =    819.72680503899994     
+ Elapsed time in hh:mm:ss =      0 h 13 m 39 s
+ Mean elapsed time per time step in seconds =   0.210186362    
+ Max norm displacement vector U in all slices (m) =    14.3380165    
+ Time steps done =         3900  out of         6000
+ Time steps remaining =         2100
+ Estimated remaining time in seconds =    441.391357    
+ Estimated remaining time in hh:mm:ss =      0 h 07 m 21 s
+ Estimated total run time in seconds =    1261.11816    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 01 s
+ We have done    65.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4000
+ Time:    8.39725018      seconds
+ Elapsed time in seconds =    840.45143267799995     
+ Elapsed time in hh:mm:ss =      0 h 14 m 00 s
+ Mean elapsed time per time step in seconds =   0.210112855    
+ Max norm displacement vector U in all slices (m) =    14.3379269    
+ Time steps done =         4000  out of         6000
+ Time steps remaining =         2000
+ Estimated remaining time in seconds =    420.225708    
+ Estimated remaining time in hh:mm:ss =      0 h 07 m 00 s
+ Estimated total run time in seconds =    1260.67712    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 00 s
+ We have done    66.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4100
+ Time:    8.67224979      seconds
+ Elapsed time in seconds =    861.61029228799998     
+ Elapsed time in hh:mm:ss =      0 h 14 m 21 s
+ Mean elapsed time per time step in seconds =   0.210148856    
+ Max norm displacement vector U in all slices (m) =    14.3378811    
+ Time steps done =         4100  out of         6000
+ Time steps remaining =         1900
+ Estimated remaining time in seconds =    399.282806    
+ Estimated remaining time in hh:mm:ss =      0 h 06 m 39 s
+ Estimated total run time in seconds =    1260.89307    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 00 s
+ We have done    68.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         4200
+ Time:    8.94725037      seconds
+ Elapsed time in seconds =    882.78854529499995     
+ Elapsed time in hh:mm:ss =      0 h 14 m 42 s
+ Mean elapsed time per time step in seconds =   0.210187748    
+ Max norm displacement vector U in all slices (m) =    14.3378677    
+ Time steps done =         4200  out of         6000
+ Time steps remaining =         1800
+ Estimated remaining time in seconds =    378.337952    
+ Estimated remaining time in hh:mm:ss =      0 h 06 m 18 s
+ Estimated total run time in seconds =    1261.12646    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 01 s
+ We have done    70.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4300
+ Time:    9.22224998      seconds
+ Elapsed time in seconds =    904.11801606899996     
+ Elapsed time in hh:mm:ss =      0 h 15 m 04 s
+ Mean elapsed time per time step in seconds =   0.210260004    
+ Max norm displacement vector U in all slices (m) =    14.3378725    
+ Time steps done =         4300  out of         6000
+ Time steps remaining =         1700
+ Estimated remaining time in seconds =    357.442017    
+ Estimated remaining time in hh:mm:ss =      0 h 05 m 57 s
+ Estimated total run time in seconds =    1261.56006    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 01 s
+ We have done    71.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4400
+ Time:    9.49724960      seconds
+ Elapsed time in seconds =    923.68582832300001     
+ Elapsed time in hh:mm:ss =      0 h 15 m 23 s
+ Mean elapsed time per time step in seconds =   0.209928602    
+ Max norm displacement vector U in all slices (m) =    14.3378897    
+ Time steps done =         4400  out of         6000
+ Time steps remaining =         1600
+ Estimated remaining time in seconds =    335.885742    
+ Estimated remaining time in hh:mm:ss =      0 h 05 m 35 s
+ Estimated total run time in seconds =    1259.57153    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 59 s
+ We have done    73.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         4500
+ Time:    9.77225018      seconds
+ Elapsed time in seconds =    943.20759181500000     
+ Elapsed time in hh:mm:ss =      0 h 15 m 43 s
+ Mean elapsed time per time step in seconds =   0.209601685    
+ Max norm displacement vector U in all slices (m) =    14.3379097    
+ Time steps done =         4500  out of         6000
+ Time steps remaining =         1500
+ Estimated remaining time in seconds =    314.402527    
+ Estimated remaining time in hh:mm:ss =      0 h 05 m 14 s
+ Estimated total run time in seconds =    1257.61011    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    75.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4600
+ Time:    10.0472498      seconds
+ Elapsed time in seconds =    964.11893030800002     
+ Elapsed time in hh:mm:ss =      0 h 16 m 04 s
+ Mean elapsed time per time step in seconds =   0.209591076    
+ Max norm displacement vector U in all slices (m) =    14.3379202    
+ Time steps done =         4600  out of         6000
+ Time steps remaining =         1400
+ Estimated remaining time in seconds =    293.427490    
+ Estimated remaining time in hh:mm:ss =      0 h 04 m 53 s
+ Estimated total run time in seconds =    1257.54639    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    76.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4700
+ Time:    10.3222504      seconds
+ Elapsed time in seconds =    984.82112867599994     
+ Elapsed time in hh:mm:ss =      0 h 16 m 24 s
+ Mean elapsed time per time step in seconds =   0.209536403    
+ Max norm displacement vector U in all slices (m) =    14.3379259    
+ Time steps done =         4700  out of         6000
+ Time steps remaining =         1300
+ Estimated remaining time in seconds =    272.397339    
+ Estimated remaining time in hh:mm:ss =      0 h 04 m 32 s
+ Estimated total run time in seconds =    1257.21851    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    78.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         4800
+ Time:    10.5972500      seconds
+ Elapsed time in seconds =    1006.1912147020000     
+ Elapsed time in hh:mm:ss =      0 h 16 m 46 s
+ Mean elapsed time per time step in seconds =   0.209623173    
+ Max norm displacement vector U in all slices (m) =    14.3379211    
+ Time steps done =         4800  out of         6000
+ Time steps remaining =         1200
+ Estimated remaining time in seconds =    251.547806    
+ Estimated remaining time in hh:mm:ss =      0 h 04 m 11 s
+ Estimated total run time in seconds =    1257.73901    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    80.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         4900
+ Time:    10.8722496      seconds
+ Elapsed time in seconds =    1027.2484032939999     
+ Elapsed time in hh:mm:ss =      0 h 17 m 07 s
+ Mean elapsed time per time step in seconds =   0.209642529    
+ Max norm displacement vector U in all slices (m) =    14.3379126    
+ Time steps done =         4900  out of         6000
+ Time steps remaining =         1100
+ Estimated remaining time in seconds =    230.606781    
+ Estimated remaining time in hh:mm:ss =      0 h 03 m 50 s
+ Estimated total run time in seconds =    1257.85522    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    81.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5000
+ Time:    11.1472502      seconds
+ Elapsed time in seconds =    1048.1827668900000     
+ Elapsed time in hh:mm:ss =      0 h 17 m 28 s
+ Mean elapsed time per time step in seconds =   0.209636554    
+ Max norm displacement vector U in all slices (m) =    14.3379021    
+ Time steps done =         5000  out of         6000
+ Time steps remaining =         1000
+ Estimated remaining time in seconds =    209.636551    
+ Estimated remaining time in hh:mm:ss =      0 h 03 m 29 s
+ Estimated total run time in seconds =    1257.81934    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    83.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5100
+ Time:    11.4222498      seconds
+ Elapsed time in seconds =    1068.9929417890000     
+ Elapsed time in hh:mm:ss =      0 h 17 m 48 s
+ Mean elapsed time per time step in seconds =   0.209606454    
+ Max norm displacement vector U in all slices (m) =    14.3378954    
+ Time steps done =         5100  out of         6000
+ Time steps remaining =          900
+ Estimated remaining time in seconds =    188.645813    
+ Estimated remaining time in hh:mm:ss =      0 h 03 m 08 s
+ Estimated total run time in seconds =    1257.63879    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 57 s
+ We have done    85.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5200
+ Time:    11.6972504      seconds
+ Elapsed time in seconds =    1090.7510918660000     
+ Elapsed time in hh:mm:ss =      0 h 18 m 10 s
+ Mean elapsed time per time step in seconds =   0.209759831    
+ Max norm displacement vector U in all slices (m) =    14.3378906    
+ Time steps done =         5200  out of         6000
+ Time steps remaining =          800
+ Estimated remaining time in seconds =    167.807861    
+ Estimated remaining time in hh:mm:ss =      0 h 02 m 47 s
+ Estimated total run time in seconds =    1258.55896    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 58 s
+ We have done    86.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5300
+ Time:    11.9722500      seconds
+ Elapsed time in seconds =    1112.2523322049999     
+ Elapsed time in hh:mm:ss =      0 h 18 m 32 s
+ Mean elapsed time per time step in seconds =   0.209858924    
+ Max norm displacement vector U in all slices (m) =    14.3378849    
+ Time steps done =         5300  out of         6000
+ Time steps remaining =          700
+ Estimated remaining time in seconds =    146.901245    
+ Estimated remaining time in hh:mm:ss =      0 h 02 m 26 s
+ Estimated total run time in seconds =    1259.15356    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 59 s
+ We have done    88.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5400
+ Time:    12.2472496      seconds
+ Elapsed time in seconds =    1133.7861475400000     
+ Elapsed time in hh:mm:ss =      0 h 18 m 53 s
+ Mean elapsed time per time step in seconds =   0.209960401    
+ Max norm displacement vector U in all slices (m) =    14.3378801    
+ Time steps done =         5400  out of         6000
+ Time steps remaining =          600
+ Estimated remaining time in seconds =    125.976242    
+ Estimated remaining time in hh:mm:ss =      0 h 02 m 05 s
+ Estimated total run time in seconds =    1259.76233    
+ Estimated total run time in hh:mm:ss =      0 h 20 m 59 s
+ We have done    90.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5500
+ Time:    12.5222502      seconds
+ Elapsed time in seconds =    1157.6107846610000     
+ Elapsed time in hh:mm:ss =      0 h 19 m 17 s
+ Mean elapsed time per time step in seconds =   0.210474685    
+ Max norm displacement vector U in all slices (m) =    14.3378792    
+ Time steps done =         5500  out of         6000
+ Time steps remaining =          500
+ Estimated remaining time in seconds =    105.237343    
+ Estimated remaining time in hh:mm:ss =      0 h 01 m 45 s
+ Estimated total run time in seconds =    1262.84814    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 02 s
+ We have done    91.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         5600
+ Time:    12.7972498      seconds
+ Elapsed time in seconds =    1179.5863045940000     
+ Elapsed time in hh:mm:ss =      0 h 19 m 39 s
+ Mean elapsed time per time step in seconds =   0.210640416    
+ Max norm displacement vector U in all slices (m) =    14.3378801    
+ Time steps done =         5600  out of         6000
+ Time steps remaining =          400
+ Estimated remaining time in seconds =    84.2561646    
+ Estimated remaining time in hh:mm:ss =      0 h 01 m 24 s
+ Estimated total run time in seconds =    1263.84253    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 03 s
+ We have done    93.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5700
+ Time:    13.0722504      seconds
+ Elapsed time in seconds =    1202.4174106940000     
+ Elapsed time in hh:mm:ss =      0 h 20 m 02 s
+ Mean elapsed time per time step in seconds =   0.210950419    
+ Max norm displacement vector U in all slices (m) =    14.3378830    
+ Time steps done =         5700  out of         6000
+ Time steps remaining =          300
+ Estimated remaining time in seconds =    63.2851257    
+ Estimated remaining time in hh:mm:ss =      0 h 01 m 03 s
+ Estimated total run time in seconds =    1265.70251    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 05 s
+ We have done    95.0000000     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         5800
+ Time:    13.3472500      seconds
+ Elapsed time in seconds =    1224.9513429920000     
+ Elapsed time in hh:mm:ss =      0 h 20 m 24 s
+ Mean elapsed time per time step in seconds =   0.211198509    
+ Max norm displacement vector U in all slices (m) =    14.3378944    
+ Time steps done =         5800  out of         6000
+ Time steps remaining =          200
+ Estimated remaining time in seconds =    42.2397003    
+ Estimated remaining time in hh:mm:ss =      0 h 00 m 42 s
+ Estimated total run time in seconds =    1267.19104    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 07 s
+ We have done    96.6666641     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:30
+
+ Time step #         5900
+ Time:    13.6222496      seconds
+ Elapsed time in seconds =    1248.6458082750000     
+ Elapsed time in hh:mm:ss =      0 h 20 m 48 s
+ Mean elapsed time per time step in seconds =   0.211634889    
+ Max norm displacement vector U in all slices (m) =    14.3379107    
+ Time steps done =         5900  out of         6000
+ Time steps remaining =          100
+ Estimated remaining time in seconds =    21.1634884    
+ Estimated remaining time in hh:mm:ss =      0 h 00 m 21 s
+ Estimated total run time in seconds =    1269.80933    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 09 s
+ We have done    98.3333359     % of that
+ The run will finish approximately on (in local time): Mon Dec 07, 2026 21:29
+
+ Time step #         6000
+ Time:    13.8972502      seconds
+ Elapsed time in seconds =    1269.1798827450000     
+ Elapsed time in hh:mm:ss =      0 h 21 m 09 s
+ Mean elapsed time per time step in seconds =   0.211529985    
+ Max norm displacement vector U in all slices (m) =    14.3379202    
+ Time steps done =         6000  out of         6000
+ Time steps remaining =            0
+ Estimated remaining time in seconds =    0.00000000    
+ Estimated remaining time in hh:mm:ss =      0 h 00 m 00 s
+ Estimated total run time in seconds =    1269.17993    
+ Estimated total run time in hh:mm:ss =      0 h 21 m 09 s
+ We have done    100.000000     % of that
+
+ Writing the seismograms
+ Component: .semd
+ Total number of receivers collected is            5  out of            5
+ Creating seismograms in HDF5 file format
+   writing waveforms by main...
+   seismogram file: ./OUTPUT_FILES/seismograms.h5
+ Total number of time steps written:         6000
+ Writing the seismograms by main proc alone took    5.59694171E-02  seconds
+
+ Time loop finished. Timing info:
+ Total elapsed time in seconds =    1269.3793364840001     
+ Total elapsed time in hh:mm:ss =      0 h 21 m 09 s
+
+ finalizing simulation
+
+
+ End of the simulation
+

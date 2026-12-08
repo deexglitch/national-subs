@@ -1,0 +1,49 @@
+WARNING: mesh coarsened to 48x32 elements: this is a smoke test, not a competition run
+WARNING: NSTEP overridden to 200: this is a smoke test, not a competition run
+--- changes against the organisers' DATA ---
+diff -r DATA_baseline/meshfem3D_files/Mesh_Par_file DATA/meshfem3D_files/Mesh_Par_file
+25,26c25,26
+< NEX_XI                          = 144
+< NEX_ETA                         = 96
+---
+> NEX_XI                          = 48
+> NEX_ETA                         = 32
+29,30c29,30
+< NPROC_XI                        = 4
+< NPROC_ETA                       = 8
+---
+> NPROC_XI                        = 2
+> NPROC_ETA                       = 2
+105,109c105,109
+< 1  144  1  96   1   5  5
+< 1  144  1  96   6  11  4
+< 1  144  1  96  12  19  3
+< 1  144  1  96  20  33  2
+< 1  144  1  96  34  38  1
+---
+> 1  48  1  32   1   5  5
+> 1  48  1  32   6  11  4
+> 1  48  1  32  12  19  3
+> 1  48  1  32  20  33  2
+> 1  48  1  32  34  38  1
+diff -r DATA_baseline/Par_file DATA/Par_file
+26c26
+< NPROC                           = 32
+---
+> NPROC                           = 4
+29c29
+< NSTEP                           = 7700
+---
+> NSTEP                           = 200
+SPECFEM mode=baseline ranks=4 decomposition=2x2
+MESHER_S=3.391
+DATABASES_S=3.855
+ *** Maximum suggested time step =    9.25000012E-03
+ *** Maximum suggested time step for simulation =    0.00594333
+SOLVER_S=13.280
+TOTAL_S=20.536
+-rw-r--r--. 1 teamlead teamlead 229360 Dec  7  2026 OUTPUT_FILES/movie_surface.h5
+-rw-r--r--. 1 teamlead teamlead   2466 Dec  7  2026 OUTPUT_FILES/movie_surface.xmf
+-rw-r--r--. 1 teamlead teamlead  16912 Dec  7  2026 OUTPUT_FILES/seismograms.h5
+-rw-r--r--. 1 teamlead teamlead 153784 Dec  7  2026 OUTPUT_FILES/shakemap.h5
+-rw-r--r--. 1 teamlead teamlead   1404 Dec  7  2026 OUTPUT_FILES/shakemap.xmf

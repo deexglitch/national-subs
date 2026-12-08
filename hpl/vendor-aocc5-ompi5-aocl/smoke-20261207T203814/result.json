@@ -1,0 +1,89 @@
+{
+  "benchmark": "hpl",
+  "stack": "vendor-aocc5-ompi5-aocl",
+  "stack_class": "vendor",
+  "preset": "smoke",
+  "tag": "",
+  "run_id": "20261207T203814",
+  "args": {
+    "N": "8000",
+    "NB": "192"
+  },
+  "bench_dir": "/opt/hpc/repo/benchmarks/hpl",
+  "components": [
+    "aocc@5.0.0:default",
+    "openmpi@5.0.6:aocc5-znver5",
+    "aocl@5.0.0:aocc5"
+  ],
+  "profile": "znver5",
+  "opt_flags": "-O3 -march=znver5",
+  "git_commit": "",
+  "git_dirty": false,
+  "user": "teamlead",
+  "submitted_at": "2026-12-07T20:38:14Z",
+  "submit_host": {
+    "hostname": "headnode",
+    "cpu_model": "AMD EPYC 9135 16-Core Processor",
+    "sockets": "1",
+    "cores_per_socket": "16",
+    "threads_per_core": "2",
+    "numa_nodes": "4",
+    "mem_total_gib": 62.3,
+    "kernel": "5.14.0-741.22.1.el9_9.x86_64",
+    "smt": "on",
+    "governor": "",
+    "thp": "[always] madvise never"
+  },
+  "resources": {
+    "nodes": 1,
+    "ntasks_per_node": 4,
+    "cpus_per_task": 1
+  },
+  "run_exit_code": 0,
+  "validation": "passed",
+  "linkcheck": "failed",
+  "metrics": {
+    "gflops": 298.92,
+    "time_s": 1.14,
+    "n": 8000.0
+  },
+  "primary_metric": "gflops",
+  "valid": false,
+  "wall_seconds": 1.565,
+  "system": {
+    "before": {
+      "hostname": "compute1",
+      "time": "2026-12-07T20:37:27Z",
+      "loadavg": "2.73 1.77 0.97 1/466 105484",
+      "cpu_mhz_min": 2342.516,
+      "cpu_mhz_mean": 3691.0,
+      "cpu_mhz_max": 4347.098,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "129153120",
+      "temps_c": {
+        "k10temp/temp1": 69.125
+      }
+    },
+    "after": {
+      "hostname": "compute1",
+      "time": "2026-12-07T20:37:28Z",
+      "loadavg": "2.73 1.77 0.97 1/466 105525",
+      "cpu_mhz_min": 3644.594,
+      "cpu_mhz_mean": 3816.4,
+      "cpu_mhz_max": 4357.215,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "129096752",
+      "temps_c": {
+        "k10temp/temp1": 79.75
+      }
+    }
+  },
+  "slurm": {
+    "job_id": "30",
+    "nodelist": "compute1"
+  }
+}

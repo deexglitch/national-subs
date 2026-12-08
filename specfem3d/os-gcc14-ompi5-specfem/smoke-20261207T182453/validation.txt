@@ -1,0 +1,6 @@
+NOTE: NEX_ETA coarsened (smoke test): not a competition result
+NOTE: NEX_XI coarsened (smoke test): not a competition result
+NOTE: NSTEP overridden (smoke test): not a competition result
+ Total elapsed time in seconds =    12.782711360000000     
+ Total elapsed time in hh:mm:ss =      0 h 00 m 12 s
+ End of the simulation

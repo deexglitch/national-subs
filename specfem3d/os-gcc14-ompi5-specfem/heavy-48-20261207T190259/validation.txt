@@ -1,0 +1,4 @@
+heavy run: DT=0.00275, maximum suggested time step=3.59999994E-03 (README expects about 3.6e-3)
+ Total elapsed time in seconds =    1269.3793364840001     
+ Total elapsed time in hh:mm:ss =      0 h 21 m 09 s
+ End of the simulation

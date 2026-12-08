@@ -1,0 +1,1 @@
+error: openmpi@5.0.6:gcc14-znver5 is not installed; run `hpc sw build --stack os-gcc14-ompi5-specfem`
