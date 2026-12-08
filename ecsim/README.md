@@ -28,6 +28,16 @@
 
 ### Run 3: `CFI`
 
+> [!Note] 
+> The CFI Run provided is a smoke test of the CFI simulation with 10 cycles.
+> 
+> Unfortunately the actual run took too long as a 40min run appeared to be at cycle 30 of 601
+
+| MPI Processes | Initialization (s) | Moments Gathering (s) | Field Calculation (s) | Particle Mover (s) | Writing (s) | Total Runtime (s) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 32 cores (8x4x1) | 0.413381 | 17.3847 | 0.463757 | 2.46612 | 5.21039 | 35.046 |
+
+
 ## Output Logs
 
 Output Logs for all the runs are viewable in their .txts
