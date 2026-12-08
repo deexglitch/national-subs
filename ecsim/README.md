@@ -1,12 +1,12 @@
 ## Versions
 
-OpenMPI: 5.0.6
-GCC: 14
-CMake: 3.31.8
-HDF5: 1.14.6
-H5hut: 2.0.0rc7
-PETSc: 3.22.2
-OpenBLAS: 0.3.29-1.el9
+- **OpenMPI**: 5.0.6
+- **GCC**: 14
+- **CMake*: 3.31.8
+- **HDF5**: 1.14.6
+- **H5hut**: 2.0.0rc7
+- **PETSc**: 3.22.2
+- **OpenBLAS**: 0.3.29-1.el9
 
 ## Results
 
@@ -30,4 +30,4 @@ OpenBLAS: 0.3.29-1.el9
 
 ## Output Logs
 
-Output Logs are viewable [here](./runs)
+Output Logs for all the runs are viewable in their .txts
