@@ -1,9 +1,0 @@
---- changes against the shipped input (only XLEN/YLEN/ZLEN are allowed) ---
-61,62c61,62
-< XLEN = 1            # Number of subdomains in the X direction
-< YLEN = 1               # Number of subdomains in the X direction
----
-> XLEN = 8            # Number of subdomains in the X direction
-> YLEN = 4               # Number of subdomains in the X direction
-ECSIM case=/home/deploy/ecsim_run/CFI.inp ranks=32 layout=8x4x1 output=data
-ECSIM_S=10.219

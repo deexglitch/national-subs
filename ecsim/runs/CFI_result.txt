@@ -1,0 +1,312 @@
+WARNING: ncycles overridden to 10: smoke test, not a competition run
+--- changes against the shipped input (only XLEN/YLEN/ZLEN are allowed) ---
+35c35
+< ncycles = 601          # cycles
+---
+> ncycles = 10          # cycles
+61,62c61,62
+< XLEN = 1            # Number of subdomains in the X direction
+< YLEN = 1               # Number of subdomains in the X direction
+---
+> XLEN = 8            # Number of subdomains in the X direction
+> YLEN = 4               # Number of subdomains in the X direction
+ECSIM case=/home/deploy/ecsim_run/CFI.inp ranks=32 layout=8x4x1 output=data
+
+Number of processes = 32
+-------------------------
+
+
+Virtual Cartesian Processors Topology
+-------------------------------------
+Processors grid: 8x4x1
+Periodicity Field X: 1
+Periodicity Field Y: 1
+Periodicity Field z: 1
+Periodicity Particles X: 1
+Periodicity Particles Y: 1
+Periodicity Particles z: 1
+
+
+Simulation Parameters
+---------------------
+Number of species    = 4
+Number of particles per proc of species 0 = 819200	 (MAX = 4096000)  QOM = -100
+Number of particles per proc of species 1 = 819200	 (MAX = 4096000)  QOM = 1
+Number of particles per proc of species 2 = 819200	 (MAX = 4096000)  QOM = -100
+Number of particles per proc of species 3 = 819200	 (MAX = 4096000)  QOM = 1
+x-Length                 = 5.12
+y-Length                 = 5.12
+z-Length                 = 1
+Number of cells (x)      = 128
+Number of cells (y)      = 128
+Number of cells (z)      = 1
+Time step                = 0.028
+Number of cycles         = 10
+Results saved in  : data
+Case type         : default
+Simulation name   : data
+Poisson correction: no
+---------------------
+Check Simulation Constraints
+---------------------
+Accuracy Constraint:  
+u_th < dx/dt species 0.....OK
+v_th < dy/dt species 0......OK
+u_th < dx/dt species 1.....OK
+v_th < dy/dt species 1......OK
+u_th < dx/dt species 2.....OK
+v_th < dy/dt species 2......OK
+u_th < dx/dt species 3.....OK
+v_th < dy/dt species 3......OK
+
+Finite Grid Stability Constraint:  
+WARNING.  u_th*dt/dx (species 0) = 0.07 < .1
+WARNING. v_th*dt/dy (species 0) = 0.07 < .1
+WARNING.  u_th*dt/dx (species 1) = 0.007 < .1
+WARNING. v_th*dt/dy (species 1) = 0.007 < .1
+WARNING.  u_th*dt/dx (species 2) = 0.07 < .1
+WARNING. v_th*dt/dy (species 2) = 0.07 < .1
+WARNING.  u_th*dt/dx (species 3) = 0.007 < .1
+WARNING. v_th*dt/dy (species 3) = 0.007 < .1
+---------------------------------------------------
+Memory needed for the fields: 4.7 Mb/process
+---------------------------------------------------
+ =========================================================== 
+ WARNING: The case 'default' was not recognized. 
+          Runing simulation with the default initialization. 
+ =========================================================== 
+---------------------------------------------------
+ Species 0:
+   Maximum number of particles per process: 4096000
+   Memory needed for the particles: 284.375 Mb/process
+---------------------------------------------------
+---------------------------------------------------
+ Species 1:
+   Maximum number of particles per process: 4096000
+   Memory needed for the particles: 284.375 Mb/process
+---------------------------------------------------
+---------------------------------------------------
+ Species 2:
+   Maximum number of particles per process: 4096000
+   Memory needed for the particles: 284.375 Mb/process
+---------------------------------------------------
+---------------------------------------------------
+ Species 3:
+   Maximum number of particles per process: 4096000
+   Memory needed for the particles: 284.375 Mb/process
+---------------------------------------------------
+ ======= Cycle 1 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 19 with error  9.832e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 2 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 20 with error  7.957e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 3 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 20 with error  7.215e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 4 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 20 with error  8.283e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 5 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 20 with error  9.062e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 6 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 20 with error  9.200e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+Memory usage (RES/VIRT): average -> 533.0 Mb / 5797.1 Mb 
+                         maximum -> 566.3 Mb / 5844.1 Mb (rank 0) 
+ ======= Cycle 7 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 20 with error  9.910e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 8 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 21 with error  2.936e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+ ======= Cycle 9 ======= 
+*** E CALCULATION ***
+KSP Object: 32 MPI processes
+  type: pgmres
+    restart=30, using Classical (unmodified) Gram-Schmidt Orthogonalization with no iterative refinement
+    happy breakdown tolerance 1e-30
+  maximum iterations=10000, nonzero initial guess
+  tolerances: relative=1e-20, absolute=1e-12, divergence=10000.
+  left preconditioning
+  using PRECONDITIONED norm type for convergence test
+PC Object: 32 MPI processes
+  type: none
+  linear system matrix = precond matrix:
+  Mat Object: 32 MPI processes
+    type: shell
+    rows=156864, cols=156864
+Solver converges at iteration 21 with error  3.031e-13
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+*** ECSIM MOVER species ***
+################################################
+Initialization                : 0.413381 s
+Moments Gathering             : 17.3847 s
+Field Calculation             : 0.463757 s
+Particle Mover                : 2.46612 s
+Writing                       : 5.21039 s
+----------------------------------------------------------
+Total                         : 34.6492 s
+ECSIM_S=35.046
+data/SimulationData.txt
+data/v2v1_sp_3_000000.txt
+data/data-Partcl_000000.h5
+data/ConservedQuantities.txt
+data/data-fieldB_000006.h5
+data/v2v1_sp_0_000006.txt
+data/v2v1_sp_1_000006.txt
+data/v2v1_sp_2_000006.txt
+data/v2v1_sp_3_000006.txt
+data/data-Fields_000000.h5
+data/data-fieldB_000000.h5
+data/v2v1_sp_0_000000.txt
+data/v2v1_sp_1_000000.txt
+data/v2v1_sp_2_000000.txt
+data/data-Fields_000006.h5
