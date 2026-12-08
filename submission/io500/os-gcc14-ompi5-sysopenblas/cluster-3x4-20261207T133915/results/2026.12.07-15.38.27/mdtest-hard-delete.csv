@@ -1,0 +1,14 @@
+rank,items,rate-Directory creation,time-Directory creation,rate-Directory stat,time-Directory stat,rate-Directory read,time-Directory read,rate-Directory rename,time-Directory rename,rate-Directory removal,time-Directory removal,rate-File creation,time-File creation,rate-File stat,time-File stat,rate-File read,time-File read,rate-File removal,time-File removal,rate-Tree creation,time-Tree creation,rate-Tree removal,time-Tree removal
+all,415044,,,,,,,,,,,,,,,,,2.1838624040e+04,2.2806052208e+02,,,4.2766661755e+00,2.8059239388e+00
+0,,,,,,,,,,,,,,,,,,1.8433313403e+03,2.2515973711e+02
+1,,,,,,,,,,,,,,,,,,1.8425832841e+03,2.2525114799e+02
+2,,,,,,,,,,,,,,,,,,1.8425967802e+03,2.2524949813e+02
+3,,,,,,,,,,,,,,,,,,1.8426228194e+03,2.2524631500e+02
+4,,,,,,,,,,,,,,,,,,1.8200250510e+03,2.2804301500e+02
+5,,,,,,,,,,,,,,,,,,1.8202197544e+03,2.2801862192e+02
+6,,,,,,,,,,,,,,,,,,1.8199969256e+03,2.2804653907e+02
+7,,,,,,,,,,,,,,,,,,1.8200760026e+03,2.2803663111e+02
+8,,,,,,,,,,,,,,,,,,7.9894533374e+03,5.1948986053e+01
+9,,,,,,,,,,,,,,,,,,7.1983248140e+03,5.7658415079e+01
+10,,,,,,,,,,,,,,,,,,7.2244234357e+03,5.7450120926e+01
+11,,,,,,,,,,,,,,,,,,7.4339687625e+03,5.5830743074e+01

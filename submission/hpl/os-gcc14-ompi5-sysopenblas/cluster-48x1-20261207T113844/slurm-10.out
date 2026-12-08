@@ -1,0 +1,1 @@
+hpl os-gcc14-ompi5-sysopenblas cluster-48x1: VALID validation=passed gflops=2564.1

@@ -1,0 +1,6 @@
+---
+network_nat_enabled: true
+
+nfs_exports:
+  - {path: /home}
+  - {path: "{{ hpc_root }}"}

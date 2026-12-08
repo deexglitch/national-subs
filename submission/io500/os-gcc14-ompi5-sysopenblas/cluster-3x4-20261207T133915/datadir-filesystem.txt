@@ -1,0 +1,4 @@
+Filesystem      Type  Size  Used Avail Use% Mounted on
+10.77.0.1:/home nfs4  455G  3.4G  452G   1% /home
+TARGET SOURCE          FSTYPE OPTIONS
+/home  10.77.0.1:/home nfs4   rw,noatime,vers=4.2,rsize=1048576,wsize=1048576,namlen=255,hard,proto=tcp,nconnect=8,timeo=600,retrans=2,sec=sys,clientaddr=10.77.1.2,local_lock=none,addr=10.77.0.1

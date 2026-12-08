@@ -1,0 +1,12 @@
+4c4
+< datadir = ./datadir                                                    
+---
+> datadir = /home/teamlead/hpc-work/io500-data   
+6c6
+< resultdir = ./results                                                  
+---
+> resultdir = /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-sysopenblas/cluster-3x4-20261207T133915/results   
+10c10
+< drop-caches-cmd = sudo -n bash -c "echo 3 > /proc/sys/vm/drop_caches"  
+---
+> drop-caches-cmd = sudo -n bash -c "echo 3 > /proc/sys/vm/drop_caches" && /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-sysopenblas/cluster-3x4-20261207T133915/drop-caches-all.sh  

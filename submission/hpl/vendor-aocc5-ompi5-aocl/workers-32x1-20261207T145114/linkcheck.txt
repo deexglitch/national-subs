@@ -1,0 +1,7 @@
+  /home/teamlead/hpc-work/build/hpl/vendor-aocc5-ompi5-aocl/install/bin/xhpl: lapack libflame.so -> /opt/hpc/sw/aocl/5.0.0/aocc5/lib/libflame.so
+  /home/teamlead/hpc-work/build/hpl/vendor-aocc5-ompi5-aocl/install/bin/xhpl: mpi    libmpi.so.40 -> /opt/hpc/sw/openmpi/5.0.6/aocc5-znver5/lib/libmpi.so.40
+  /home/teamlead/hpc-work/build/hpl/vendor-aocc5-ompi5-aocl/install/bin/xhpl: mpi    libopen-pal.so.80 -> /opt/hpc/sw/openmpi/5.0.6/aocc5-znver5/lib/libopen-pal.so.80
+  /home/teamlead/hpc-work/build/hpl/vendor-aocc5-ompi5-aocl/install/bin/xhpl: blas   libopenblas.so.0 -> /lib64/libopenblas.so.0
+  /home/teamlead/hpc-work/build/hpl/vendor-aocc5-ompi5-aocl/install/bin/xhpl: mpi    libpmix.so.2 -> /opt/hpc/sw/openmpi/5.0.6/aocc5-znver5/lib/libpmix.so.2
+  PROBLEM /home/teamlead/hpc-work/build/hpl/vendor-aocc5-ompi5-aocl/install/bin/xhpl: libopenblas.so.0 -> /lib64/libopenblas.so.0: outside the stack's blas prefix ['/opt/hpc/sw/aocl/5.0.0/aocc5']
+link check: FAILED

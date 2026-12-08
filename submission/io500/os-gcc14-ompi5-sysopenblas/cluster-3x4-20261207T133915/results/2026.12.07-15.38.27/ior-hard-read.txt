@@ -1,0 +1,41 @@
+IOR-4.1.0+dev: MPI Coordinated Test of Parallel I/O
+Began               : Mon Dec  7 16:26:31 2026
+Command line        : ./ior --dataPacketType=timestamp -C -Q 1 -g -G=1852530690 -k -e -o /home/teamlead/hpc-work/io500-data/2026.12.07-15.38.27/ior-hard/file -O stoneWallingStatusFile=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-sysopenblas/cluster-3x4-20261207T133915/results/2026.12.07-15.38.27/ior-hard.stonewall -t 47008 -b 47008 -s 10000000 -r -R -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-sysopenblas/cluster-3x4-20261207T133915/results/2026.12.07-15.38.27/ior-hard-read.csv
+Machine             : Linux compute1
+TestID              : 0
+StartTime           : Mon Dec  7 16:26:31 2026
+Path                : /home/teamlead/hpc-work/io500-data/2026.12.07-15.38.27/ior-hard/file
+FS                  : 454.6 GiB   Used FS: 42.9%   Inodes: 227.4 Mi   Used Inodes: 7.1%
+
+Options: 
+api                 : POSIX
+apiVersion          : 
+test filename       : /home/teamlead/hpc-work/io500-data/2026.12.07-15.38.27/ior-hard/file
+access              : single-shared-file
+type                : independent
+segments            : 10000000
+ordering in a file  : sequential
+ordering inter file : constant task offset
+task offset         : 1
+nodes               : 3
+tasks               : 12
+clients per node    : 4
+memoryBuffer        : CPU
+dataAccess          : CPU
+GPUDirect           : 0
+repetitions         : 1
+xfersize            : 47008 bytes
+blocksize           : 47008 bytes
+aggregate filesize  : 5.13 TiB
+
+Results: 
+
+access    bw(MiB/s)  IOPS       Latency(s)  block(KiB) xfer(KiB)  open(s)    wr/rd(s)   close(s)   total(s)   iter
+------    ---------  ----       ----------  ---------- ---------  --------   --------   --------   --------   ----
+WARNING: Incorrect data on read (4996 errors found).
+
+Used Time Stamp 1852530690 (0x6e6b6002) for Data Signature
+WARNING: Expected aggregate file size       = 5640960000000
+WARNING: Stat() of aggregate file size      = 82064686080
+WARNING: Using actual aggregate bytes moved = 82064686080
+read      82.30      1835.86    0.006083    45.91      45.91      65.95      950.92     65.95      950.92     0   
