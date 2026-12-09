@@ -1,0 +1,6 @@
+per_tier:
+  t1-a: { flags: "-t 16 -fa on -ub 1024 --repack 0" }
+  t1-b: { flags: "-t 16 -fa on" }
+  t2-a: { flags: "-t 16 -tb 16 -fa on -c 131072 -b 4096 -ub 4096 --no-repack -npl 128" }
+  t2-b: { flags: "-t 16 -tb 16 -fa on -c 131072 -b 2048 -ub 2048 --no-repack -npl 30" }
+  t3:   { url: "http://compute1:8080" }

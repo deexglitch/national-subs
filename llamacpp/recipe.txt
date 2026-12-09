@@ -1,0 +1,4 @@
+# Input: official gemma-3-4b-it-f16.gguf, sha256 29f4b518b636635613894282bda2a01bad964c8d474c4147343057b7ac442d50
+# Tool: llama-quantize from our llama.cpp v0.6.0 build (commit d812350), no other tools or files
+llama-quantize gemma-3-4b-it-f16.gguf t12-Q3_K_M.gguf Q3_K_M 16
+# Output: t12-Q3_K_M.gguf, sha256 0f5f7662abfa13d25aa943460af24c54cfaf9f04af7f335ec9038f2be223e4af
