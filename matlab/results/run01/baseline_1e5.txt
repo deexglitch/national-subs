@@ -1,0 +1,14 @@
+[Warning: Unable to locate a personal folder for $documents/MATLAB.] 
+
+	Event Support License -- for demonstration use and event support.  Not for government, 
+	research, commercial, or other organizational use.
+
+    ----------------------------------------------------
+	Your license will expire in 14 days.
+	Please contact your system administrator or
+	MathWorks to renew this license.
+    ----------------------------------------------------
+Generating 100000 satellite records...
+Running screening engine...
+Elapsed: 112.366 s, Throughput: 890.0 satellites/s, Ruining: 8 (0.008%)
+Reason codes: DECAYED=1477 NO_COVERAGE=13983 IN_SHADOW=13704 BELOW_HORIZON=69270 OUTSIDE_FIELD=1550 TOO_FAINT=8 RUINS_OBSERVATION=8

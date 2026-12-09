@@ -1,0 +1,4 @@
+"wall_s":500.575
+"step_mean_s":0.79708
+"primary_metric":"wall_s"
+source run: workers-32-20261208T224800

@@ -1,0 +1,691 @@
+taskid: 0 hostname: compute1
+Quilting with   1 groups of   0 I/O tasks.
+ Ntasks in X            8 , ntasks in Y            6
+*************************************
+Configuring physics suite 'conus'
+
+         mp_physics:      8
+         cu_physics:      6
+      ra_lw_physics:      4
+      ra_sw_physics:      4
+     bl_pbl_physics:      2
+  sf_sfclay_physics:      2
+ sf_surface_physics:      2
+*************************************
+  Domain # 1: dx = 12000.000 m
+WRF V4.7.1 MODEL
+No git found or not a git repository, git commit version not available.
+ *************************************
+ Parent domain
+ ids,ide,jds,jde            1         425           1         300
+ ims,ime,jms,jme           -4          60          -4          57
+ ips,ipe,jps,jpe            1          53           1          50
+ *************************************
+DYNAMICS OPTION: Eulerian Mass Coordinate
+   alloc_space_field: domain            1 ,             148520876  bytes allocated
+  med_initialdata_input: calling input_input
+   Input data is acceptable to use: wrfinput_d01
+ CURRENT DATE          = 2019-11-26_12:00:00
+ SIMULATION START DATE = 2019-11-26_12:00:00
+Timing for processing wrfinput file (stream 0) for domain        1:    1.68796 elapsed seconds
+Max map factor in domain 1 =  1.05. Scale the dt in the model accordingly.
+ D01: Time step                              =    72.0000000      (s)
+ D01: Grid Distance                          =    12.0000000      (km)
+ D01: Grid Distance Ratio dt/dx              =    6.00000000      (s/km)
+ D01: Ratio Including Maximum Map Factor     =    6.32187796      (s/km)
+ D01: NML defined reasonable_time_step_ratio =    6.00000000
+ Climate GHG input from file from year         1765  to         2499
+ CO2   range =    277.91300000000001        579.26400000000001       ppm
+ N2O   range =    274.37200000000001        359.79800000000000       ppb
+ CH4   range =    738.98599999999999        997.31100000000004       ppb
+ CFC11 range =    0.0000000000000000        1.4000000000000000E-002  ppt
+ CFC12 range =    0.0000000000000000        2.8809999999999998       ppt
+ Normal ending of CAMtr_volume_mixing_ratio file
+ GHG annual values from CAM trace gas file
+ Year =         2019 , Julian day =          330
+ CO2   =    4.1280616288937283E-004  volume mixing ratio
+ N2O   =    3.3164731848847696E-007  volume mixing ratio
+ CH4   =    1.9046224215321381E-006  volume mixing ratio
+ CFC11 =    2.1972312207550427E-010  volume mixing ratio
+ CFC12 =    4.9756474391800364E-010  volume mixing ratio
+INPUT LandUse = "MODIFIED_IGBP_MODIS_NOAH"
+ LANDUSE TYPE = "MODIFIED_IGBP_MODIS_NOAH" FOUND          61  CATEGORIES           2  SEASONS WATER CATEGORY =           17  SNOW CATEGORY =           15
+INITIALIZE THREE Noah LSM RELATED TABLES
+Skipping over LUTYPE = USGS
+ LANDUSE TYPE = MODIFIED_IGBP_MODIS_NOAH FOUND          20  CATEGORIES
+ INPUT SOIL TEXTURE CLASSIFICATION = STAS
+ SOIL TEXTURE CLASSIFICATION = STAS FOUND          19  CATEGORIES
+ThompMP: computing qr_acr_qg table: qr_acr_qg_V4.dat
+Timing for table computation qr_acr_qg_V4.dat:    4.32752 elapsed seconds
+Writing qr_acr_qg_V4.dat     in Thompson MP init
+ThompMP: read qr_acr_qsV2.dat instead of computing
+ThompMP: read freezeH2O.dat instead of computing
+Timing for Writing wrfout_d01_2019-11-26_12:00:00 for domain        1:    5.12806 elapsed seconds
+d01 2019-11-26_12:00:00  Input data is acceptable to use: wrfbdy_d01
+Timing for processing lateral boundary for domain        1:    0.18163 elapsed seconds
+ Tile Strategy is not specified. Assuming 1D-Y
+WRF TILE   1 IS      1 IE     53 JS      1 JE     50
+WRF NUMBER OF TILES =   1
+d01 2019-11-26_12:00:00  ----------------------------------------
+d01 2019-11-26_12:00:00  W-DAMPING  BEGINS AT W-COURANT NUMBER =    1.00000000
+d01 2019-11-26_12:00:00  ----------------------------------------
+Timing for main: time 2019-11-26_12:01:12 on domain   1:    7.67183 elapsed seconds
+Timing for main: time 2019-11-26_12:02:24 on domain   1:    0.61399 elapsed seconds
+Timing for main: time 2019-11-26_12:03:36 on domain   1:    0.63139 elapsed seconds
+Timing for main: time 2019-11-26_12:04:48 on domain   1:    0.62732 elapsed seconds
+Timing for main: time 2019-11-26_12:06:00 on domain   1:    0.62983 elapsed seconds
+Timing for main: time 2019-11-26_12:07:12 on domain   1:    0.63129 elapsed seconds
+Timing for main: time 2019-11-26_12:08:24 on domain   1:    0.62932 elapsed seconds
+Timing for main: time 2019-11-26_12:09:36 on domain   1:    0.62875 elapsed seconds
+Timing for main: time 2019-11-26_12:10:48 on domain   1:    0.63015 elapsed seconds
+Timing for main: time 2019-11-26_12:12:00 on domain   1:    0.63218 elapsed seconds
+Timing for main: time 2019-11-26_12:13:12 on domain   1:    0.62996 elapsed seconds
+Timing for main: time 2019-11-26_12:14:24 on domain   1:    0.62851 elapsed seconds
+Timing for main: time 2019-11-26_12:15:36 on domain   1:    0.63172 elapsed seconds
+Timing for main: time 2019-11-26_12:16:48 on domain   1:    2.32417 elapsed seconds
+Timing for main: time 2019-11-26_12:18:00 on domain   1:    0.63270 elapsed seconds
+Timing for main: time 2019-11-26_12:19:12 on domain   1:    0.63549 elapsed seconds
+Timing for main: time 2019-11-26_12:20:24 on domain   1:    0.63153 elapsed seconds
+Timing for main: time 2019-11-26_12:21:36 on domain   1:    0.63442 elapsed seconds
+Timing for main: time 2019-11-26_12:22:48 on domain   1:    0.63350 elapsed seconds
+Timing for main: time 2019-11-26_12:24:00 on domain   1:    0.63524 elapsed seconds
+Timing for main: time 2019-11-26_12:25:12 on domain   1:    0.63383 elapsed seconds
+Timing for main: time 2019-11-26_12:26:24 on domain   1:    0.63740 elapsed seconds
+Timing for main: time 2019-11-26_12:27:36 on domain   1:    0.63966 elapsed seconds
+Timing for main: time 2019-11-26_12:28:48 on domain   1:    0.63924 elapsed seconds
+Timing for main: time 2019-11-26_12:30:00 on domain   1:    0.63904 elapsed seconds
+Timing for main: time 2019-11-26_12:31:12 on domain   1:    0.63817 elapsed seconds
+Timing for main: time 2019-11-26_12:32:24 on domain   1:    2.33713 elapsed seconds
+Timing for main: time 2019-11-26_12:33:36 on domain   1:    0.64085 elapsed seconds
+Timing for main: time 2019-11-26_12:34:48 on domain   1:    0.64232 elapsed seconds
+Timing for main: time 2019-11-26_12:36:00 on domain   1:    0.64194 elapsed seconds
+Timing for main: time 2019-11-26_12:37:12 on domain   1:    0.64374 elapsed seconds
+Timing for main: time 2019-11-26_12:38:24 on domain   1:    0.64398 elapsed seconds
+Timing for main: time 2019-11-26_12:39:36 on domain   1:    0.64226 elapsed seconds
+Timing for main: time 2019-11-26_12:40:48 on domain   1:    0.64353 elapsed seconds
+Timing for main: time 2019-11-26_12:42:00 on domain   1:    0.64536 elapsed seconds
+Timing for main: time 2019-11-26_12:43:12 on domain   1:    0.64618 elapsed seconds
+Timing for main: time 2019-11-26_12:44:24 on domain   1:    0.64231 elapsed seconds
+Timing for main: time 2019-11-26_12:45:36 on domain   1:    0.64750 elapsed seconds
+Timing for main: time 2019-11-26_12:46:48 on domain   1:    0.64875 elapsed seconds
+Timing for main: time 2019-11-26_12:48:00 on domain   1:    2.43131 elapsed seconds
+Timing for main: time 2019-11-26_12:49:12 on domain   1:    0.64857 elapsed seconds
+Timing for main: time 2019-11-26_12:50:24 on domain   1:    0.64945 elapsed seconds
+Timing for main: time 2019-11-26_12:51:36 on domain   1:    0.65015 elapsed seconds
+Timing for main: time 2019-11-26_12:52:48 on domain   1:    0.65146 elapsed seconds
+Timing for main: time 2019-11-26_12:54:00 on domain   1:    0.65123 elapsed seconds
+Timing for main: time 2019-11-26_12:55:12 on domain   1:    0.64872 elapsed seconds
+Timing for main: time 2019-11-26_12:56:24 on domain   1:    0.65031 elapsed seconds
+Timing for main: time 2019-11-26_12:57:36 on domain   1:    0.65190 elapsed seconds
+Timing for main: time 2019-11-26_12:58:48 on domain   1:    0.65048 elapsed seconds
+Timing for main: time 2019-11-26_13:00:00 on domain   1:    0.65031 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_13:00:00 for domain        1:    5.72732 elapsed seconds
+Timing for main: time 2019-11-26_13:01:12 on domain   1:    6.38573 elapsed seconds
+Timing for main: time 2019-11-26_13:02:24 on domain   1:    0.65441 elapsed seconds
+Timing for main: time 2019-11-26_13:03:36 on domain   1:    2.45944 elapsed seconds
+Timing for main: time 2019-11-26_13:04:48 on domain   1:    0.65264 elapsed seconds
+Timing for main: time 2019-11-26_13:06:00 on domain   1:    0.65481 elapsed seconds
+Timing for main: time 2019-11-26_13:07:12 on domain   1:    0.64953 elapsed seconds
+Timing for main: time 2019-11-26_13:08:24 on domain   1:    0.65259 elapsed seconds
+Timing for main: time 2019-11-26_13:09:36 on domain   1:    0.65448 elapsed seconds
+Timing for main: time 2019-11-26_13:10:48 on domain   1:    0.65272 elapsed seconds
+Timing for main: time 2019-11-26_13:12:00 on domain   1:    0.65414 elapsed seconds
+Timing for main: time 2019-11-26_13:13:12 on domain   1:    0.65567 elapsed seconds
+Timing for main: time 2019-11-26_13:14:24 on domain   1:    0.65431 elapsed seconds
+Timing for main: time 2019-11-26_13:15:36 on domain   1:    0.65355 elapsed seconds
+Timing for main: time 2019-11-26_13:16:48 on domain   1:    0.65261 elapsed seconds
+Timing for main: time 2019-11-26_13:18:00 on domain   1:    0.65486 elapsed seconds
+Timing for main: time 2019-11-26_13:19:12 on domain   1:    2.44877 elapsed seconds
+Timing for main: time 2019-11-26_13:20:24 on domain   1:    0.65276 elapsed seconds
+Timing for main: time 2019-11-26_13:21:36 on domain   1:    0.65273 elapsed seconds
+Timing for main: time 2019-11-26_13:22:48 on domain   1:    0.65454 elapsed seconds
+Timing for main: time 2019-11-26_13:24:00 on domain   1:    0.65421 elapsed seconds
+Timing for main: time 2019-11-26_13:25:12 on domain   1:    0.65437 elapsed seconds
+Timing for main: time 2019-11-26_13:26:24 on domain   1:    0.65514 elapsed seconds
+Timing for main: time 2019-11-26_13:27:36 on domain   1:    0.65420 elapsed seconds
+Timing for main: time 2019-11-26_13:28:48 on domain   1:    0.65354 elapsed seconds
+Timing for main: time 2019-11-26_13:30:00 on domain   1:    0.65322 elapsed seconds
+Timing for main: time 2019-11-26_13:31:12 on domain   1:    0.65435 elapsed seconds
+Timing for main: time 2019-11-26_13:32:24 on domain   1:    0.65464 elapsed seconds
+Timing for main: time 2019-11-26_13:33:36 on domain   1:    0.65228 elapsed seconds
+Timing for main: time 2019-11-26_13:34:48 on domain   1:    2.46445 elapsed seconds
+Timing for main: time 2019-11-26_13:36:00 on domain   1:    0.65219 elapsed seconds
+Timing for main: time 2019-11-26_13:37:12 on domain   1:    0.65425 elapsed seconds
+Timing for main: time 2019-11-26_13:38:24 on domain   1:    0.65429 elapsed seconds
+Timing for main: time 2019-11-26_13:39:36 on domain   1:    0.65385 elapsed seconds
+Timing for main: time 2019-11-26_13:40:48 on domain   1:    0.65365 elapsed seconds
+Timing for main: time 2019-11-26_13:42:00 on domain   1:    0.65325 elapsed seconds
+Timing for main: time 2019-11-26_13:43:12 on domain   1:    0.65521 elapsed seconds
+Timing for main: time 2019-11-26_13:44:24 on domain   1:    0.65433 elapsed seconds
+Timing for main: time 2019-11-26_13:45:36 on domain   1:    0.65252 elapsed seconds
+Timing for main: time 2019-11-26_13:46:48 on domain   1:    0.65365 elapsed seconds
+Timing for main: time 2019-11-26_13:48:00 on domain   1:    0.65573 elapsed seconds
+Timing for main: time 2019-11-26_13:49:12 on domain   1:    0.65325 elapsed seconds
+Timing for main: time 2019-11-26_13:50:24 on domain   1:    2.49939 elapsed seconds
+Timing for main: time 2019-11-26_13:51:36 on domain   1:    0.65508 elapsed seconds
+Timing for main: time 2019-11-26_13:52:48 on domain   1:    0.65420 elapsed seconds
+Timing for main: time 2019-11-26_13:54:00 on domain   1:    0.65396 elapsed seconds
+Timing for main: time 2019-11-26_13:55:12 on domain   1:    0.65372 elapsed seconds
+Timing for main: time 2019-11-26_13:56:24 on domain   1:    0.65369 elapsed seconds
+Timing for main: time 2019-11-26_13:57:36 on domain   1:    0.65303 elapsed seconds
+Timing for main: time 2019-11-26_13:58:48 on domain   1:    0.65076 elapsed seconds
+Timing for main: time 2019-11-26_14:00:00 on domain   1:    0.65383 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_14:00:00 for domain        1:    5.87195 elapsed seconds
+Timing for main: time 2019-11-26_14:01:12 on domain   1:    6.51979 elapsed seconds
+Timing for main: time 2019-11-26_14:02:24 on domain   1:    0.65085 elapsed seconds
+Timing for main: time 2019-11-26_14:03:36 on domain   1:    0.65343 elapsed seconds
+Timing for main: time 2019-11-26_14:04:48 on domain   1:    0.65457 elapsed seconds
+Timing for main: time 2019-11-26_14:06:00 on domain   1:    2.51530 elapsed seconds
+Timing for main: time 2019-11-26_14:07:12 on domain   1:    0.65073 elapsed seconds
+Timing for main: time 2019-11-26_14:08:24 on domain   1:    0.65281 elapsed seconds
+Timing for main: time 2019-11-26_14:09:36 on domain   1:    0.64780 elapsed seconds
+Timing for main: time 2019-11-26_14:10:48 on domain   1:    0.65405 elapsed seconds
+Timing for main: time 2019-11-26_14:12:00 on domain   1:    0.64757 elapsed seconds
+Timing for main: time 2019-11-26_14:13:12 on domain   1:    0.65011 elapsed seconds
+Timing for main: time 2019-11-26_14:14:24 on domain   1:    0.65367 elapsed seconds
+Timing for main: time 2019-11-26_14:15:36 on domain   1:    0.65279 elapsed seconds
+Timing for main: time 2019-11-26_14:16:48 on domain   1:    0.65185 elapsed seconds
+Timing for main: time 2019-11-26_14:18:00 on domain   1:    0.65149 elapsed seconds
+Timing for main: time 2019-11-26_14:19:12 on domain   1:    0.65489 elapsed seconds
+Timing for main: time 2019-11-26_14:20:24 on domain   1:    0.65424 elapsed seconds
+Timing for main: time 2019-11-26_14:21:36 on domain   1:    2.67868 elapsed seconds
+Timing for main: time 2019-11-26_14:22:48 on domain   1:    0.65316 elapsed seconds
+Timing for main: time 2019-11-26_14:24:00 on domain   1:    0.65220 elapsed seconds
+Timing for main: time 2019-11-26_14:25:12 on domain   1:    0.65222 elapsed seconds
+Timing for main: time 2019-11-26_14:26:24 on domain   1:    0.65007 elapsed seconds
+Timing for main: time 2019-11-26_14:27:36 on domain   1:    0.65284 elapsed seconds
+Timing for main: time 2019-11-26_14:28:48 on domain   1:    0.65215 elapsed seconds
+Timing for main: time 2019-11-26_14:30:00 on domain   1:    0.65492 elapsed seconds
+Timing for main: time 2019-11-26_14:31:12 on domain   1:    0.65180 elapsed seconds
+Timing for main: time 2019-11-26_14:32:24 on domain   1:    0.65244 elapsed seconds
+Timing for main: time 2019-11-26_14:33:36 on domain   1:    0.65365 elapsed seconds
+Timing for main: time 2019-11-26_14:34:48 on domain   1:    0.65216 elapsed seconds
+Timing for main: time 2019-11-26_14:36:00 on domain   1:    0.65153 elapsed seconds
+Timing for main: time 2019-11-26_14:37:12 on domain   1:    2.67243 elapsed seconds
+Timing for main: time 2019-11-26_14:38:24 on domain   1:    0.65095 elapsed seconds
+Timing for main: time 2019-11-26_14:39:36 on domain   1:    0.65259 elapsed seconds
+Timing for main: time 2019-11-26_14:40:48 on domain   1:    0.65118 elapsed seconds
+Timing for main: time 2019-11-26_14:42:00 on domain   1:    0.65348 elapsed seconds
+Timing for main: time 2019-11-26_14:43:12 on domain   1:    0.65245 elapsed seconds
+Timing for main: time 2019-11-26_14:44:24 on domain   1:    0.65041 elapsed seconds
+Timing for main: time 2019-11-26_14:45:36 on domain   1:    0.65117 elapsed seconds
+Timing for main: time 2019-11-26_14:46:48 on domain   1:    0.65073 elapsed seconds
+Timing for main: time 2019-11-26_14:48:00 on domain   1:    0.65349 elapsed seconds
+Timing for main: time 2019-11-26_14:49:12 on domain   1:    0.65138 elapsed seconds
+Timing for main: time 2019-11-26_14:50:24 on domain   1:    0.65627 elapsed seconds
+Timing for main: time 2019-11-26_14:51:36 on domain   1:    0.65093 elapsed seconds
+Timing for main: time 2019-11-26_14:52:48 on domain   1:    2.72293 elapsed seconds
+Timing for main: time 2019-11-26_14:54:00 on domain   1:    0.65143 elapsed seconds
+Timing for main: time 2019-11-26_14:55:12 on domain   1:    0.65244 elapsed seconds
+Timing for main: time 2019-11-26_14:56:24 on domain   1:    0.65076 elapsed seconds
+Timing for main: time 2019-11-26_14:57:36 on domain   1:    0.65373 elapsed seconds
+Timing for main: time 2019-11-26_14:58:48 on domain   1:    0.65317 elapsed seconds
+Timing for main: time 2019-11-26_15:00:00 on domain   1:    0.65042 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_15:00:00 for domain        1:    5.92903 elapsed seconds
+d01 2019-11-26_15:00:00  Input data is acceptable to use: wrfbdy_d01
+Timing for processing lateral boundary for domain        1:    0.16758 elapsed seconds
+Timing for main: time 2019-11-26_15:01:12 on domain   1:    6.74810 elapsed seconds
+Timing for main: time 2019-11-26_15:02:24 on domain   1:    0.65569 elapsed seconds
+Timing for main: time 2019-11-26_15:03:36 on domain   1:    0.65485 elapsed seconds
+Timing for main: time 2019-11-26_15:04:48 on domain   1:    0.64952 elapsed seconds
+Timing for main: time 2019-11-26_15:06:00 on domain   1:    0.65343 elapsed seconds
+Timing for main: time 2019-11-26_15:07:12 on domain   1:    0.65338 elapsed seconds
+Timing for main: time 2019-11-26_15:08:24 on domain   1:    2.71879 elapsed seconds
+Timing for main: time 2019-11-26_15:09:36 on domain   1:    0.65399 elapsed seconds
+Timing for main: time 2019-11-26_15:10:48 on domain   1:    0.65134 elapsed seconds
+Timing for main: time 2019-11-26_15:12:00 on domain   1:    0.65387 elapsed seconds
+Timing for main: time 2019-11-26_15:13:12 on domain   1:    0.65319 elapsed seconds
+Timing for main: time 2019-11-26_15:14:24 on domain   1:    0.65464 elapsed seconds
+Timing for main: time 2019-11-26_15:15:36 on domain   1:    0.65201 elapsed seconds
+Timing for main: time 2019-11-26_15:16:48 on domain   1:    0.65410 elapsed seconds
+Timing for main: time 2019-11-26_15:18:00 on domain   1:    0.65079 elapsed seconds
+Timing for main: time 2019-11-26_15:19:12 on domain   1:    0.65170 elapsed seconds
+Timing for main: time 2019-11-26_15:20:24 on domain   1:    0.65368 elapsed seconds
+Timing for main: time 2019-11-26_15:21:36 on domain   1:    0.65137 elapsed seconds
+Timing for main: time 2019-11-26_15:22:48 on domain   1:    0.65600 elapsed seconds
+Timing for main: time 2019-11-26_15:24:00 on domain   1:    2.72170 elapsed seconds
+Timing for main: time 2019-11-26_15:25:12 on domain   1:    0.65220 elapsed seconds
+Timing for main: time 2019-11-26_15:26:24 on domain   1:    0.64926 elapsed seconds
+Timing for main: time 2019-11-26_15:27:36 on domain   1:    0.65334 elapsed seconds
+Timing for main: time 2019-11-26_15:28:48 on domain   1:    0.65005 elapsed seconds
+Timing for main: time 2019-11-26_15:30:00 on domain   1:    0.65247 elapsed seconds
+Timing for main: time 2019-11-26_15:31:12 on domain   1:    0.65252 elapsed seconds
+Timing for main: time 2019-11-26_15:32:24 on domain   1:    0.65611 elapsed seconds
+Timing for main: time 2019-11-26_15:33:36 on domain   1:    0.65365 elapsed seconds
+Timing for main: time 2019-11-26_15:34:48 on domain   1:    0.64994 elapsed seconds
+Timing for main: time 2019-11-26_15:36:00 on domain   1:    0.65333 elapsed seconds
+Timing for main: time 2019-11-26_15:37:12 on domain   1:    0.65074 elapsed seconds
+Timing for main: time 2019-11-26_15:38:24 on domain   1:    0.65243 elapsed seconds
+Timing for main: time 2019-11-26_15:39:36 on domain   1:    2.71152 elapsed seconds
+Timing for main: time 2019-11-26_15:40:48 on domain   1:    0.65376 elapsed seconds
+Timing for main: time 2019-11-26_15:42:00 on domain   1:    0.65245 elapsed seconds
+Timing for main: time 2019-11-26_15:43:12 on domain   1:    0.65185 elapsed seconds
+Timing for main: time 2019-11-26_15:44:24 on domain   1:    0.64953 elapsed seconds
+Timing for main: time 2019-11-26_15:45:36 on domain   1:    0.64975 elapsed seconds
+Timing for main: time 2019-11-26_15:46:48 on domain   1:    0.64635 elapsed seconds
+Timing for main: time 2019-11-26_15:48:00 on domain   1:    0.65233 elapsed seconds
+Timing for main: time 2019-11-26_15:49:12 on domain   1:    0.65267 elapsed seconds
+Timing for main: time 2019-11-26_15:50:24 on domain   1:    0.65402 elapsed seconds
+Timing for main: time 2019-11-26_15:51:36 on domain   1:    0.65510 elapsed seconds
+Timing for main: time 2019-11-26_15:52:48 on domain   1:    0.65126 elapsed seconds
+Timing for main: time 2019-11-26_15:54:00 on domain   1:    0.65317 elapsed seconds
+Timing for main: time 2019-11-26_15:55:12 on domain   1:    2.70706 elapsed seconds
+Timing for main: time 2019-11-26_15:56:24 on domain   1:    0.64853 elapsed seconds
+Timing for main: time 2019-11-26_15:57:36 on domain   1:    0.65180 elapsed seconds
+Timing for main: time 2019-11-26_15:58:48 on domain   1:    0.65284 elapsed seconds
+Timing for main: time 2019-11-26_16:00:00 on domain   1:    0.65118 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_16:00:00 for domain        1:    5.90060 elapsed seconds
+Timing for main: time 2019-11-26_16:01:12 on domain   1:    6.54640 elapsed seconds
+Timing for main: time 2019-11-26_16:02:24 on domain   1:    0.65293 elapsed seconds
+Timing for main: time 2019-11-26_16:03:36 on domain   1:    0.65171 elapsed seconds
+Timing for main: time 2019-11-26_16:04:48 on domain   1:    0.65383 elapsed seconds
+Timing for main: time 2019-11-26_16:06:00 on domain   1:    0.65106 elapsed seconds
+Timing for main: time 2019-11-26_16:07:12 on domain   1:    0.65356 elapsed seconds
+Timing for main: time 2019-11-26_16:08:24 on domain   1:    0.65307 elapsed seconds
+Timing for main: time 2019-11-26_16:09:36 on domain   1:    0.65043 elapsed seconds
+Timing for main: time 2019-11-26_16:10:48 on domain   1:    2.70890 elapsed seconds
+Timing for main: time 2019-11-26_16:12:00 on domain   1:    0.65392 elapsed seconds
+Timing for main: time 2019-11-26_16:13:12 on domain   1:    0.65229 elapsed seconds
+Timing for main: time 2019-11-26_16:14:24 on domain   1:    0.65187 elapsed seconds
+Timing for main: time 2019-11-26_16:15:36 on domain   1:    0.65320 elapsed seconds
+Timing for main: time 2019-11-26_16:16:48 on domain   1:    0.65034 elapsed seconds
+Timing for main: time 2019-11-26_16:18:00 on domain   1:    0.65172 elapsed seconds
+Timing for main: time 2019-11-26_16:19:12 on domain   1:    0.65039 elapsed seconds
+Timing for main: time 2019-11-26_16:20:24 on domain   1:    0.65175 elapsed seconds
+Timing for main: time 2019-11-26_16:21:36 on domain   1:    0.65141 elapsed seconds
+Timing for main: time 2019-11-26_16:22:48 on domain   1:    0.65326 elapsed seconds
+Timing for main: time 2019-11-26_16:24:00 on domain   1:    0.65565 elapsed seconds
+Timing for main: time 2019-11-26_16:25:12 on domain   1:    0.65114 elapsed seconds
+Timing for main: time 2019-11-26_16:26:24 on domain   1:    2.70788 elapsed seconds
+Timing for main: time 2019-11-26_16:27:36 on domain   1:    0.65264 elapsed seconds
+Timing for main: time 2019-11-26_16:28:48 on domain   1:    0.65183 elapsed seconds
+Timing for main: time 2019-11-26_16:30:00 on domain   1:    0.65302 elapsed seconds
+Timing for main: time 2019-11-26_16:31:12 on domain   1:    0.64910 elapsed seconds
+Timing for main: time 2019-11-26_16:32:24 on domain   1:    0.65248 elapsed seconds
+Timing for main: time 2019-11-26_16:33:36 on domain   1:    0.65236 elapsed seconds
+Timing for main: time 2019-11-26_16:34:48 on domain   1:    0.65184 elapsed seconds
+Timing for main: time 2019-11-26_16:36:00 on domain   1:    0.64977 elapsed seconds
+Timing for main: time 2019-11-26_16:37:12 on domain   1:    0.65460 elapsed seconds
+Timing for main: time 2019-11-26_16:38:24 on domain   1:    0.64820 elapsed seconds
+Timing for main: time 2019-11-26_16:39:36 on domain   1:    0.65605 elapsed seconds
+Timing for main: time 2019-11-26_16:40:48 on domain   1:    0.65115 elapsed seconds
+Timing for main: time 2019-11-26_16:42:00 on domain   1:    2.69777 elapsed seconds
+Timing for main: time 2019-11-26_16:43:12 on domain   1:    0.65211 elapsed seconds
+Timing for main: time 2019-11-26_16:44:24 on domain   1:    0.64938 elapsed seconds
+Timing for main: time 2019-11-26_16:45:36 on domain   1:    0.65179 elapsed seconds
+Timing for main: time 2019-11-26_16:46:48 on domain   1:    0.65040 elapsed seconds
+Timing for main: time 2019-11-26_16:48:00 on domain   1:    0.65091 elapsed seconds
+Timing for main: time 2019-11-26_16:49:12 on domain   1:    0.65143 elapsed seconds
+Timing for main: time 2019-11-26_16:50:24 on domain   1:    0.65049 elapsed seconds
+Timing for main: time 2019-11-26_16:51:36 on domain   1:    0.65029 elapsed seconds
+Timing for main: time 2019-11-26_16:52:48 on domain   1:    0.64779 elapsed seconds
+Timing for main: time 2019-11-26_16:54:00 on domain   1:    0.64996 elapsed seconds
+Timing for main: time 2019-11-26_16:55:12 on domain   1:    0.65167 elapsed seconds
+Timing for main: time 2019-11-26_16:56:24 on domain   1:    0.64992 elapsed seconds
+Timing for main: time 2019-11-26_16:57:36 on domain   1:    2.70297 elapsed seconds
+Timing for main: time 2019-11-26_16:58:48 on domain   1:    0.64986 elapsed seconds
+Timing for main: time 2019-11-26_17:00:00 on domain   1:    0.64943 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_17:00:00 for domain        1:    5.97966 elapsed seconds
+Timing for main: time 2019-11-26_17:01:12 on domain   1:    6.62501 elapsed seconds
+Timing for main: time 2019-11-26_17:02:24 on domain   1:    0.64956 elapsed seconds
+Timing for main: time 2019-11-26_17:03:36 on domain   1:    0.64762 elapsed seconds
+Timing for main: time 2019-11-26_17:04:48 on domain   1:    0.65195 elapsed seconds
+Timing for main: time 2019-11-26_17:06:00 on domain   1:    0.65062 elapsed seconds
+Timing for main: time 2019-11-26_17:07:12 on domain   1:    0.64994 elapsed seconds
+Timing for main: time 2019-11-26_17:08:24 on domain   1:    0.65020 elapsed seconds
+Timing for main: time 2019-11-26_17:09:36 on domain   1:    0.65523 elapsed seconds
+Timing for main: time 2019-11-26_17:10:48 on domain   1:    0.65046 elapsed seconds
+Timing for main: time 2019-11-26_17:12:00 on domain   1:    0.64829 elapsed seconds
+Timing for main: time 2019-11-26_17:13:12 on domain   1:    2.68804 elapsed seconds
+Timing for main: time 2019-11-26_17:14:24 on domain   1:    0.65037 elapsed seconds
+Timing for main: time 2019-11-26_17:15:36 on domain   1:    0.65079 elapsed seconds
+Timing for main: time 2019-11-26_17:16:48 on domain   1:    0.65159 elapsed seconds
+Timing for main: time 2019-11-26_17:18:00 on domain   1:    0.64868 elapsed seconds
+Timing for main: time 2019-11-26_17:19:12 on domain   1:    0.65140 elapsed seconds
+Timing for main: time 2019-11-26_17:20:24 on domain   1:    0.64742 elapsed seconds
+Timing for main: time 2019-11-26_17:21:36 on domain   1:    0.64950 elapsed seconds
+Timing for main: time 2019-11-26_17:22:48 on domain   1:    0.65120 elapsed seconds
+Timing for main: time 2019-11-26_17:24:00 on domain   1:    0.64889 elapsed seconds
+Timing for main: time 2019-11-26_17:25:12 on domain   1:    0.64734 elapsed seconds
+Timing for main: time 2019-11-26_17:26:24 on domain   1:    0.64951 elapsed seconds
+Timing for main: time 2019-11-26_17:27:36 on domain   1:    0.65114 elapsed seconds
+Timing for main: time 2019-11-26_17:28:48 on domain   1:    2.68698 elapsed seconds
+Timing for main: time 2019-11-26_17:30:00 on domain   1:    0.65271 elapsed seconds
+Timing for main: time 2019-11-26_17:31:12 on domain   1:    0.65065 elapsed seconds
+Timing for main: time 2019-11-26_17:32:24 on domain   1:    0.65002 elapsed seconds
+Timing for main: time 2019-11-26_17:33:36 on domain   1:    0.65156 elapsed seconds
+Timing for main: time 2019-11-26_17:34:48 on domain   1:    0.64784 elapsed seconds
+Timing for main: time 2019-11-26_17:36:00 on domain   1:    0.65032 elapsed seconds
+Timing for main: time 2019-11-26_17:37:12 on domain   1:    0.65059 elapsed seconds
+Timing for main: time 2019-11-26_17:38:24 on domain   1:    0.64895 elapsed seconds
+Timing for main: time 2019-11-26_17:39:36 on domain   1:    0.64986 elapsed seconds
+Timing for main: time 2019-11-26_17:40:48 on domain   1:    0.64759 elapsed seconds
+Timing for main: time 2019-11-26_17:42:00 on domain   1:    0.64997 elapsed seconds
+Timing for main: time 2019-11-26_17:43:12 on domain   1:    0.65027 elapsed seconds
+Timing for main: time 2019-11-26_17:44:24 on domain   1:    2.67671 elapsed seconds
+Timing for main: time 2019-11-26_17:45:36 on domain   1:    0.65002 elapsed seconds
+Timing for main: time 2019-11-26_17:46:48 on domain   1:    0.64815 elapsed seconds
+Timing for main: time 2019-11-26_17:48:00 on domain   1:    0.64727 elapsed seconds
+Timing for main: time 2019-11-26_17:49:12 on domain   1:    0.65070 elapsed seconds
+Timing for main: time 2019-11-26_17:50:24 on domain   1:    0.65154 elapsed seconds
+Timing for main: time 2019-11-26_17:51:36 on domain   1:    0.64927 elapsed seconds
+Timing for main: time 2019-11-26_17:52:48 on domain   1:    0.65065 elapsed seconds
+Timing for main: time 2019-11-26_17:54:00 on domain   1:    0.64837 elapsed seconds
+Timing for main: time 2019-11-26_17:55:12 on domain   1:    0.65258 elapsed seconds
+Timing for main: time 2019-11-26_17:56:24 on domain   1:    0.65064 elapsed seconds
+Timing for main: time 2019-11-26_17:57:36 on domain   1:    0.64855 elapsed seconds
+Timing for main: time 2019-11-26_17:58:48 on domain   1:    0.64971 elapsed seconds
+Timing for main: time 2019-11-26_18:00:00 on domain   1:    2.67777 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_18:00:00 for domain        1:    6.00583 elapsed seconds
+d01 2019-11-26_18:00:00  Input data is acceptable to use: wrfbdy_d01
+Timing for processing lateral boundary for domain        1:    0.16571 elapsed seconds
+Timing for main: time 2019-11-26_18:01:12 on domain   1:    6.82561 elapsed seconds
+Timing for main: time 2019-11-26_18:02:24 on domain   1:    0.66203 elapsed seconds
+Timing for main: time 2019-11-26_18:03:36 on domain   1:    0.66477 elapsed seconds
+Timing for main: time 2019-11-26_18:04:48 on domain   1:    0.65959 elapsed seconds
+Timing for main: time 2019-11-26_18:06:00 on domain   1:    0.66117 elapsed seconds
+Timing for main: time 2019-11-26_18:07:12 on domain   1:    0.66130 elapsed seconds
+Timing for main: time 2019-11-26_18:08:24 on domain   1:    0.65918 elapsed seconds
+Timing for main: time 2019-11-26_18:09:36 on domain   1:    0.65985 elapsed seconds
+Timing for main: time 2019-11-26_18:10:48 on domain   1:    0.65260 elapsed seconds
+Timing for main: time 2019-11-26_18:12:00 on domain   1:    0.64848 elapsed seconds
+Timing for main: time 2019-11-26_18:13:12 on domain   1:    0.64881 elapsed seconds
+Timing for main: time 2019-11-26_18:14:24 on domain   1:    0.65342 elapsed seconds
+Timing for main: time 2019-11-26_18:15:36 on domain   1:    2.67884 elapsed seconds
+Timing for main: time 2019-11-26_18:16:48 on domain   1:    0.64688 elapsed seconds
+Timing for main: time 2019-11-26_18:18:00 on domain   1:    0.65003 elapsed seconds
+Timing for main: time 2019-11-26_18:19:12 on domain   1:    0.65080 elapsed seconds
+Timing for main: time 2019-11-26_18:20:24 on domain   1:    0.64966 elapsed seconds
+Timing for main: time 2019-11-26_18:21:36 on domain   1:    0.65254 elapsed seconds
+Timing for main: time 2019-11-26_18:22:48 on domain   1:    0.64992 elapsed seconds
+Timing for main: time 2019-11-26_18:24:00 on domain   1:    0.65036 elapsed seconds
+Timing for main: time 2019-11-26_18:25:12 on domain   1:    0.64969 elapsed seconds
+Timing for main: time 2019-11-26_18:26:24 on domain   1:    0.64957 elapsed seconds
+Timing for main: time 2019-11-26_18:27:36 on domain   1:    0.64967 elapsed seconds
+Timing for main: time 2019-11-26_18:28:48 on domain   1:    0.65010 elapsed seconds
+Timing for main: time 2019-11-26_18:30:00 on domain   1:    0.65179 elapsed seconds
+Timing for main: time 2019-11-26_18:31:12 on domain   1:    2.67550 elapsed seconds
+Timing for main: time 2019-11-26_18:32:24 on domain   1:    0.65027 elapsed seconds
+Timing for main: time 2019-11-26_18:33:36 on domain   1:    0.65032 elapsed seconds
+Timing for main: time 2019-11-26_18:34:48 on domain   1:    0.65109 elapsed seconds
+Timing for main: time 2019-11-26_18:36:00 on domain   1:    0.64906 elapsed seconds
+Timing for main: time 2019-11-26_18:37:12 on domain   1:    0.64992 elapsed seconds
+Timing for main: time 2019-11-26_18:38:24 on domain   1:    0.64910 elapsed seconds
+Timing for main: time 2019-11-26_18:39:36 on domain   1:    0.65023 elapsed seconds
+Timing for main: time 2019-11-26_18:40:48 on domain   1:    0.64541 elapsed seconds
+Timing for main: time 2019-11-26_18:42:00 on domain   1:    0.64791 elapsed seconds
+Timing for main: time 2019-11-26_18:43:12 on domain   1:    0.64865 elapsed seconds
+Timing for main: time 2019-11-26_18:44:24 on domain   1:    0.64923 elapsed seconds
+Timing for main: time 2019-11-26_18:45:36 on domain   1:    0.64981 elapsed seconds
+Timing for main: time 2019-11-26_18:46:48 on domain   1:    2.67312 elapsed seconds
+Timing for main: time 2019-11-26_18:48:00 on domain   1:    0.65263 elapsed seconds
+Timing for main: time 2019-11-26_18:49:12 on domain   1:    0.64937 elapsed seconds
+Timing for main: time 2019-11-26_18:50:24 on domain   1:    0.65067 elapsed seconds
+Timing for main: time 2019-11-26_18:51:36 on domain   1:    0.65021 elapsed seconds
+Timing for main: time 2019-11-26_18:52:48 on domain   1:    0.65117 elapsed seconds
+Timing for main: time 2019-11-26_18:54:00 on domain   1:    0.65010 elapsed seconds
+Timing for main: time 2019-11-26_18:55:12 on domain   1:    0.65185 elapsed seconds
+Timing for main: time 2019-11-26_18:56:24 on domain   1:    0.65159 elapsed seconds
+Timing for main: time 2019-11-26_18:57:36 on domain   1:    0.64847 elapsed seconds
+Timing for main: time 2019-11-26_18:58:48 on domain   1:    0.65068 elapsed seconds
+Timing for main: time 2019-11-26_19:00:00 on domain   1:    0.64838 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_19:00:00 for domain        1:    5.98536 elapsed seconds
+Timing for main: time 2019-11-26_19:01:12 on domain   1:    6.62651 elapsed seconds
+Timing for main: time 2019-11-26_19:02:24 on domain   1:    2.66921 elapsed seconds
+Timing for main: time 2019-11-26_19:03:36 on domain   1:    0.65000 elapsed seconds
+Timing for main: time 2019-11-26_19:04:48 on domain   1:    0.64937 elapsed seconds
+Timing for main: time 2019-11-26_19:06:00 on domain   1:    0.64890 elapsed seconds
+Timing for main: time 2019-11-26_19:07:12 on domain   1:    0.64874 elapsed seconds
+Timing for main: time 2019-11-26_19:08:24 on domain   1:    0.64794 elapsed seconds
+Timing for main: time 2019-11-26_19:09:36 on domain   1:    0.64925 elapsed seconds
+Timing for main: time 2019-11-26_19:10:48 on domain   1:    0.64949 elapsed seconds
+Timing for main: time 2019-11-26_19:12:00 on domain   1:    0.65078 elapsed seconds
+Timing for main: time 2019-11-26_19:13:12 on domain   1:    0.65065 elapsed seconds
+Timing for main: time 2019-11-26_19:14:24 on domain   1:    0.64842 elapsed seconds
+Timing for main: time 2019-11-26_19:15:36 on domain   1:    0.64934 elapsed seconds
+Timing for main: time 2019-11-26_19:16:48 on domain   1:    0.65176 elapsed seconds
+Timing for main: time 2019-11-26_19:18:00 on domain   1:    2.66663 elapsed seconds
+Timing for main: time 2019-11-26_19:19:12 on domain   1:    0.64871 elapsed seconds
+Timing for main: time 2019-11-26_19:20:24 on domain   1:    0.64981 elapsed seconds
+Timing for main: time 2019-11-26_19:21:36 on domain   1:    0.65122 elapsed seconds
+Timing for main: time 2019-11-26_19:22:48 on domain   1:    0.65204 elapsed seconds
+Timing for main: time 2019-11-26_19:24:00 on domain   1:    0.64812 elapsed seconds
+Timing for main: time 2019-11-26_19:25:12 on domain   1:    0.65007 elapsed seconds
+Timing for main: time 2019-11-26_19:26:24 on domain   1:    0.65214 elapsed seconds
+Timing for main: time 2019-11-26_19:27:36 on domain   1:    0.64666 elapsed seconds
+Timing for main: time 2019-11-26_19:28:48 on domain   1:    0.64883 elapsed seconds
+Timing for main: time 2019-11-26_19:30:00 on domain   1:    0.64830 elapsed seconds
+Timing for main: time 2019-11-26_19:31:12 on domain   1:    0.65223 elapsed seconds
+Timing for main: time 2019-11-26_19:32:24 on domain   1:    0.64916 elapsed seconds
+Timing for main: time 2019-11-26_19:33:36 on domain   1:    2.66674 elapsed seconds
+Timing for main: time 2019-11-26_19:34:48 on domain   1:    0.65175 elapsed seconds
+Timing for main: time 2019-11-26_19:36:00 on domain   1:    0.65290 elapsed seconds
+Timing for main: time 2019-11-26_19:37:12 on domain   1:    0.64947 elapsed seconds
+Timing for main: time 2019-11-26_19:38:24 on domain   1:    0.64724 elapsed seconds
+Timing for main: time 2019-11-26_19:39:36 on domain   1:    0.65148 elapsed seconds
+Timing for main: time 2019-11-26_19:40:48 on domain   1:    0.65050 elapsed seconds
+Timing for main: time 2019-11-26_19:42:00 on domain   1:    0.64785 elapsed seconds
+Timing for main: time 2019-11-26_19:43:12 on domain   1:    0.64801 elapsed seconds
+Timing for main: time 2019-11-26_19:44:24 on domain   1:    0.64941 elapsed seconds
+Timing for main: time 2019-11-26_19:45:36 on domain   1:    0.64741 elapsed seconds
+Timing for main: time 2019-11-26_19:46:48 on domain   1:    0.64904 elapsed seconds
+Timing for main: time 2019-11-26_19:48:00 on domain   1:    0.64807 elapsed seconds
+Timing for main: time 2019-11-26_19:49:12 on domain   1:    2.65766 elapsed seconds
+Timing for main: time 2019-11-26_19:50:24 on domain   1:    0.64965 elapsed seconds
+Timing for main: time 2019-11-26_19:51:36 on domain   1:    0.64920 elapsed seconds
+Timing for main: time 2019-11-26_19:52:48 on domain   1:    0.64771 elapsed seconds
+Timing for main: time 2019-11-26_19:54:00 on domain   1:    0.65079 elapsed seconds
+Timing for main: time 2019-11-26_19:55:12 on domain   1:    0.64977 elapsed seconds
+Timing for main: time 2019-11-26_19:56:24 on domain   1:    0.64832 elapsed seconds
+Timing for main: time 2019-11-26_19:57:36 on domain   1:    0.65175 elapsed seconds
+Timing for main: time 2019-11-26_19:58:48 on domain   1:    0.65289 elapsed seconds
+Timing for main: time 2019-11-26_20:00:00 on domain   1:    0.65128 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_20:00:00 for domain        1:    5.98961 elapsed seconds
+Timing for main: time 2019-11-26_20:01:12 on domain   1:    6.64247 elapsed seconds
+Timing for main: time 2019-11-26_20:02:24 on domain   1:    0.64901 elapsed seconds
+Timing for main: time 2019-11-26_20:03:36 on domain   1:    0.64966 elapsed seconds
+Timing for main: time 2019-11-26_20:04:48 on domain   1:    2.66427 elapsed seconds
+Timing for main: time 2019-11-26_20:06:00 on domain   1:    0.64595 elapsed seconds
+Timing for main: time 2019-11-26_20:07:12 on domain   1:    0.64993 elapsed seconds
+Timing for main: time 2019-11-26_20:08:24 on domain   1:    0.64829 elapsed seconds
+Timing for main: time 2019-11-26_20:09:36 on domain   1:    0.65089 elapsed seconds
+Timing for main: time 2019-11-26_20:10:48 on domain   1:    0.65070 elapsed seconds
+Timing for main: time 2019-11-26_20:12:00 on domain   1:    0.65061 elapsed seconds
+Timing for main: time 2019-11-26_20:13:12 on domain   1:    0.65160 elapsed seconds
+Timing for main: time 2019-11-26_20:14:24 on domain   1:    0.65140 elapsed seconds
+Timing for main: time 2019-11-26_20:15:36 on domain   1:    0.65295 elapsed seconds
+Timing for main: time 2019-11-26_20:16:48 on domain   1:    0.65061 elapsed seconds
+Timing for main: time 2019-11-26_20:18:00 on domain   1:    0.64759 elapsed seconds
+Timing for main: time 2019-11-26_20:19:12 on domain   1:    0.65095 elapsed seconds
+Timing for main: time 2019-11-26_20:20:24 on domain   1:    2.65364 elapsed seconds
+Timing for main: time 2019-11-26_20:21:36 on domain   1:    0.64919 elapsed seconds
+Timing for main: time 2019-11-26_20:22:48 on domain   1:    0.65001 elapsed seconds
+Timing for main: time 2019-11-26_20:24:00 on domain   1:    0.65209 elapsed seconds
+Timing for main: time 2019-11-26_20:25:12 on domain   1:    0.64727 elapsed seconds
+Timing for main: time 2019-11-26_20:26:24 on domain   1:    0.65193 elapsed seconds
+Timing for main: time 2019-11-26_20:27:36 on domain   1:    0.64925 elapsed seconds
+Timing for main: time 2019-11-26_20:28:48 on domain   1:    0.65061 elapsed seconds
+Timing for main: time 2019-11-26_20:30:00 on domain   1:    0.64694 elapsed seconds
+Timing for main: time 2019-11-26_20:31:12 on domain   1:    0.65428 elapsed seconds
+Timing for main: time 2019-11-26_20:32:24 on domain   1:    0.65088 elapsed seconds
+Timing for main: time 2019-11-26_20:33:36 on domain   1:    0.65046 elapsed seconds
+Timing for main: time 2019-11-26_20:34:48 on domain   1:    0.65183 elapsed seconds
+Timing for main: time 2019-11-26_20:36:00 on domain   1:    2.75788 elapsed seconds
+Timing for main: time 2019-11-26_20:37:12 on domain   1:    0.65094 elapsed seconds
+Timing for main: time 2019-11-26_20:38:24 on domain   1:    0.65137 elapsed seconds
+Timing for main: time 2019-11-26_20:39:36 on domain   1:    0.65186 elapsed seconds
+Timing for main: time 2019-11-26_20:40:48 on domain   1:    0.64834 elapsed seconds
+Timing for main: time 2019-11-26_20:42:00 on domain   1:    0.65142 elapsed seconds
+Timing for main: time 2019-11-26_20:43:12 on domain   1:    0.65041 elapsed seconds
+Timing for main: time 2019-11-26_20:44:24 on domain   1:    0.64786 elapsed seconds
+Timing for main: time 2019-11-26_20:45:36 on domain   1:    0.65030 elapsed seconds
+Timing for main: time 2019-11-26_20:46:48 on domain   1:    0.65078 elapsed seconds
+Timing for main: time 2019-11-26_20:48:00 on domain   1:    0.65184 elapsed seconds
+Timing for main: time 2019-11-26_20:49:12 on domain   1:    0.65165 elapsed seconds
+Timing for main: time 2019-11-26_20:50:24 on domain   1:    0.65348 elapsed seconds
+Timing for main: time 2019-11-26_20:51:36 on domain   1:    2.66252 elapsed seconds
+Timing for main: time 2019-11-26_20:52:48 on domain   1:    0.65070 elapsed seconds
+Timing for main: time 2019-11-26_20:54:00 on domain   1:    0.65070 elapsed seconds
+Timing for main: time 2019-11-26_20:55:12 on domain   1:    0.65348 elapsed seconds
+Timing for main: time 2019-11-26_20:56:24 on domain   1:    0.65168 elapsed seconds
+Timing for main: time 2019-11-26_20:57:36 on domain   1:    0.65257 elapsed seconds
+Timing for main: time 2019-11-26_20:58:48 on domain   1:    0.64860 elapsed seconds
+Timing for main: time 2019-11-26_21:00:00 on domain   1:    0.65001 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_21:00:00 for domain        1:    6.04243 elapsed seconds
+d01 2019-11-26_21:00:00  Input data is acceptable to use: wrfbdy_d01
+Timing for processing lateral boundary for domain        1:    0.16581 elapsed seconds
+Timing for main: time 2019-11-26_21:01:12 on domain   1:    6.85797 elapsed seconds
+Timing for main: time 2019-11-26_21:02:24 on domain   1:    0.65345 elapsed seconds
+Timing for main: time 2019-11-26_21:03:36 on domain   1:    0.65393 elapsed seconds
+Timing for main: time 2019-11-26_21:04:48 on domain   1:    0.65352 elapsed seconds
+Timing for main: time 2019-11-26_21:06:00 on domain   1:    0.64826 elapsed seconds
+Timing for main: time 2019-11-26_21:07:12 on domain   1:    2.66324 elapsed seconds
+Timing for main: time 2019-11-26_21:08:24 on domain   1:    0.65234 elapsed seconds
+Timing for main: time 2019-11-26_21:09:36 on domain   1:    0.65152 elapsed seconds
+Timing for main: time 2019-11-26_21:10:48 on domain   1:    0.65199 elapsed seconds
+Timing for main: time 2019-11-26_21:12:00 on domain   1:    0.65303 elapsed seconds
+Timing for main: time 2019-11-26_21:13:12 on domain   1:    0.64925 elapsed seconds
+Timing for main: time 2019-11-26_21:14:24 on domain   1:    0.65012 elapsed seconds
+Timing for main: time 2019-11-26_21:15:36 on domain   1:    0.65300 elapsed seconds
+Timing for main: time 2019-11-26_21:16:48 on domain   1:    0.64966 elapsed seconds
+Timing for main: time 2019-11-26_21:18:00 on domain   1:    0.65019 elapsed seconds
+Timing for main: time 2019-11-26_21:19:12 on domain   1:    0.65392 elapsed seconds
+Timing for main: time 2019-11-26_21:20:24 on domain   1:    0.65193 elapsed seconds
+Timing for main: time 2019-11-26_21:21:36 on domain   1:    0.65247 elapsed seconds
+Timing for main: time 2019-11-26_21:22:48 on domain   1:    2.65368 elapsed seconds
+Timing for main: time 2019-11-26_21:24:00 on domain   1:    0.65470 elapsed seconds
+Timing for main: time 2019-11-26_21:25:12 on domain   1:    0.65307 elapsed seconds
+Timing for main: time 2019-11-26_21:26:24 on domain   1:    0.65186 elapsed seconds
+Timing for main: time 2019-11-26_21:27:36 on domain   1:    0.65340 elapsed seconds
+Timing for main: time 2019-11-26_21:28:48 on domain   1:    0.65154 elapsed seconds
+Timing for main: time 2019-11-26_21:30:00 on domain   1:    0.65072 elapsed seconds
+Timing for main: time 2019-11-26_21:31:12 on domain   1:    0.65054 elapsed seconds
+Timing for main: time 2019-11-26_21:32:24 on domain   1:    0.64934 elapsed seconds
+Timing for main: time 2019-11-26_21:33:36 on domain   1:    0.65101 elapsed seconds
+Timing for main: time 2019-11-26_21:34:48 on domain   1:    0.65243 elapsed seconds
+Timing for main: time 2019-11-26_21:36:00 on domain   1:    0.65050 elapsed seconds
+Timing for main: time 2019-11-26_21:37:12 on domain   1:    0.65055 elapsed seconds
+Timing for main: time 2019-11-26_21:38:24 on domain   1:    2.65598 elapsed seconds
+Timing for main: time 2019-11-26_21:39:36 on domain   1:    0.65349 elapsed seconds
+Timing for main: time 2019-11-26_21:40:48 on domain   1:    0.64884 elapsed seconds
+Timing for main: time 2019-11-26_21:42:00 on domain   1:    0.65338 elapsed seconds
+Timing for main: time 2019-11-26_21:43:12 on domain   1:    0.65197 elapsed seconds
+Timing for main: time 2019-11-26_21:44:24 on domain   1:    0.64964 elapsed seconds
+Timing for main: time 2019-11-26_21:45:36 on domain   1:    0.65602 elapsed seconds
+Timing for main: time 2019-11-26_21:46:48 on domain   1:    0.65143 elapsed seconds
+Timing for main: time 2019-11-26_21:48:00 on domain   1:    0.65040 elapsed seconds
+Timing for main: time 2019-11-26_21:49:12 on domain   1:    0.65135 elapsed seconds
+Timing for main: time 2019-11-26_21:50:24 on domain   1:    0.64689 elapsed seconds
+Timing for main: time 2019-11-26_21:51:36 on domain   1:    0.65231 elapsed seconds
+Timing for main: time 2019-11-26_21:52:48 on domain   1:    0.65364 elapsed seconds
+Timing for main: time 2019-11-26_21:54:00 on domain   1:    2.65346 elapsed seconds
+Timing for main: time 2019-11-26_21:55:12 on domain   1:    0.65329 elapsed seconds
+Timing for main: time 2019-11-26_21:56:24 on domain   1:    0.65381 elapsed seconds
+Timing for main: time 2019-11-26_21:57:36 on domain   1:    0.65133 elapsed seconds
+Timing for main: time 2019-11-26_21:58:48 on domain   1:    0.65326 elapsed seconds
+Timing for main: time 2019-11-26_22:00:00 on domain   1:    0.64853 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_22:00:00 for domain        1:    5.99422 elapsed seconds
+Timing for main: time 2019-11-26_22:01:12 on domain   1:    6.64420 elapsed seconds
+Timing for main: time 2019-11-26_22:02:24 on domain   1:    0.65209 elapsed seconds
+Timing for main: time 2019-11-26_22:03:36 on domain   1:    0.65214 elapsed seconds
+Timing for main: time 2019-11-26_22:04:48 on domain   1:    0.65294 elapsed seconds
+Timing for main: time 2019-11-26_22:06:00 on domain   1:    0.64949 elapsed seconds
+Timing for main: time 2019-11-26_22:07:12 on domain   1:    0.65024 elapsed seconds
+Timing for main: time 2019-11-26_22:08:24 on domain   1:    0.65264 elapsed seconds
+Timing for main: time 2019-11-26_22:09:36 on domain   1:    2.65605 elapsed seconds
+Timing for main: time 2019-11-26_22:10:48 on domain   1:    0.65044 elapsed seconds
+Timing for main: time 2019-11-26_22:12:00 on domain   1:    0.65495 elapsed seconds
+Timing for main: time 2019-11-26_22:13:12 on domain   1:    0.65281 elapsed seconds
+Timing for main: time 2019-11-26_22:14:24 on domain   1:    0.65318 elapsed seconds
+Timing for main: time 2019-11-26_22:15:36 on domain   1:    0.65308 elapsed seconds
+Timing for main: time 2019-11-26_22:16:48 on domain   1:    0.65034 elapsed seconds
+Timing for main: time 2019-11-26_22:18:00 on domain   1:    0.65055 elapsed seconds
+Timing for main: time 2019-11-26_22:19:12 on domain   1:    0.65000 elapsed seconds
+Timing for main: time 2019-11-26_22:20:24 on domain   1:    0.65247 elapsed seconds
+Timing for main: time 2019-11-26_22:21:36 on domain   1:    0.65163 elapsed seconds
+Timing for main: time 2019-11-26_22:22:48 on domain   1:    0.65297 elapsed seconds
+Timing for main: time 2019-11-26_22:24:00 on domain   1:    0.65247 elapsed seconds
+Timing for main: time 2019-11-26_22:25:12 on domain   1:    2.65826 elapsed seconds
+Timing for main: time 2019-11-26_22:26:24 on domain   1:    0.65207 elapsed seconds
+Timing for main: time 2019-11-26_22:27:36 on domain   1:    0.65056 elapsed seconds
+Timing for main: time 2019-11-26_22:28:48 on domain   1:    0.65241 elapsed seconds
+Timing for main: time 2019-11-26_22:30:00 on domain   1:    0.65661 elapsed seconds
+Timing for main: time 2019-11-26_22:31:12 on domain   1:    0.65318 elapsed seconds
+Timing for main: time 2019-11-26_22:32:24 on domain   1:    0.64951 elapsed seconds
+Timing for main: time 2019-11-26_22:33:36 on domain   1:    0.65609 elapsed seconds
+Timing for main: time 2019-11-26_22:34:48 on domain   1:    0.65202 elapsed seconds
+Timing for main: time 2019-11-26_22:36:00 on domain   1:    0.65280 elapsed seconds
+Timing for main: time 2019-11-26_22:37:12 on domain   1:    0.65180 elapsed seconds
+Timing for main: time 2019-11-26_22:38:24 on domain   1:    0.65109 elapsed seconds
+Timing for main: time 2019-11-26_22:39:36 on domain   1:    0.65361 elapsed seconds
+Timing for main: time 2019-11-26_22:40:48 on domain   1:    2.64711 elapsed seconds
+Timing for main: time 2019-11-26_22:42:00 on domain   1:    0.65089 elapsed seconds
+Timing for main: time 2019-11-26_22:43:12 on domain   1:    0.65285 elapsed seconds
+Timing for main: time 2019-11-26_22:44:24 on domain   1:    0.65183 elapsed seconds
+Timing for main: time 2019-11-26_22:45:36 on domain   1:    0.65057 elapsed seconds
+Timing for main: time 2019-11-26_22:46:48 on domain   1:    0.65158 elapsed seconds
+Timing for main: time 2019-11-26_22:48:00 on domain   1:    0.65059 elapsed seconds
+Timing for main: time 2019-11-26_22:49:12 on domain   1:    0.65337 elapsed seconds
+Timing for main: time 2019-11-26_22:50:24 on domain   1:    0.65173 elapsed seconds
+Timing for main: time 2019-11-26_22:51:36 on domain   1:    0.65117 elapsed seconds
+Timing for main: time 2019-11-26_22:52:48 on domain   1:    0.65338 elapsed seconds
+Timing for main: time 2019-11-26_22:54:00 on domain   1:    0.64968 elapsed seconds
+Timing for main: time 2019-11-26_22:55:12 on domain   1:    0.65619 elapsed seconds
+Timing for main: time 2019-11-26_22:56:24 on domain   1:    2.62196 elapsed seconds
+Timing for main: time 2019-11-26_22:57:36 on domain   1:    0.65236 elapsed seconds
+Timing for main: time 2019-11-26_22:58:48 on domain   1:    0.65071 elapsed seconds
+Timing for main: time 2019-11-26_23:00:00 on domain   1:    0.65316 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-26_23:00:00 for domain        1:    6.01707 elapsed seconds
+Timing for Writing restart for domain        1:   26.30019 elapsed seconds
+Timing for main: time 2019-11-26_23:01:12 on domain   1:   33.80182 elapsed seconds
+Timing for main: time 2019-11-26_23:02:24 on domain   1:    0.64976 elapsed seconds
+Timing for main: time 2019-11-26_23:03:36 on domain   1:    0.65340 elapsed seconds
+Timing for main: time 2019-11-26_23:04:48 on domain   1:    0.65224 elapsed seconds
+Timing for main: time 2019-11-26_23:06:00 on domain   1:    0.65303 elapsed seconds
+Timing for main: time 2019-11-26_23:07:12 on domain   1:    0.65103 elapsed seconds
+Timing for main: time 2019-11-26_23:08:24 on domain   1:    0.65113 elapsed seconds
+Timing for main: time 2019-11-26_23:09:36 on domain   1:    0.65373 elapsed seconds
+Timing for main: time 2019-11-26_23:10:48 on domain   1:    0.64789 elapsed seconds
+Timing for main: time 2019-11-26_23:12:00 on domain   1:    2.62241 elapsed seconds
+Timing for main: time 2019-11-26_23:13:12 on domain   1:    0.65459 elapsed seconds
+Timing for main: time 2019-11-26_23:14:24 on domain   1:    0.65125 elapsed seconds
+Timing for main: time 2019-11-26_23:15:36 on domain   1:    0.64903 elapsed seconds
+Timing for main: time 2019-11-26_23:16:48 on domain   1:    0.65541 elapsed seconds
+Timing for main: time 2019-11-26_23:18:00 on domain   1:    0.65216 elapsed seconds
+Timing for main: time 2019-11-26_23:19:12 on domain   1:    0.65316 elapsed seconds
+Timing for main: time 2019-11-26_23:20:24 on domain   1:    0.65619 elapsed seconds
+Timing for main: time 2019-11-26_23:21:36 on domain   1:    0.64947 elapsed seconds
+Timing for main: time 2019-11-26_23:22:48 on domain   1:    0.65070 elapsed seconds
+Timing for main: time 2019-11-26_23:24:00 on domain   1:    0.65141 elapsed seconds
+Timing for main: time 2019-11-26_23:25:12 on domain   1:    0.65203 elapsed seconds
+Timing for main: time 2019-11-26_23:26:24 on domain   1:    0.65335 elapsed seconds
+Timing for main: time 2019-11-26_23:27:36 on domain   1:    2.57425 elapsed seconds
+Timing for main: time 2019-11-26_23:28:48 on domain   1:    0.65428 elapsed seconds
+Timing for main: time 2019-11-26_23:30:00 on domain   1:    0.65215 elapsed seconds
+Timing for main: time 2019-11-26_23:31:12 on domain   1:    0.65379 elapsed seconds
+Timing for main: time 2019-11-26_23:32:24 on domain   1:    0.65051 elapsed seconds
+Timing for main: time 2019-11-26_23:33:36 on domain   1:    0.65370 elapsed seconds
+Timing for main: time 2019-11-26_23:34:48 on domain   1:    0.65294 elapsed seconds
+Timing for main: time 2019-11-26_23:36:00 on domain   1:    0.65093 elapsed seconds
+Timing for main: time 2019-11-26_23:37:12 on domain   1:    0.65369 elapsed seconds
+Timing for main: time 2019-11-26_23:38:24 on domain   1:    0.65143 elapsed seconds
+Timing for main: time 2019-11-26_23:39:36 on domain   1:    0.65202 elapsed seconds
+Timing for main: time 2019-11-26_23:40:48 on domain   1:    0.65111 elapsed seconds
+Timing for main: time 2019-11-26_23:42:00 on domain   1:    0.65566 elapsed seconds
+Timing for main: time 2019-11-26_23:43:12 on domain   1:    2.58698 elapsed seconds
+Timing for main: time 2019-11-26_23:44:24 on domain   1:    0.65528 elapsed seconds
+Timing for main: time 2019-11-26_23:45:36 on domain   1:    0.65281 elapsed seconds
+Timing for main: time 2019-11-26_23:46:48 on domain   1:    0.65243 elapsed seconds
+Timing for main: time 2019-11-26_23:48:00 on domain   1:    0.65558 elapsed seconds
+Timing for main: time 2019-11-26_23:49:12 on domain   1:    0.65562 elapsed seconds
+Timing for main: time 2019-11-26_23:50:24 on domain   1:    0.65592 elapsed seconds
+Timing for main: time 2019-11-26_23:51:36 on domain   1:    0.65182 elapsed seconds
+Timing for main: time 2019-11-26_23:52:48 on domain   1:    0.65104 elapsed seconds
+Timing for main: time 2019-11-26_23:54:00 on domain   1:    0.65514 elapsed seconds
+Timing for main: time 2019-11-26_23:55:12 on domain   1:    0.65354 elapsed seconds
+Timing for main: time 2019-11-26_23:56:24 on domain   1:    0.65532 elapsed seconds
+Timing for main: time 2019-11-26_23:57:36 on domain   1:    0.65483 elapsed seconds
+Timing for main: time 2019-11-26_23:58:48 on domain   1:    2.57190 elapsed seconds
+Timing for main: time 2019-11-27_00:00:00 on domain   1:    0.65300 elapsed seconds
+Timing for Writing wrfout_d01_2019-11-27_00:00:00 for domain        1:    5.96985 elapsed seconds
+d01 2019-11-27_00:00:00 wrf: SUCCESS COMPLETE WRF

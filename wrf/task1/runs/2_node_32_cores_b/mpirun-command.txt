@@ -1,0 +1,1 @@
+launch: mpirun -np 32 --map-by ppr:16:node:PE=1 --bind-to core  ./wrf.exe   (OMP_NUM_THREADS=1)
