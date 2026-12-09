@@ -1,0 +1,5 @@
+Connected to parallel pool with 16 workers.
+SCC_WORKERS=16
+HEAVY_BENCH_S=12.684
+Parallel pool using the 'Processes' profile is shutting down.
+MATLAB_S=43.658

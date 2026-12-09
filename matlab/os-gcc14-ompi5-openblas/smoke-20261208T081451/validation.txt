@@ -1,0 +1,5 @@
+Connected to parallel pool with 16 workers.
+SCC_WORKERS=16
+SCC_PARFOR_SPEEDUP=10.06
+Parallel pool using the 'Processes' profile is shutting down.
+MATLAB_S=31.385

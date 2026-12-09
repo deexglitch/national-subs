@@ -1,0 +1,9 @@
+launch: /usr/local/MATLAB/R2026a/bin/matlab -nodisplay -batch "cd('/opt/hpc/repo/benchmarks/matlab'); scc_smoke();"   (SCC_WORKERS=16)
+[Warning: Unable to locate a personal folder for $documents/MATLAB.] 
+MATLAB 26.1.0.3346908 (R2026a) Update 5 on headnode
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 16 workers.
+SCC_WORKERS=16
+SCC_PARFOR_SPEEDUP=10.06
+Parallel pool using the 'Processes' profile is shutting down.
+MATLAB_S=31.385

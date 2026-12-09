@@ -1,0 +1,90 @@
+{
+  "benchmark": "matlab",
+  "stack": "os-gcc14-ompi5-openblas",
+  "stack_class": "open",
+  "preset": "smoke",
+  "tag": "",
+  "run_id": "20261208T081350",
+  "args": {
+    "SCRIPT_DIR": "",
+    "FUNCTION": "scc_smoke"
+  },
+  "bench_dir": "/opt/hpc/repo/benchmarks/matlab",
+  "components": [
+    "gcc@14:default",
+    "openmpi@5.0.6:gcc14-znver5",
+    "openblas@0.3.28:gcc14",
+    "fftw@3.3.10:gcc14-openmpi5.0.6-znver5"
+  ],
+  "profile": "znver5",
+  "opt_flags": "-O3 -march=znver5 -mtune=znver5",
+  "git_commit": "",
+  "git_dirty": false,
+  "user": "deploy",
+  "submitted_at": "2026-12-08T08:13:50Z",
+  "submit_host": {
+    "hostname": "headnode",
+    "cpu_model": "AMD EPYC 9135 16-Core Processor",
+    "sockets": "1",
+    "cores_per_socket": "16",
+    "threads_per_core": "2",
+    "numa_nodes": "4",
+    "mem_total_gib": 62.3,
+    "kernel": "5.14.0-741.22.1.el9_9.x86_64",
+    "smt": "on",
+    "governor": "",
+    "thp": "[always] madvise never"
+  },
+  "resources": {
+    "nodes": 1,
+    "ntasks_per_node": 1,
+    "cpus_per_task": 16
+  },
+  "run_exit_code": 1,
+  "validation": "passed",
+  "linkcheck": "skipped",
+  "metrics": {
+    "elapsed_s": 1.802,
+    "workers": null,
+    "parfor_speedup": null
+  },
+  "primary_metric": "elapsed_s",
+  "valid": false,
+  "wall_seconds": 1.842,
+  "system": {
+    "before": {
+      "hostname": "headnode",
+      "time": "2026-12-08T08:14:17Z",
+      "loadavg": "0.07 0.09 0.51 2/1025 4129290",
+      "cpu_mhz_min": 3607.259,
+      "cpu_mhz_mean": 3835.3,
+      "cpu_mhz_max": 4343.919,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "61824636",
+      "temps_c": {
+        "k10temp/temp1": 51.5
+      }
+    },
+    "after": {
+      "hostname": "headnode",
+      "time": "2026-12-08T08:14:19Z",
+      "loadavg": "0.07 0.09 0.51 1/991 4129573",
+      "cpu_mhz_min": 4293.033,
+      "cpu_mhz_mean": 4322.0,
+      "cpu_mhz_max": 4370.478,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "61841280",
+      "temps_c": {
+        "k10temp/temp1": 55.125
+      }
+    }
+  },
+  "slurm": {
+    "job_id": "65",
+    "nodelist": "headnode"
+  }
+}

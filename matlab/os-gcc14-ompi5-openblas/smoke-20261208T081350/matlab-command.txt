@@ -1,0 +1,1 @@
+launch: /usr/local/MATLAB/R2026a/bin/matlab -nodisplay -batch "cd('/opt/hpc/repo/benchmarks/matlab'); scc_smoke();"   (SCC_WORKERS=16)

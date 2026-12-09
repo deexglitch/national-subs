@@ -1,0 +1,11 @@
+{Error using parpool (line 43)
+Minimum number of workers requested (32) must be less than or equal to the
+"Processes" NumWorkers value of 16 workers. Request fewer workers or increase
+the NumWorkers value by modifying the NumWorkers property for the "Processes"
+profile in the Cluster Profile Manager (up to a maximum of 512 for a Processes
+profile).
+
+Error in heavy_bench (line 7)
+    pool = parpool('Processes', n);
+           ^^^^^^^^^^^^^^^^^^^^^^^
+} 

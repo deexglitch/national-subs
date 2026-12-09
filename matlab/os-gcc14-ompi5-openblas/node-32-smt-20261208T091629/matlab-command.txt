@@ -1,0 +1,1 @@
+launch: /usr/local/MATLAB/R2026a/bin/matlab -nodisplay -batch "cd('/home/deploy/matlab-heavy'); heavy_bench(64, 2000);"   (SCC_WORKERS=32)

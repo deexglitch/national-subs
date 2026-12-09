@@ -1,0 +1,91 @@
+{
+  "benchmark": "matlab",
+  "stack": "os-gcc14-ompi5-openblas",
+  "stack_class": "open",
+  "preset": "node-32-smt",
+  "tag": "",
+  "run_id": "20261208T091629",
+  "args": {
+    "SCRIPT_DIR": "/home/deploy/matlab-heavy",
+    "FUNCTION": "heavy_bench",
+    "ARGS": "64, 2000"
+  },
+  "bench_dir": "/opt/hpc/repo/benchmarks/matlab",
+  "components": [
+    "gcc@14:default",
+    "openmpi@5.0.6:gcc14-znver5",
+    "openblas@0.3.28:gcc14",
+    "fftw@3.3.10:gcc14-openmpi5.0.6-znver5"
+  ],
+  "profile": "znver5",
+  "opt_flags": "-O3 -march=znver5 -mtune=znver5",
+  "git_commit": "",
+  "git_dirty": false,
+  "user": "deploy",
+  "submitted_at": "2026-12-08T09:16:29Z",
+  "submit_host": {
+    "hostname": "headnode",
+    "cpu_model": "AMD EPYC 9135 16-Core Processor",
+    "sockets": "1",
+    "cores_per_socket": "16",
+    "threads_per_core": "2",
+    "numa_nodes": "4",
+    "mem_total_gib": 62.3,
+    "kernel": "5.14.0-741.22.1.el9_9.x86_64",
+    "smt": "on",
+    "governor": "",
+    "thp": "[always] madvise never"
+  },
+  "resources": {
+    "nodes": 1,
+    "ntasks_per_node": 1,
+    "cpus_per_task": 32
+  },
+  "run_exit_code": 1,
+  "validation": "failed",
+  "linkcheck": "skipped",
+  "metrics": {
+    "elapsed_s": 20.845,
+    "workers": null,
+    "parfor_speedup": null
+  },
+  "primary_metric": "elapsed_s",
+  "valid": false,
+  "wall_seconds": 20.935,
+  "system": {
+    "before": {
+      "hostname": "compute2",
+      "time": "2026-12-08T09:46:51Z",
+      "loadavg": "14.69 11.55 6.61 1/701 169521",
+      "cpu_mhz_min": 3644.609,
+      "cpu_mhz_mean": 3816.0,
+      "cpu_mhz_max": 4345.128,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "128994188",
+      "temps_c": {
+        "k10temp/temp1": 80.25
+      }
+    },
+    "after": {
+      "hostname": "compute2",
+      "time": "2026-12-08T09:47:12Z",
+      "loadavg": "10.80 10.87 6.49 1/631 169894",
+      "cpu_mhz_min": 2852.537,
+      "cpu_mhz_mean": 3762.5,
+      "cpu_mhz_max": 4331.563,
+      "governor": "",
+      "smt": "on",
+      "thp": "[always] madvise never",
+      "mem_available_kb": "128794944",
+      "temps_c": {
+        "k10temp/temp1": 64.5
+      }
+    }
+  },
+  "slurm": {
+    "job_id": "69",
+    "nodelist": "compute2"
+  }
+}

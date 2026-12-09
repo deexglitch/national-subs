@@ -1,0 +1,15 @@
+{
+  "hostname": "headnode",
+  "time": "2026-12-08T08:14:19Z",
+  "loadavg": "0.07 0.09 0.51 1/991 4129573",
+  "cpu_mhz_min": 4293.033,
+  "cpu_mhz_mean": 4322.0,
+  "cpu_mhz_max": 4370.478,
+  "governor": "",
+  "smt": "on",
+  "thp": "[always] madvise never",
+  "mem_available_kb": "61841280",
+  "temps_c": {
+    "k10temp/temp1": 55.125
+  }
+}

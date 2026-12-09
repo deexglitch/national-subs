@@ -1,2 +1,0 @@
-HPL_N=115584
-HPL_NB=192 HPL_P=4 HPL_Q=8 ranks=32 threads_per_rank=1 blas=aocl-blis

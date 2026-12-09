@@ -1,0 +1,9 @@
+launch: /usr/local/MATLAB/R2026a/bin/matlab -nodisplay -batch "cd('/home/deploy/matlab-heavy'); heavy_bench(64, 2000);"   (SCC_WORKERS=16)
+[Warning: Unable to locate a personal folder for $documents/MATLAB.] 
+Running heavy_bench(64, 2000) on compute1 with SCC_WORKERS=16
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 16 workers.
+SCC_WORKERS=16
+HEAVY_BENCH_S=12.684
+Parallel pool using the 'Processes' profile is shutting down.
+MATLAB_S=43.658

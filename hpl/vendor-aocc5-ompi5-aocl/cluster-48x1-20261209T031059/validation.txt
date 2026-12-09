@@ -1,0 +1,4 @@
+residual checks passed: 1
+      ||Ax-b||_oo / ( eps * ( || x ||_oo * || A ||_oo + || b ||_oo ) * N )
+WR11C2R4      145920   384     6     8             505.89             4.0945e+03
+||Ax-b||_oo/(eps*(||A||_oo*||x||_oo+||b||_oo)*N)=   1.20342581e-03 ...... PASSED
