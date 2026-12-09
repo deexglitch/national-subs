@@ -17,3 +17,5 @@ Below is a tuned table for 3 nodes, using the best of each pair of runs. Speedup
 | I/O quilting 1,3 | 5 x 9 | 425.0, 394.3 | 394.3 | 2.20 | 73% |
 
 Quilting uses 3 of the 48 ranks for output, so 45 ranks do the weather (5 x 9).
+
+![Speedup against the number of nodes](assets/speedup.png)
