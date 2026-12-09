@@ -1,4 +1,5 @@
 Results use the best of the 2 runs for each node count. Speedup is relative to the 1-node run at 868.3 s.
+Best run: 3_node_quilting_5x9_a_BEST (394.3 s, I/O quilting, 45 compute ranks in a 5 x 9 layout and 3 I/O ranks)
 
 | Nodes | Ranks | Decomposition (`nproc_x` x `nproc_y`) | Wall-clock (s) | Mean s/step | Speedup | Efficiency |
 |---|---|---|---|---|---|---|
