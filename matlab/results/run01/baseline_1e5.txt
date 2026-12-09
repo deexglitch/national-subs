@@ -10,5 +10,5 @@
     ----------------------------------------------------
 Generating 100000 satellite records...
 Running screening engine...
-Elapsed: 112.366 s, Throughput: 890.0 satellites/s, Ruining: 8 (0.008%)
+Elapsed: 112.812 s, Throughput: 886.4 satellites/s, Ruining: 8 (0.008%)
 Reason codes: DECAYED=1477 NO_COVERAGE=13983 IN_SHADOW=13704 BELOW_HORIZON=69270 OUTSIDE_FIELD=1550 TOO_FAINT=8 RUINS_OBSERVATION=8
