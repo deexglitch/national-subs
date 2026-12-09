@@ -16,6 +16,13 @@ I/O quilting with 3 I/O ranks was the biggest gain on 3 nodes (515 s down to 394
 ## What did not work
 Adding the `-march=znver5` flag did not change the `diffwrf` numbers. The third node (the head node) gave no speedup over two nodes (515 s against 500 s). I have not tested why, so a possible cause (the head node, the network or memory bandwidth) is a guess.
 
+## Warm up times: What and why?
+- **Quick test of settings.** A full run takes about 45 minutes, and a warm-up takes about 5 to 7 minutes. I compared 2 nodes (431.5 s) with 3 nodes (309.9 s) and chose 3 nodes for the full run.
+- **Early correctness check.** The checker runs at the end of every warm-up, so I saw `RESULT: PASS` before using the whole cluster for 45 minutes. The closest check was 4% of its limit.
+- **Check that the run works.** It showed that memory, the stack limit on every node and the pack's rain-physics tables were fine. A crash or `ThompMP: computing` in `rsl.out.0000` would have shown a problem.
+- **Time estimate.** It predicted about 0.6 hours for 3 nodes, and the full run took 0.757 hours. The checker warns that storm hours run a little slower than the early ones.
+- **Same speed as the full run's first hour.** The warm-up ran at 1.15 s per step and the full run's first hour at 1.17 s per step. Later hours cost about 1.45 s per step, and the whole run averaged 1.40.
+
 ## Scaling (Task 1)
 Results use the best of the 2 runs for each node count. Speedup is relative to the 1-node run at 868.3 s.
 Best run: 3_node_quilting_5x9_a_BEST (394.3 s, I/O quilting, 45 compute ranks in a 5 x 9 layout and 3 I/O ranks)
