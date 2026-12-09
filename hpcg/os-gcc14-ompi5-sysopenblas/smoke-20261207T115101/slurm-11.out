@@ -1,1 +1,0 @@
-hpcg os-gcc14-ompi5-sysopenblas smoke: VALID validation=passed gflops=7.0557

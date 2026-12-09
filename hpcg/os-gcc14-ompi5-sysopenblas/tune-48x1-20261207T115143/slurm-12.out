@@ -1,1 +1,0 @@
-hpcg os-gcc14-ompi5-sysopenblas tune-48x1: VALID validation=passed gflops=35.9592
