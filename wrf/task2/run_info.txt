@@ -1,0 +1,11 @@
+mode: full
+simulated_hours: 8
+start_utc: 2026-12-09T08:04:36Z
+end_utc: 2026-12-09T08:50:00Z
+walltime_seconds: 2724.2
+launch: /home/teamlead/hpc-work/kzn/launch.sh ./wrf.exe
+launch_exit_code: 0
+host: compute1
+wrf_dir: /home/teamlead/hpc-work/build/wrf-conus12km/os-gcc14-ompi5-wrf/install/dmpar
+namelist: /home/teamlead/hpc-work/scc-wrf-kzn2022/namelist.input
+omp_num_threads: 1
