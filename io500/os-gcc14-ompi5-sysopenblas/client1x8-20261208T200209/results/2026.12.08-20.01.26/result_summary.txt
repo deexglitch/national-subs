@@ -1,0 +1,16 @@
+IO500 version io500-isc26_v2 (standard)
+[RESULT]       ior-easy-write        0.892915 GiB/s : time 39.749 seconds
+[RESULT]    mdtest-easy-write       14.135068 kIOPS : time 33.012 seconds
+[      ]            timestamp        0.000000 kIOPS : time 0.000 seconds
+[RESULT]       ior-hard-write        0.677793 GiB/s : time 30.288 seconds
+[RESULT]    mdtest-hard-write       11.893953 kIOPS : time 32.201 seconds
+[RESULT]                 find       58.109711 kIOPS : time 14.134 seconds
+[RESULT]        ior-easy-read        0.312786 GiB/s : time 113.463 seconds
+[RESULT]     mdtest-easy-stat       14.052835 kIOPS : time 33.085 seconds
+[RESULT]        ior-hard-read        0.139567 GiB/s : time 147.068 seconds
+[RESULT]     mdtest-hard-stat       14.600288 kIOPS : time 26.375 seconds
+[RESULT]   mdtest-easy-delete       14.964229 kIOPS : time 31.575 seconds
+[RESULT]     mdtest-hard-read        8.768103 kIOPS : time 43.302 seconds
+[RESULT]   mdtest-hard-delete       10.078623 kIOPS : time 38.010 seconds
+[      ]  ior-rnd4K-easy-read        0.002439 GiB/s : time 32.676 seconds
+[SCORE ] Bandwidth 0.403166 GiB/s : IOPS 15.063293 kiops : TOTAL 2.464347

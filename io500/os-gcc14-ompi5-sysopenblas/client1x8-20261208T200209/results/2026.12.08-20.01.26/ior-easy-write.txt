@@ -1,0 +1,42 @@
+IOR-4.1.0+dev: MPI Coordinated Test of Parallel I/O
+Began               : Tue Dec  8 20:01:29 2026
+Command line        : ./ior --dataPacketType=timestamp -g -G 1852776833 -k -e -o /mnt/io500/2026.12.08-20.01.26/ior-easy/ior_file_easy -C -Q 1 -O stoneWallingStatusFile=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-easy.stonewall -t 2m -b 9920000m -F -w -D 30 -O stoneWallingWearOut=1 -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-easy-write.csv
+Machine             : Linux compute1
+TestID              : 0
+StartTime           : Tue Dec  8 20:01:29 2026
+Path                : /mnt/io500/2026.12.08-20.01.26/ior-easy/ior_file_easy.00000000
+FS                  : 454.6 GiB   Used FS: 7.5%   Inodes: 227.4 Mi   Used Inodes: 0.0%
+
+Options: 
+api                 : POSIX
+apiVersion          : 
+test filename       : /mnt/io500/2026.12.08-20.01.26/ior-easy/ior_file_easy
+access              : file-per-process
+type                : independent
+segments            : 1
+ordering in a file  : sequential
+ordering inter file : constant task offset
+task offset         : 1
+nodes               : 1
+tasks               : 8
+clients per node    : 8
+memoryBuffer        : CPU
+dataAccess          : CPU
+GPUDirect           : 0
+repetitions         : 1
+xfersize            : 2 MiB
+blocksize           : 9.46 TiB
+aggregate filesize  : 75.68 TiB
+stonewallingTime    : 30
+stoneWallingWearOut : 1
+
+Results: 
+
+access    bw(MiB/s)  IOPS       Latency(s)  block(KiB) xfer(KiB)  open(s)    wr/rd(s)   close(s)   total(s)   iter
+------    ---------  ----       ----------  ---------- ---------  --------   --------   --------   --------   ----
+stonewalling pairs accessed min: 1828 max: 2271 -- min data: 3.6 GiB mean data: 4.1 GiB time: 30.1s
+WARNING: Expected aggregate file size       = 83214991360000
+WARNING: Stat() of aggregate file size      = 38101057536
+WARNING: Using actual aggregate bytes moved = 38101057536
+WARNING: Maybe caused by deadlineForStonewalling
+write     914.34     457.24     0.013232    10158080000 2048.00    0.005745   39.73      0.000098   39.74      0   

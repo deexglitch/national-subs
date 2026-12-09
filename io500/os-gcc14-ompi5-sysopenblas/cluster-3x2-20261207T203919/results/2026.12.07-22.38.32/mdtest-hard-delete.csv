@@ -1,8 +1,0 @@
-rank,items,rate-Directory creation,time-Directory creation,rate-Directory stat,time-Directory stat,rate-Directory read,time-Directory read,rate-Directory rename,time-Directory rename,rate-Directory removal,time-Directory removal,rate-File creation,time-File creation,rate-File stat,time-File stat,rate-File read,time-File read,rate-File removal,time-File removal,rate-Tree creation,time-Tree creation,rate-Tree removal,time-Tree removal
-all,862592,,,,,,,,,,,,,,,,,2.7579100656e+04,1.8766210198e+02,,,2.5605329234e+00,2.3432621956e+00
-0,,,,,,,,,,,,,,,,,,4.6142270854e+03,1.8694181800e+02
-1,,,,,,,,,,,,,,,,,,4.6142196999e+03,1.8694211721e+02
-2,,,,,,,,,,,,,,,,,,4.5968563110e+03,1.8764824080e+02
-3,,,,,,,,,,,,,,,,,,4.5967970474e+03,1.8765066004e+02
-4,,,,,,,,,,,,,,,,,,1.5973382813e+04,5.4001836061e+01
-5,,,,,,,,,,,,,,,,,,1.6941609983e+04,5.0915585995e+01

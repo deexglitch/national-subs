@@ -1,5 +1,0 @@
-IO500 marked the score INVALID:
-ERROR INVALID (src/phase_ior.c:43) Errors (205886) occured during phase in IOR. This invalidates your run.
-[RESULT]        ior-hard-read        0.201563 GiB/s : time 311.535 seconds [INVALID]
-[SCORE ] Bandwidth 0.202735 GiB/s : IOPS 40.847538 kiops : TOTAL 2.877712 [INVALID]
-file system under test: nfs4

@@ -1,0 +1,118 @@
+[run]
+procs           = 8
+version         = io500-isc26_v2
+config-hash     = ABEF9AAF
+result-dir      = /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26
+mode            = standard
+; START 2026-12-08 20:01:26
+
+
+[ior-easy-write]
+t_start         = 2026-12-08 20:01:29
+exe             = ./ior --dataPacketType=timestamp -g -G 1852776833 -k -e -o /mnt/io500/2026.12.08-20.01.26/ior-easy/ior_file_easy -C -Q 1 -O stoneWallingStatusFile=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-easy.stonewall -t 2m -b 9920000m -F -w -D 30 -O stoneWallingWearOut=1 -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-easy-write.csv
+throughput-stonewall = 1.10
+score           = 0.892915
+t_delta         = 39.7489
+t_end           = 2026-12-08 20:02:09
+
+[mdtest-easy-write]
+t_start         = 2026-12-08 20:03:09
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -u -L -F -P -G -1556012669 -N 1 -d /mnt/io500/2026.12.08-20.01.26/mdtest-easy -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-easy.stonewall -C -Y -W 30 --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-easy-write.csv -a POSIX
+rate-stonewall  = 14.471944
+score           = 14.135068
+t_delta         = 33.0116
+t_end           = 2026-12-08 20:03:42
+
+[timestamp]
+t_start         = 2026-12-08 20:03:42
+t_delta         = 0.0001
+t_end           = 2026-12-08 20:03:42
+
+[ior-hard-write]
+t_start         = 2026-12-08 20:03:46
+exe             = ./ior --dataPacketType=timestamp -C -Q 1 -g -G=1852787521 -k -e -o /mnt/io500/2026.12.08-20.01.26/ior-hard/file -O stoneWallingStatusFile=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-hard.stonewall -t 47008 -b 47008 -s 10000000 -w -D 30 -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-hard-write.csv -O stoneWallingWearOut=1
+throughput-stonewall = 0.68
+score           = 0.677793
+t_delta         = 30.2878
+t_end           = 2026-12-08 20:04:17
+
+[mdtest-hard-write]
+t_start         = 2026-12-08 20:05:27
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -t -w 3901 -e 3901 -P -G=-1556001981 -N 1 -F -d /mnt/io500/2026.12.08-20.01.26/mdtest-hard -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard.stonewall -C -Y -W 30 --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard-write.csv -a POSIX
+rate-stonewall  = 12.064264
+score           = 11.893953
+t_delta         = 32.2011
+t_end           = 2026-12-08 20:05:59
+
+[find]
+t_start         = 2026-12-08 20:06:04
+exe             = ./pfind /mnt/io500/2026.12.08-20.01.26 -newer /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/timestampfile -size 3901c -name *01* -C -q 10000
+nproc           = 8
+found           = 10544
+total-files     = 820201
+score           = 58.109711
+t_delta         = 14.1344
+t_end           = 2026-12-08 20:06:18
+
+[ior-easy-read]
+t_start         = 2026-12-08 20:06:22
+exe             = ./ior --dataPacketType=timestamp -g -G 1852776833 -k -e -o /mnt/io500/2026.12.08-20.01.26/ior-easy/ior_file_easy -C -Q 1 -O stoneWallingStatusFile=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-easy.stonewall -t 2m -b 9920000m -F -r -R -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-easy-read.csv
+score           = 0.312786
+t_delta         = 113.4635
+t_end           = 2026-12-08 20:08:16
+
+[mdtest-easy-stat]
+t_start         = 2026-12-08 20:08:30
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -u -L -F -P -G -1556012669 -N 1 -d /mnt/io500/2026.12.08-20.01.26/mdtest-easy -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-easy.stonewall -T --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-easy-stat.csv -a POSIX
+score           = 14.052835
+t_delta         = 33.0851
+t_end           = 2026-12-08 20:09:03
+
+[ior-hard-read]
+t_start         = 2026-12-08 20:09:08
+exe             = ./ior --dataPacketType=timestamp -C -Q 1 -g -G=1852787521 -k -e -o /mnt/io500/2026.12.08-20.01.26/ior-hard/file -O stoneWallingStatusFile=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-hard.stonewall -t 47008 -b 47008 -s 10000000 -r -R -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-hard-read.csv
+score           = 0.139567
+t_delta         = 147.0677
+t_end           = 2026-12-08 20:11:35
+
+[mdtest-hard-stat]
+t_start         = 2026-12-08 20:11:45
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -t -w 3901 -e 3901 -P -G=-1556001981 -N 1 -F -d /mnt/io500/2026.12.08-20.01.26/mdtest-hard -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard.stonewall -T --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard-stat.csv -a POSIX
+score           = 14.600288
+t_delta         = 26.3747
+t_end           = 2026-12-08 20:12:11
+
+[mdtest-easy-delete]
+t_start         = 2026-12-08 20:12:16
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -u -L -F -P -G -1556012669 -N 1 -d /mnt/io500/2026.12.08-20.01.26/mdtest-easy -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-easy.stonewall -r --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-easy-delete.csv -a POSIX
+score           = 14.964229
+t_delta         = 31.5753
+t_end           = 2026-12-08 20:12:47
+
+[mdtest-hard-read]
+t_start         = 2026-12-08 20:12:50
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -t -w 3901 -e 3901 -P -G=-1556001981 -N 1 -F -d /mnt/io500/2026.12.08-20.01.26/mdtest-hard -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard.stonewall -E -X --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard-read.csv -a POSIX
+score           = 8.768103
+t_delta         = 43.3019
+t_end           = 2026-12-08 20:13:34
+
+[mdtest-hard-delete]
+t_start         = 2026-12-08 20:13:37
+exe             = ./mdtest --dataPacketType=timestamp -n 1000000 -t -w 3901 -e 3901 -P -G=-1556001981 -N 1 -F -d /mnt/io500/2026.12.08-20.01.26/mdtest-hard -x /home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard.stonewall -r --saveRankPerformanceDetails=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/mdtest-hard-delete.csv -a POSIX
+score           = 10.078623
+t_delta         = 38.0096
+t_end           = 2026-12-08 20:14:15
+
+[ior-rnd4K-easy-read]
+t_start         = 2026-12-08 20:14:18
+exe             = ./ior --dataPacketType=timestamp -g -G 1852776833 -k -e -o /mnt/io500/2026.12.08-20.01.26/ior-easy/ior_file_easy -F -r -D 30 -z -z -a POSIX -O saveRankPerformanceDetailsCSV=/home/teamlead/hpc-work/results/io500/os-gcc14-ompi5-openblas/client1x8-20261208T200209/results/2026.12.08-20.01.26/ior-rnd4K-easy-read.csv -t=4096 -b=4096 -s=10000000 -O stoneWallingWearOut=1 -C -Q 2
+score           = 0.002439
+t_delta         = 32.6756
+t_end           = 2026-12-08 20:14:50
+
+[SCORE]
+MD              = 15.063293
+BW              = 0.403166
+SCORE           = 2.464347
+hash            = 644CE8EF
+; END 2026-12-08 20:14:50
