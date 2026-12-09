@@ -30,16 +30,15 @@
 
 ### Run 3: `CFI`
 
-> [!Note] 
-> The CFI Run provided is a smoke test of the CFI simulation with 10 cycles.
-> 
-> Unfortunately the actual run took too long as a 40min run appeared to be at cycle 30 of 601
+> [!Note]
+> The primary `32 cores (8x4x1)` entry below is the complete, submittable **601-cycle** `CFI.inp` run (`2092.391` s). Additional 10-cycle and 30-cycle runs are included for scaling reference.
 
-| MPI Processes | Initialization (s) | Moments Gathering (s) | Field Calculation (s) | Particle Mover (s) | Writing (s) | Total Runtime (s) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| 32 cores (8x4x1) | 0.413381 | 17.3847 | 0.463757 | 2.46612 | 5.21039 | 35.046 |
-
+| MPI Processes | Cycles | Initialization (s) | Moments Gathering (s) | Field Calculation (s) | Particle Mover (s) | Writing (s) | Total Runtime (s) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 32 cores (8x4x1) | 601 cycles (full) | 0.401893 | 1469.5200 | 34.399000 | 172.70300 | 406.28000 | 2092.391 |
+| 32 cores (8x4x1) | 30 cycles (smoke) | 0.403451 | 56.1753 | 1.508610 | 7.92429 | 17.34690 | 92.418 |
+| 32 cores (8x4x1) | 10 cycles (smoke) | 0.413381 | 17.3847 | 0.463757 | 2.46612 | 5.21039 | 35.046 |
 
 ## Output Logs
 
-Output Logs for all the runs are viewable in their .txts
+The Output Logs for the 3 most recent runs are viewable in their .txts
