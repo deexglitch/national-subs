@@ -1,0 +1,26 @@
+Timing for main: time 2019-11-26_23:34:48 on domain   1:    0.43374 elapsed seconds
+Timing for main: time 2019-11-26_23:36:00 on domain   1:    0.43240 elapsed seconds
+Timing for main: time 2019-11-26_23:37:12 on domain   1:    0.43321 elapsed seconds
+Timing for main: time 2019-11-26_23:38:24 on domain   1:    0.43408 elapsed seconds
+Timing for main: time 2019-11-26_23:39:36 on domain   1:    0.43203 elapsed seconds
+Timing for main: time 2019-11-26_23:40:48 on domain   1:    0.43235 elapsed seconds
+Timing for main: time 2019-11-26_23:42:00 on domain   1:    0.43406 elapsed seconds
+Timing for main: time 2019-11-26_23:43:12 on domain   1:    3.41429 elapsed seconds
+Timing for main: time 2019-11-26_23:44:24 on domain   1:    0.43468 elapsed seconds
+Timing for main: time 2019-11-26_23:45:36 on domain   1:    0.43352 elapsed seconds
+Timing for main: time 2019-11-26_23:46:48 on domain   1:    0.43469 elapsed seconds
+Timing for main: time 2019-11-26_23:48:00 on domain   1:    0.43421 elapsed seconds
+Timing for main: time 2019-11-26_23:49:12 on domain   1:    0.43286 elapsed seconds
+Timing for main: time 2019-11-26_23:50:24 on domain   1:    0.43421 elapsed seconds
+Timing for main: time 2019-11-26_23:51:36 on domain   1:    0.43418 elapsed seconds
+Timing for main: time 2019-11-26_23:52:48 on domain   1:    0.43322 elapsed seconds
+Timing for main: time 2019-11-26_23:54:00 on domain   1:    0.43357 elapsed seconds
+Timing for main: time 2019-11-26_23:55:12 on domain   1:    0.43325 elapsed seconds
+Timing for main: time 2019-11-26_23:56:24 on domain   1:    0.43317 elapsed seconds
+Timing for main: time 2019-11-26_23:57:36 on domain   1:    0.43493 elapsed seconds
+Timing for main: time 2019-11-26_23:58:48 on domain   1:    3.41771 elapsed seconds
+Timing for main: time 2019-11-27_00:00:00 on domain   1:    0.43221 elapsed seconds
+ mediation_integrate.G        1249 DATASET=HISTORY
+ mediation_integrate.G        1250  grid%id            1  grid%oid            2
+Timing for Writing wrfout_d01_2019-11-27_00:00:00 for domain        1:    5.83238 elapsed seconds
+d01 2019-11-27_00:00:00 wrf: SUCCESS COMPLETE WRF

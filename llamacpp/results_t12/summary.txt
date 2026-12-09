@@ -1,0 +1,6 @@
+
+RESULTS | t12-Q3_K_M.gguf (0f5f7662abfa13d2) | llama.cpp d812350 | compute1 | 2026-12-09 08:36:15
+t1-a  799.725046 t/s   ppl 17.5054  final     799.73
+t1-b   21.335163 t/s   ppl 17.5054  final      21.34
+t2-a      587.06 t/s   ppl 17.5054  final     587.06
+t2-b      602.19 t/s   ppl 17.5054  final     602.19

@@ -1,0 +1,16 @@
+nodes: compute[1-2],headnode  ranks: 48  run dir: /home/teamlead/hpc-work/kzn/run_full_3n_208
+starting the full run (8 simulated hours) in /home/teamlead/hpc-work/kzn/run_full_3n_208
+launch line: /home/teamlead/hpc-work/kzn/launch.sh ./wrf.exe
+follow it from another terminal with: tail -f /home/teamlead/hpc-work/kzn/run_full_3n_208/rsl.out.0000
+ starting wrf task           43  of           48
+ starting wrf task           39  of           48
+ starting wrf task           44  of           48
+ starting wrf task           34  of           48
+ starting wrf task           40  of           48
+wall-clock seconds: 2724.2
+note: compared 9 hourly frames with the reference (the reference covers 8 h)
+closest to the limits: point-by-point PSFC at 9 % of its limit, map average PSFC at 1 %, rain at 0 %
+MPI layout: 6 x 8 = 48 ranks
+1920 steps logged, 2704 s in total (1.401 s per step after the first), of which output writing 106 s
+official wall-clock time: 2724.2 s = 0.757 h (start-up and finish 20 s)
+RESULT: PASS
