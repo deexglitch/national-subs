@@ -1,0 +1,16 @@
+[Warning: Unable to locate a personal folder for $documents/MATLAB.] 
+
+	Event Support License -- for demonstration use and event support.  Not for government, 
+	research, commercial, or other organizational use.
+
+    ----------------------------------------------------
+	Your license will expire in 13 days.
+	Please contact your system administrator or
+	MathWorks to renew this license.
+    ----------------------------------------------------
+Generating 1000000 satellite records...
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 16 workers.
+Running screening engine...
+Elapsed: 6.495 s, Throughput: 153969.7 satellites/s, Ruining: 122 (0.012%)
+Reason codes: DECAYED=14857 NO_COVERAGE=140509 IN_SHADOW=137326 BELOW_HORIZON=691077 OUTSIDE_FIELD=15946 TOO_FAINT=163 RUINS_OBSERVATION=122
